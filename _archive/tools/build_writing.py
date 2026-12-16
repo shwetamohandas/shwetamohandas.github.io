@@ -1,0 +1,149 @@
+"""Build _data/writing.json (display list for the Writing page) from cis_archive.json plus non-CIS work."""
+import json
+import os
+import sys
+
+REPO = sys.argv[1]
+arch = {w["id"]: w for w in json.load(open(os.path.join(REPO, "_data", "cis_archive.json")))["works"]}
+CIS = "Centre for Internet and Society"
+
+
+def f(wid, name):
+    path = f"/assets/writing/cis/{wid}/{name}"
+    assert os.path.exists(os.path.join(REPO, path.lstrip("/"))), path
+    return path
+
+
+def with_(names):
+    names = [n for n in names if n != "Shweta Mohandas"]
+    if not names:
+        return None
+    if len(names) > 4:
+        return f"{', '.join(names[:3])} and {len(names) - 3} others"
+    return names[0] if len(names) == 1 else f"{', '.join(names[:-1])} and {names[-1]}"
+
+
+def cis(wid, section, pdf=None, title=None, date=None, url=None, links=None, role=None, co=None, offline_url=None):
+    w = arch[wid]
+    item = {
+        "title": title or w["title"],
+        "date": date or w["date"],
+        "section": section,
+        "with": with_(co if co is not None else w["creators"]),
+        "venue": CIS,
+        "url": f(wid, pdf) if pdf else offline_url,
+        "archive": wid,
+    }
+    assert item["url"], wid
+    if role:
+        item["role"] = role
+    if links:
+        item["links"] = links
+    return {k: v for k, v in item.items() if v is not None}
+
+
+def ext(title, date, section, venue, url, co=None, year_only=False, links=None, pdf=None, archive=None, pdf_label=None):
+    item = {"title": title, "date": date, "section": section, "with": with_(co or []), "venue": venue, "url": url}
+    if year_only:
+        item["year_only"] = True
+    if links:
+        item["links"] = links
+    if pdf:
+        item["pdf"] = pdf
+        item["pdf_label"] = "PDF Copy"
+    if pdf_label:
+        item["pdf_label"] = pdf_label
+    if archive:
+        item["archive"] = archive
+    return {k: v for k, v in item.items() if v is not None}
+
+
+MVH = "2022-06-27-making-voices-heard"
+COMP = "2018-01-26-ai-in-india-compendium"
+items = [
+    # Reports and papers
+    cis(MVH, "reports", pdf="MakingVoicesHeard_FullReport.pdf",
+        title="Making Voices Heard: Privacy, Inclusivity, and Accessibility of Voice Interfaces in India",
+        links=[{"label": "Policy Brief", "href": f(MVH, "MozVoice_PolicyBrief_02.pdf")},
+               {"label": "Design Brief", "href": f(MVH, "MozVoice_DesignBrief_02.pdf")},
+               {"label": "Project Announcement (2019)", "href": f("2019-12-05-making-voices-heard-announcement", "web-page.pdf")}]),
+    cis("2020-11-12-pdp-bill-privacy-by-design", "reports", pdf="the-pdp-bill-2019-through-the-lens-of-privacy-by-design.pdf"),
+    cis("2019-04-30-fintech-privacy-and-security-commitments", "reports", pdf="Hewlett-A-study-of-FinTech-companies-and-their-privacy-policies.pdf"),
+    cis("2018-06-27-ai-task-force-report", "reports", offline_url="(set below)"),
+    cis("2018-06-13-niti-aayog-ai-discussion-paper", "reports", pdf="niti-aayog-discussion-paper.pdf"),
+    cis(COMP, "reports", role="Ecosystem mapping", co=[], offline_url=f(COMP, "web-page.pdf"),
+        links=[{"label": "Healthcare", "href": f(COMP, "ai-and-healthcare-report.pdf")},
+               {"label": "Manufacturing and Services", "href": f(COMP, "AIManufacturingandServices_Report_02.pdf")},
+               {"label": "Banking and Finance", "href": f(COMP, "ai-in-banking-and-finance.pdf")},
+               {"label": "Governance", "href": f(COMP, "ai-and-governance-case-study-pdf.pdf")}]),
+    cis("2017-12-16-ai-and-healthcare-in-india-looking-forward", "reports", pdf="ai-and-healthcare-report.pdf"),
+    ext("Joining the Dots in India's Big-Ticket Mobile Phone SEP Litigation", "2017-10-31", "reports", "SSRN",
+        "https://ssrn.com/abstract=3120364", co=["Rohini Lakshané"], archive="2019-06-30-sep-litigation-joining-the-dots",
+        pdf=f("2019-06-30-sep-litigation-joining-the-dots", "web-page.pdf"), pdf_label="CIS Post (PDF)"),
+    ext("Patents are Windows or they are Walls: Open Licensing of Publicly-funded Research", "2017-10-09", "reports", "SSRN",
+        "https://ssrn.com/abstract=3307768", co=["Feroz Ali"]),
+    # Policy submissions
+    cis("2023-12-22-comments-telecommunications-bill-2023", "submissions", pdf="cis-comments-to-telecommunications-bill-2023.pdf"),
+    cis("2023-03-28-cis-statement-wipo-sccr-43", "submissions", pdf="web-page.pdf"),
+    cis("2022-02-27-comments-indea-2", "submissions", pdf="comments-on-indea-2-0.pdf"),
+    cis("2022-02-14-comments-data-protection-bill-2021", "submissions", pdf="general-comments-data-protection-bill.pdf"),
+    cis("2021-04-05-comments-influencer-advertising-guidelines", "submissions", pdf="influencers-guidelines-comments.pdf", date="2021-03-08"),
+    cis("2020-12-30-inputs-npd-governance-framework", "submissions", pdf="cis-inputs-to-report-on-non-personal-data-governance-framework.pdf"),
+    cis("2020-11-30-comments-depa", "submissions", pdf="depacomments1.pdf"),
+    cis("2020-10-05-comments-ndhm-health-data-policy", "submissions", pdf="comments-to-national-digital-health-mission-health-data-management-policy-pdf.pdf"),
+    cis("2020-02-12-comments-pdp-bill-2019", "submissions", pdf="cis-comments-pdp-bill-2019.pdf", date="2020-02-20",
+        links=[{"label": "General Comments", "href": f("2020-02-12-comments-pdp-bill-2019", "cis-general-comments-to-the-pdp-bill-2019.pdf")},
+               {"label": "Annotated Bill", "href": f("2020-02-12-comments-pdp-bill-2019", "annotated-ver-pdp-bill-2019.pdf")}]),
+    cis("2018-07-28-comments-pdp-bill-2018", "submissions", pdf="comments-the-personal-data-protection-bill.pdf"),
+    # Articles
+    cis("2023-07-10-health-data-policies-eu-and-india", "articles", pdf="web-page.pdf"),
+    cis("2023-04-28-wipo-sccr-43-notes-day-1", "articles", title="WIPO SCCR 43: Notes from Days 1 to 3", date="2023-04-28",
+        offline_url=f("2023-04-28-wipo-sccr-43-notes-day-1", "web-page.pdf"),
+        links=[{"label": "Day 1", "href": f("2023-04-28-wipo-sccr-43-notes-day-1", "web-page.pdf")},
+               {"label": "Day 2", "href": f("2023-04-27-wipo-sccr-43-notes-day-2", "web-page.pdf")},
+               {"label": "Day 3", "href": f("2023-04-28-wipo-sccr-43-notes-day-3", "web-page.pdf")}]),
+    ext("Finding Needles in Haystacks: Discussing the Role of Automated Filtering in the New Indian Intermediary Liability Rules",
+        "2021-07-29", "articles", "CiTiP Blog, KU Leuven", "https://www.law.kuleuven.be/citip/blog/finding-needles-in-haystacks/"),
+    ext("Your Phone Number is Not Only Yours", "2021-01-01", "articles", "The Glass Room, Tactical Tech",
+        "https://theglassroom.org/en/capsule-1-0/exhibits/your-phone-number-is-not-only-yours/", year_only=True),
+    cis("2020-12-31-workplace-surveillance-in-india", "articles", pdf="web-page.pdf"),
+    ext("Separating The Wheat From The Chaff: The Use Of AI In Content Moderation", "2020-09-07", "articles",
+        "RGNUL Student Research Review", "http://rsrr.in/2020/09/07/ai-content-moderation/"),
+    cis("2019-10-09-ai-for-good-unbox-workshop", "articles", pdf="web-page.pdf"),
+    cis("2018-03-11-ai-ml-and-cyber-security-in-india", "articles", pdf="web-page.pdf"),
+    # Opinion pieces (title links to the outlet; PDF is the CIS repost)
+    ext("CoWIN Breach: What Makes India's Health Data an Easy Target for Bad Actors?", "2023-06-19", "opinion", "The Quint",
+        "https://www.thequint.com/opinion/cowin-data-breach-health-sensitive-details-policies-solution", co=["Pallavi Bedi"],
+        pdf=f("2023-06-19-cowin-breach-the-quint", "web-page.pdf"), archive="2023-06-19-cowin-breach-the-quint"),
+    ext("Nothing to Kid About: Children's Data Under the New Data Protection Bill", "2022-03-06", "opinion",
+        "Indian Journal of Law and Technology", "https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
+        co=["Anamika Kundu"], pdf=f("2022-03-06-childrens-data-ijlt", "web-page.pdf"), archive="2022-03-06-childrens-data-ijlt"),
+    ext("The Data Protection Bill 2021: A Missed Health Opportunity", "2022-02-22", "opinion", "MediaNama",
+        "https://www.medianama.com/2022/02/223-data-protection-bill-health-data-unique-id/"),
+    ext("Personal Data Protection Bill must examine data collection practices that emerged during pandemic", "2021-11-29", "opinion",
+        "News9", "https://www.news9live.com/technology/personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic-137031",
+        co=["Anamika Kundu"], pdf=f("2022-03-30-pdp-bill-pandemic-news9", "web-page.pdf"), archive="2022-03-30-pdp-bill-pandemic-news9"),
+    ext("In India, Privacy Policies of Fintech Companies Pay Lip Service to User Rights", "2019-07-30", "opinion", "The Wire",
+        "https://thewire.in/tech/india-fintech-data-privacy", pdf=f("2019-07-30-fintech-privacy-policies-the-wire", "web-page.pdf"),
+        archive="2019-07-30-fintech-privacy-policies-the-wire"),
+    ext("The DNA Bill has a sequence of problems that need to be resolved", "2019-01-14", "opinion", "Newslaundry",
+        "https://www.newslaundry.com/2019/01/14/the-dna-bill-has-a-sequence-of-problems-that-need-to-be-resolved",
+        co=["Elonnai Hickok"], pdf=f("2019-01-14-dna-bill-newslaundry", "web-page.pdf"), archive="2019-01-14-dna-bill-newslaundry"),
+    ext("Is the new 'interception' order old wine in a new bottle?", "2018-12-27", "opinion", "Newslaundry",
+        "https://www.newslaundry.com/2018/12/27/is-the-new-interception-order-old-wine-in-a-new-bottle",
+        co=["Elonnai Hickok", "Vipul Kharbanda", "Pranav M. Bidare"],
+        pdf=f("2018-12-27-interception-order-newslaundry", "web-page.pdf"), archive="2018-12-27-interception-order-newslaundry"),
+    ext("The Compulsive Patent Hoarding Disorder", "2017-03-24", "opinion", "The Hindu",
+        "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article17617888.ece"),
+]
+# AI task force: CIS page attaches a PDF; pick it
+tf = arch["2018-06-27-ai-task-force-report"]
+pdfs = [x["file"] for x in tf["files"] if not x["file"].endswith("web-page.pdf")]
+for it in items:
+    if it.get("archive") == "2018-06-27-ai-task-force-report":
+        it["url"] = pdfs[0]
+covered = {it.get("archive") for it in items} | {l["href"].split("/")[4] for it in items for l in it.get("links", []) if l["href"].startswith("/assets/writing/cis/")}
+missing = [k for k in arch if k not in covered]
+print("archive works not linked:", missing)
+json.dump(items, open(os.path.join(REPO, "_data", "writing.json"), "w"), indent=1, ensure_ascii=False)
+print(len(items), "entries;", {s: sum(1 for i in items if i["section"] == s) for s in ("reports", "submissions", "articles", "opinion")})
