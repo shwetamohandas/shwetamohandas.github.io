@@ -3,7 +3,8 @@
   items: entries from _data/writing.json, media.json or speaking.json
   Each entry: title, url, venue, and optionally date, with, role, lang, pdf, pdf_label,
   links (label, href) and archive (an id in _data/cis_archive.json, for its DOI and its own page in _works/).
-  Titles open the work's own page when one exists, otherwise item.url.
+  Titles open the work's own page when one exists, otherwise item.url. Extra links (PDF copy,
+  briefs, DOI) show here only for works without their own page; the page lists them.
   heading: element for each title, "h3" by default; pass "h2" where the list sits right under the page title.
   The year is shown once per run of works from the same year.
 {%- endcomment -%}
@@ -27,7 +28,7 @@
         {%- if item.with %}With {{ item.with }} · {% endif -%}
         {{ item.venue }}
       </p>
-      {%- if item.pdf or item.links or record.doi %}
+      {%- unless work_page -%}{%- if item.pdf or item.links or record.doi %}
       <ul class="work-links" role="list">
         {%- if item.pdf %}
         <li><a href="{{ item.pdf }}">{{ item.pdf_label | default: "PDF Copy" }}</a></li>
@@ -39,7 +40,7 @@
         <li><a href="https://doi.org/{{ record.doi }}">DOI</a></li>
         {%- endif %}
       </ul>
-      {%- endif %}
+      {%- endif -%}{%- endunless %}
     </div>
   </li>
   {%- assign prev_year = year -%}
