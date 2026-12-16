@@ -84,7 +84,7 @@ items = [
     cis("2019-04-30-fintech-privacy-and-security-commitments", "reports", pdf="Hewlett-A-study-of-FinTech-companies-and-their-privacy-policies.pdf"),
     cis("2018-06-27-ai-task-force-report", "articles", offline_url="(set below)"),
     cis("2018-06-13-niti-aayog-ai-discussion-paper", "articles", pdf="niti-aayog-discussion-paper.pdf"),
-    cis(COMP, "reports", role="Ecosystem mapping", co=[], offline_url=f(COMP, "web-page.pdf"),
+    cis(COMP, "reports", offline_url=f(COMP, "web-page.pdf"),
         links=[{"label": "Healthcare", "href": f(COMP, "ai-and-healthcare-report.pdf")},
                {"label": "Manufacturing and Services", "href": f(COMP, "AIManufacturingandServices_Report_02.pdf")},
                {"label": "Banking and Finance", "href": f(COMP, "ai-in-banking-and-finance.pdf")},

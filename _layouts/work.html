@@ -26,6 +26,8 @@ layout: default
       {%- else -%}
         {%- assign n = record.creators | size -%}
         By {% for c in record.creators %}{% if forloop.last and n > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}{{ c }}{% endfor %}
+        {%- comment -%} Where Shweta is credited but not as an author, say how (e.g. the Compendium). {%- endcomment -%}
+        {%- unless record.creators contains "Shweta Mohandas" -%}{%- if record.shweta_role -%}; {{ record.shweta_role }} by Shweta Mohandas{%- endif -%}{%- endunless -%}
       {%- endif -%}
     </p>
     <p class="work-page-meta">

@@ -27,7 +27,8 @@ MONTHS = {m: i for i, m in enumerate(
 #         "ask" = Shweta is a contributor, not an author
 WORKS = {
     "ai-and-healthcare-in-india-looking-forward": ("2017-12-16-ai-and-healthcare-in-india-looking-forward", "report", "author", "yes", {}),
-    "artificial-intelligence-in-india-a-compendium": ("2018-01-26-ai-in-india-compendium", "report", "ecosystem mapping", "ask", {}),
+    "artificial-intelligence-in-india-a-compendium": ("2018-01-26-ai-in-india-compendium", "report", "ecosystem mapping", "ask",
+        {"authors": "Reports by Elonnai Hickok, Amber Sinha, Yesha Paul, Udbhav Tiwari, Geethanjali Jujjavarapu, Saman Goudarzi, Arindrajit Basu; ecosystem mapping by Shweta Mohandas"}),
     "people-driven-and-tech-enabled-2013-how-ai-and-ml-are-changing-the-future-of-cyber-securit": ("2018-03-11-ai-ml-and-cyber-security-in-india", "article", "author", "yes", {}),
     "niti-aayog-discussion-paper-an-aspirational-step-towards-india2019s-ai-policy": ("2018-06-13-niti-aayog-ai-discussion-paper", "report", "co-author", "yes", {}),
     "the-ai-task-force-report-the-first-steps-towards-indias-ai-framework": ("2018-06-27-ai-task-force-report", "report", "co-author", "yes", {}),

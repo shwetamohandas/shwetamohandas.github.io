@@ -42,7 +42,7 @@
    "id": "2018-01-26-ai-in-india-compendium",
    "title": "Artificial Intelligence in India: A Compendium",
    "date": "2018-01-26",
-   "authors": "Centre for Internet & Society",
+   "authors": "Reports by Yesha Paul, Elonnai Hickok, Amber Sinha, Udbhav Tiwari (Healthcare); Geethanjali Jujjavarapu, Elonnai Hickok, Amber Sinha (Manufacturing and Services); Saman Goudarzi, Elonnai Hickok, Amber Sinha (Banking and Finance); Arindrajit Basu, Elonnai Hickok (Governance); ecosystem mapping by Shweta Mohandas",
    "shweta_role": "ecosystem mapping",
    "type": "report",
    "publisher": "Centre for Internet and Society, India",
@@ -97,7 +97,13 @@
    ],
    "summary": "Artificial Intelligence (AI) is fast emerging as a key technological paradigm in different sectors across the globe including India.",
    "creators": [
-    "Centre for Internet and Society"
+    "Elonnai Hickok",
+    "Amber Sinha",
+    "Yesha Paul",
+    "Udbhav Tiwari",
+    "Geethanjali Jujjavarapu",
+    "Saman Goudarzi",
+    "Arindrajit Basu"
    ],
    "contributors": [
     {
