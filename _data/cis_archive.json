@@ -1,0 +1,1239 @@
+{
+ "excluded": {
+  "guide-to-personal-data-protection-bill": "Written by Shweta Reddy, not Shweta Mohandas."
+ },
+ "works": [
+  {
+   "id": "2017-12-16-ai-and-healthcare-in-india-looking-forward",
+   "title": "AI and Healthcare in India: Looking Forward",
+   "date": "2017-12-16",
+   "authors": "Shweta Mohandas",
+   "shweta_role": "author",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/ai-and-healthcare-in-india-looking-forward",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2017-12-16-ai-and-healthcare-in-india-looking-forward/ai-and-healthcare-report.pdf",
+     "source_url": "https://cis-india.org/internet-governance/files/ai-and-healthcare-report",
+     "bytes": 75641,
+     "sha256": "eccde6603be1518dc6606884f89ec55cb18724604119e3978d6c4afa5197aa6a",
+     "wayback": "http://web.archive.org/web/20250317111818/https://cis-india.org/internet-governance/files/ai-and-healthcare-report"
+    },
+    {
+     "file": "/assets/writing/cis/2017-12-16-ai-and-healthcare-in-india-looking-forward/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/ai-and-healthcare-in-india-looking-forward",
+     "bytes": 69681,
+     "sha256": "1033fdb44549052ab6cbb8db9c0e44e011ddd252b903b0e0c3f75697a842bec2",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260607022519/https://cis-india.org/internet-governance/blog/ai-and-healthcare-in-india-looking-forward"
+    }
+   ],
+   "summary": "This Report provides an overview of the proceedings of the Roundtable on Artificial Intelligence (AI) and healthcare in India: Looking Forward (hereinafter referred to as ‘the Roundtable’), conducted at The Energy Resource Institute (TERI), in Bangalore on November 30, 2017.",
+   "creators": [
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20260607022519/https://cis-india.org/internet-governance/blog/ai-and-healthcare-in-india-looking-forward"
+  },
+  {
+   "id": "2018-01-26-ai-in-india-compendium",
+   "title": "Artificial Intelligence in India: A Compendium",
+   "date": "2018-01-26",
+   "authors": "Centre for Internet & Society",
+   "shweta_role": "ecosystem mapping",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/artificial-intelligence-in-india-a-compendium",
+   "licence": "CC BY 4.0",
+   "zenodo": "ask",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2018-01-26-ai-in-india-compendium/AIManufacturingandServices_Report_02.pdf",
+     "source_url": "https://cis-india.org/internet-governance/files/AIManufacturingandServices_Report_02.pdf",
+     "bytes": 698586,
+     "sha256": "b76f1401f3203d0d9e071a1775d039bfd898ebc93cd855414c32a794746a1217",
+     "title": "AI and the Manufacturing and Services Industry in India",
+     "credits": "Report by Geethanjali Jujjavarapu, Elonnai Hickok, Amber Sinha; mapping by Shweta Mohandas and Sidharth Ray",
+     "wayback": "http://web.archive.org/web/20260519230025/https://cis-india.org/internet-governance/files/AIManufacturingandServices_Report_02.pdf/"
+    },
+    {
+     "file": "/assets/writing/cis/2018-01-26-ai-in-india-compendium/ai-and-healthcare-report.pdf",
+     "source_url": "https://cis-india.org/internet-governance/ai-and-healthcare-report",
+     "bytes": 402376,
+     "sha256": "3a82957a4ecb1882698cd1be22a4be801ad1b4eae0cca7f21efc6749fa11c629",
+     "title": "Artificial Intelligence in the Healthcare Industry in India",
+     "credits": "Report by Yesha Paul, Elonnai Hickok, Amber Sinha, Udbhav Tiwari; ecosystem mapping by Shweta Mohandas, Sidharth Ray, Elonnai Hickok",
+     "wayback": "http://web.archive.org/web/20250304164803/https://cis-india.org/internet-governance/ai-and-healthcare-report"
+    },
+    {
+     "file": "/assets/writing/cis/2018-01-26-ai-in-india-compendium/ai-in-banking-and-finance.pdf",
+     "source_url": "https://cis-india.org/internet-governance/files/ai-in-banking-and-finance",
+     "bytes": 603805,
+     "sha256": "7800f6a23127e2c21d397812527f39d98955b23ea32cde87aedd7684e8de9807",
+     "title": "AI in Banking and Finance (working draft)",
+     "credits": "Report by Saman Goudarzi, Elonnai Hickok, Amber Sinha; edited by Shyam Ponappa; mapping by Shweta Mohandas",
+     "wayback": "https://web.archive.org/web/20260519223656/https://cis-india.org/internet-governance/files/ai-in-banking-and-finance/"
+    },
+    {
+     "file": "/assets/writing/cis/2018-01-26-ai-in-india-compendium/ai-and-governance-case-study-pdf.pdf",
+     "source_url": "https://cis-india.org/internet-governance/ai-and-governance-case-study-pdf",
+     "bytes": 670314,
+     "sha256": "fe3d8a8a1dd987149e06478c64b41d347b467e22bdf5fa7c6021985156a74a6a",
+     "title": "Artificial Intelligence in the Governance Sector in India (working draft)",
+     "credits": "Report by Arindrajit Basu, Elonnai Hickok; ecosystem mapping by Shweta Mohandas, Anamika Kundu",
+     "wayback": "http://web.archive.org/web/20250304233902/https://cis-india.org/internet-governance/ai-and-governance-case-study-pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2018-01-26-ai-in-india-compendium/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/artificial-intelligence-in-india-a-compendium",
+     "bytes": 75942,
+     "sha256": "b7b5707b3f011edd153a4b2763e010717c70ed89e53d7f086661fef3748d37e5",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251015015324/https://cis-india.org/internet-governance/blog/artificial-intelligence-in-india-a-compendium"
+    }
+   ],
+   "summary": "Artificial Intelligence (AI) is fast emerging as a key technological paradigm in different sectors across the globe including India.",
+   "creators": [
+    "Centre for Internet and Society"
+   ],
+   "contributors": [
+    {
+     "name": "Shweta Mohandas",
+     "role": "Researcher"
+    }
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20251015015324/https://cis-india.org/internet-governance/blog/artificial-intelligence-in-india-a-compendium"
+  },
+  {
+   "id": "2018-03-11-ai-ml-and-cyber-security-in-india",
+   "title": "People Driven and Tech Enabled – How AI and ML are Changing the Future of Cyber Security in India",
+   "date": "2018-03-11",
+   "authors": "Shweta Mohandas",
+   "shweta_role": "author",
+   "type": "article",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/people-driven-and-tech-enabled-2013-how-ai-and-ml-are-changing-the-future-of-cyber-security-in-india",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2018-03-11-ai-ml-and-cyber-security-in-india/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/people-driven-and-tech-enabled-2013-how-ai-and-ml-are-changing-the-future-of-cyber-security-in-india",
+     "bytes": 119537,
+     "sha256": "f9c8f847a24e986cc20953d01c473b651e77bcd110f74e4c2e703e82590b9033",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251005231312/https://cis-india.org/internet-governance/blog/people-driven-and-tech-enabled-2013-how-ai-and-ml-are-changing-the-future-of-cyber-security-in-india"
+    }
+   ],
+   "summary": "On the 27th of February, Peter Sparkes the Senior Director, Cyber Security Services, Symantec conducted a webinar on the ‘5 Essentials of Every Next-Gen SOC’.  In this webinar, he evaluated the problems that Security Operations Centers (SOCs) are currently facing, and explored possible solutions to these problems. The webinar also put emphasis on AI and ML as tools to improve cyber security. This blog draws key insights from the webinar, and explains how AI and ML can improve the cyber security process of Indian enterprises.",
+   "creators": [
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20251005231312/https://cis-india.org/internet-governance/blog/people-driven-and-tech-enabled-2013-how-ai-and-ml-are-changing-the-future-of-cyber-security-in-india"
+  },
+  {
+   "id": "2018-06-13-niti-aayog-ai-discussion-paper",
+   "title": "NITI Aayog Discussion Paper: An aspirational step towards India’s AI policy",
+   "date": "2018-06-13",
+   "authors": "Sunil Abraham, Elonnai Hickok, Amber Sinha, Swaraj Barooah, Shweta Mohandas, Pranav M Bidare, Swagam Dasgupta, Vishnu Ramachandran and Senthil Kumar",
+   "shweta_role": "co-author",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/niti-aayog-discussion-paper-an-aspirational-step-towards-india2019s-ai-policy",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2018-06-13-niti-aayog-ai-discussion-paper/niti-aayog-discussion-paper.pdf",
+     "source_url": "https://cis-india.org/internet-governance/files/niti-aayog-discussion-paper",
+     "bytes": 391250,
+     "sha256": "6060dbbd119c658e09a779e040a82121de21ff5de8e8d2ef40e79ab399e6065d",
+     "wayback": "http://web.archive.org/web/20260519213906/https://cis-india.org/internet-governance/files/niti-aayog-discussion-paper"
+    },
+    {
+     "file": "/assets/writing/cis/2018-06-13-niti-aayog-ai-discussion-paper/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/niti-aayog-discussion-paper-an-aspirational-step-towards-india2019s-ai-policy",
+     "bytes": 149501,
+     "sha256": "673af19acaea1d30d8bddd1cee31c1c9f646f52a70d65df850ab93c52586264c",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260308150503/https://cis-india.org/internet-governance/blog/niti-aayog-discussion-paper-an-aspirational-step-towards-india2019s-ai-policy"
+    }
+   ],
+   "summary": "The National Strategy for Artificial Intelligence — a discussion paper on India’s path forward in AI, is a welcome step towards a comprehensive document that reflects the government's AI ambitions. The 115-page discussion paper attempts to be an all encompassing document looking at a host of AI related issues including privacy, security, ethics, fairness, transparency and accountability.",
+   "creators": [
+    "Sunil Abraham",
+    "Elonnai Hickok",
+    "Amber Sinha",
+    "Swaraj Barooah",
+    "Shweta Mohandas",
+    "Pranav M Bidare",
+    "Swagam Dasgupta",
+    "Vishnu Ramachandran",
+    "Senthil Kumar"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20260308150503/https://cis-india.org/internet-governance/blog/niti-aayog-discussion-paper-an-aspirational-step-towards-india2019s-ai-policy"
+  },
+  {
+   "id": "2018-06-27-ai-task-force-report",
+   "title": "The AI Task Force Report - The first steps towards India’s AI framework",
+   "date": "2018-06-27",
+   "authors": "Elonnai Hickok, Shweta Mohandas and Swaraj Paul Barooah",
+   "shweta_role": "co-author",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/the-ai-task-force-report-the-first-steps-towards-indias-ai-framework",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2018-06-27-ai-task-force-report/ai-task-force-report.pdf",
+     "source_url": "https://cis-india.org/internet-governance/files/ai-task-force-report.pdf",
+     "bytes": 168781,
+     "sha256": "ec3a0ab1abf9f845db029161691ec34d7a9f902bb6be4ef3ea6702c07e78519d",
+     "wayback": "http://web.archive.org/web/20250304124323/https://cis-india.org/internet-governance/files/ai-task-force-report.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2018-06-27-ai-task-force-report/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/the-ai-task-force-report-the-first-steps-towards-indias-ai-framework",
+     "bytes": 190233,
+     "sha256": "01f42502cce3ffbda3ab479f1f677f43406c82dcf305a95eda52eaae5fd0b5f2",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251014193312/https://cis-india.org/internet-governance/blog/the-ai-task-force-report-the-first-steps-towards-indias-ai-framework"
+    }
+   ],
+   "summary": "The Task Force on Artificial Intelligence was established by the Ministry of Commerce and Industry to leverage AI for economic benefits, and provide policy recommendations on the deployment of AI for India.",
+   "creators": [
+    "Elonnai Hickok",
+    "Shweta Mohandas",
+    "Swaraj Paul Barooah"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20251014193312/https://cis-india.org/internet-governance/blog/the-ai-task-force-report-the-first-steps-towards-indias-ai-framework"
+  },
+  {
+   "id": "2018-07-28-comments-pdp-bill-2018",
+   "title": "Comments to The Personal Data Protection Bill",
+   "date": "2018-07-28",
+   "authors": "Amber Sinha, Elonnai Hickok, Shweta Mohandas, Arindrajit Basu; inputs from Pranesh Prakash; edited by Pranav M. Bidare",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/comments-to-the-personal-data-protection-bill",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2018-07-28-comments-pdp-bill-2018/comments-the-personal-data-protection-bill.pdf",
+     "source_url": "https://cis-india.org/internet-governance/comments-the-personal-data-protection-bill",
+     "bytes": 414761,
+     "sha256": "69bf65dc27dbc3876878ef2dabb14510ba05525580667e1c81b21a01438914d9",
+     "wayback": "http://web.archive.org/web/20260113054913/https://cis-india.org/internet-governance/comments-the-personal-data-protection-bill"
+    },
+    {
+     "file": "/assets/writing/cis/2018-07-28-comments-pdp-bill-2018/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/comments-to-the-personal-data-protection-bill",
+     "bytes": 53742,
+     "sha256": "4bdd4aaab37da0a668a823f0f2e24749a5f6e9aa04d571c2f4906fb5a0a83112",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251215115142/https://cis-india.org/internet-governance/comments-to-the-personal-data-protection-bill"
+    }
+   ],
+   "summary": "CIS has conducted extensive research into the areas privacy, data protection, data security, and was also a member of the Committee of Experts constituted under Justice A P Shah. CIS has also been cited multiple times in the Report of the Committee of Experts led by Justice Srikrishna. CIS values the fundamental principles of justice, equality, freedom and economic development. This submission is consistent with CIS’ commitment to these values, the safeguarding of general public interest and the protection of individuals’ right to privacy and data protection. Accordingly, the comments in this submission aim to further these principles. We welcome the opportunity provided to our comments on the Bill and we hope that the final Bill will consider the interests of all the stakeholders to ensure a Bill that protects the privacy of the individual while encouraging a free and fair economy.",
+   "creators": [
+    "Amber Sinha",
+    "Elonnai Hickok",
+    "Shweta Mohandas",
+    "Arindrajit Basu"
+   ],
+   "contributors": [
+    {
+     "name": "Pranesh Prakash",
+     "role": "Other"
+    },
+    {
+     "name": "Pranav M. Bidare",
+     "role": "Editor"
+    }
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20251215115142/https://cis-india.org/internet-governance/comments-to-the-personal-data-protection-bill"
+  },
+  {
+   "id": "2018-12-27-interception-order-newslaundry",
+   "title": "Is the new ‘interception’ order old wine in a new bottle?",
+   "date": "2018-12-27",
+   "authors": "Elonnai Hickok, Vipul Kharbanda, Shweta Mohandas and Pranav M. Bidare",
+   "shweta_role": "co-author",
+   "type": "op-ed",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/newslaundry-elonnai-hickok-vipul-kharbanda-shweta-mohandas-and-pranav-bidare-december-27-2018-is-the-new-interception-order-old-wine-in-a-new-bottle",
+   "licence": "CC BY 4.0",
+   "zenodo": "no",
+   "first_published": "Newslaundry",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2018-12-27-interception-order-newslaundry/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/newslaundry-elonnai-hickok-vipul-kharbanda-shweta-mohandas-and-pranav-bidare-december-27-2018-is-the-new-interception-order-old-wine-in-a-new-bottle",
+     "bytes": 168596,
+     "sha256": "fde7538969831078ae13a2a71ec335a2a948c72bf1d61a2ade4aabc2f6d5718f",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260308154022/https://cis-india.org/internet-governance/blog/newslaundry-elonnai-hickok-vipul-kharbanda-shweta-mohandas-and-pranav-bidare-december-27-2018-is-the-new-interception-order-old-wine-in-a-new-bottle"
+    }
+   ],
+   "summary": "The government could always authorise intelligence agencies to intercept and monitor communications, but the lack of clarity is problematic.",
+   "creators": [
+    "Elonnai Hickok",
+    "Vipul Kharbanda",
+    "Shweta Mohandas",
+    "Pranav M. Bidare"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20260308154022/https://cis-india.org/internet-governance/blog/newslaundry-elonnai-hickok-vipul-kharbanda-shweta-mohandas-and-pranav-bidare-december-27-2018-is-the-new-interception-order-old-wine-in-a-new-bottle"
+  },
+  {
+   "id": "2019-01-14-dna-bill-newslaundry",
+   "title": "The DNA Bill has a sequence of problems that need to be resolved",
+   "date": "2019-01-14",
+   "authors": "Shweta Mohandas and Elonnai Hickok",
+   "shweta_role": "co-author",
+   "type": "op-ed",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/newslaundry-elonnai-hickok-and-shweta-mohandas-january-14-2019-dna-bill-has-a-sequence-of-problems-that-need-to-be-resolved",
+   "licence": "CC BY 4.0",
+   "zenodo": "no",
+   "first_published": "Newslaundry",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2019-01-14-dna-bill-newslaundry/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/newslaundry-elonnai-hickok-and-shweta-mohandas-january-14-2019-dna-bill-has-a-sequence-of-problems-that-need-to-be-resolved",
+     "bytes": 97958,
+     "sha256": "f14d9d4e1d3e0c6bca081449f5f8cb196ee133256b0985b0e5125d3913ac3782",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251206032543/https://cis-india.org/internet-governance/blog/newslaundry-elonnai-hickok-and-shweta-mohandas-january-14-2019-dna-bill-has-a-sequence-of-problems-that-need-to-be-resolved"
+    }
+   ],
+   "summary": "In its current form, it’s far from comprehensive and fails to adequately address privacy and security concerns.",
+   "creators": [
+    "Shweta Mohandas",
+    "Elonnai Hickok"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20251206032543/https://cis-india.org/internet-governance/blog/newslaundry-elonnai-hickok-and-shweta-mohandas-january-14-2019-dna-bill-has-a-sequence-of-problems-that-need-to-be-resolved"
+  },
+  {
+   "id": "2019-04-30-fintech-privacy-and-security-commitments",
+   "title": "FinTech in India: A Study of Privacy and Security Commitments",
+   "date": "2019-04-30",
+   "authors": "Aayush Rathi and Shweta Mohandas",
+   "shweta_role": "co-author",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/aayush-rathi-and-shweta-mohandas-april-30-2019-fintech-in-india-a-study-of-privacy-and-security-commitments",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2019-04-30-fintech-privacy-and-security-commitments/Hewlett-A-study-of-FinTech-companies-and-their-privacy-policies.pdf",
+     "source_url": "https://cis-india.org/internet-governance/files/Hewlett%20A%20study%20of%20FinTech%20companies%20and%20their%20privacy%20policies.pdf",
+     "bytes": 1616610,
+     "sha256": "e2b3ae2d0fc7165b7819762e31b89a22f2066297ad0d51dba4b8596c8526078b",
+     "wayback": "http://web.archive.org/web/20250710013850/https://cis-india.org/internet-governance/files/Hewlett%20A%20study%20of%20FinTech%20companies%20and%20their%20privacy%20policies.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2019-04-30-fintech-privacy-and-security-commitments/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/aayush-rathi-and-shweta-mohandas-april-30-2019-fintech-in-india-a-study-of-privacy-and-security-commitments",
+     "bytes": 76229,
+     "sha256": "65e505abb86788120b7027d64c62c86264b5cea1fcd2205930eb9c9c2bfaf8da",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251017132846/https://cis-india.org/internet-governance/blog/aayush-rathi-and-shweta-mohandas-april-30-2019-fintech-in-india-a-study-of-privacy-and-security-commitments"
+    }
+   ],
+   "summary": "The unprecedented growth of the fintech space in India has concomitantly come with regulatory challenges around inter alia privacy and security concerns. This report studies the privacy policies of 48 fintech companies operating in India to better understand some of these concerns.",
+   "creators": [
+    "Aayush Rathi",
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20251017132846/https://cis-india.org/internet-governance/blog/aayush-rathi-and-shweta-mohandas-april-30-2019-fintech-in-india-a-study-of-privacy-and-security-commitments"
+  },
+  {
+   "id": "2019-06-30-sep-litigation-joining-the-dots",
+   "title": "Joining the Dots in India's Big-Ticket Mobile Phone SEP Litigation",
+   "date": "2019-06-30",
+   "authors": "Rohini Lakshané and Shweta Mohandas",
+   "shweta_role": "co-author",
+   "type": "article",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/a2k/blogs/rohini-lakshane-and-shweta-mohandas-june-30-2019-joining-the-dots-in-india-s-big-ticket-mobile-phone-sep-litigation",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "also": "SSRN: https://ssrn.com/abstract=3120364",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2019-06-30-sep-litigation-joining-the-dots/web-page.pdf",
+     "source_url": "https://cis-india.org/a2k/blogs/rohini-lakshane-and-shweta-mohandas-june-30-2019-joining-the-dots-in-india-s-big-ticket-mobile-phone-sep-litigation",
+     "bytes": 71944,
+     "sha256": "057729a84c145ffd09084c9355a010436a8ef1a5117c3a593fbbfcedba96329d",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260919081120/https://cis-india.org/a2k/blogs/rohini-lakshane-and-shweta-mohandas-june-30-2019-joining-the-dots-in-india-s-big-ticket-mobile-phone-sep-litigation"
+    }
+   ],
+   "summary": "Rohini Lakshané and Shweta Mohandas have published their last update to this paper that chronicles mobile device SEP litigation in India. All developments in the lawsuits filed in the Delhi High Court and complaints made to the CCI that were published in reliable sources till 20 September 2018 are mentioned in this paper. The paper was an output under the Pervasive Technologies project.",
+   "creators": [
+    "Rohini Lakshané",
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20260919081120/https://cis-india.org/a2k/blogs/rohini-lakshane-and-shweta-mohandas-june-30-2019-joining-the-dots-in-india-s-big-ticket-mobile-phone-sep-litigation"
+  },
+  {
+   "id": "2019-07-30-fintech-privacy-policies-the-wire",
+   "title": "In India, Privacy Policies of Fintech Companies Pay Lip Service to User Rights",
+   "date": "2019-07-30",
+   "authors": "Shweta Mohandas",
+   "shweta_role": "author",
+   "type": "op-ed",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/the-wire-shweta-mohandas-july-30-2019-in-india-privacy-policies-of-fintech-companies-pay-lip-service-to-user-rights",
+   "licence": "CC BY 4.0",
+   "zenodo": "no",
+   "first_published": "The Wire",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2019-07-30-fintech-privacy-policies-the-wire/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/the-wire-shweta-mohandas-july-30-2019-in-india-privacy-policies-of-fintech-companies-pay-lip-service-to-user-rights",
+     "bytes": 93300,
+     "sha256": "a7db3f1755994d7c259670a8732065e30a8b113336bd8ef4096fd7086c5f1132",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260224221745/https://cis-india.org/internet-governance/blog/the-wire-shweta-mohandas-july-30-2019-in-india-privacy-policies-of-fintech-companies-pay-lip-service-to-user-rights"
+    }
+   ],
+   "related": "The full study is filed under 2019-04-30-fintech-privacy-and-security-commitments.",
+   "summary": "A study of the privacy policies of 48 fintech companies that operate in India shows that none comply with even the basic requirements of the IT Rules, 2011.",
+   "creators": [
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20260224221745/https://cis-india.org/internet-governance/blog/the-wire-shweta-mohandas-july-30-2019-in-india-privacy-policies-of-fintech-companies-pay-lip-service-to-user-rights"
+  },
+  {
+   "id": "2019-10-09-ai-for-good-unbox-workshop",
+   "title": "AI for Good",
+   "date": "2019-10-09",
+   "authors": "Shweta Mohandas and Saumyaa Naidu",
+   "shweta_role": "co-author",
+   "type": "event-report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/ai-for-good-event-report-on-workshop-conducted-at-unbox-festival",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2019-10-09-ai-for-good-unbox-workshop/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/ai-for-good-event-report-on-workshop-conducted-at-unbox-festival",
+     "bytes": 279623,
+     "sha256": "e378daf69e2f8abdf79e3ad07d3c1e62625ea69e19814eb7cc4e3ace19e29035",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251009211940/https://cis-india.org/internet-governance/blog/ai-for-good-event-report-on-workshop-conducted-at-unbox-festival"
+    }
+   ],
+   "summary": "CIS organised a workshop titled ‘AI for Good’ at the Unbox Festival in Bangalore from 15th to 17th February, 2019. The workshop was led by Shweta Mohandas and Saumyaa Naidu. In the hour long workshop, the participants were asked to imagine an AI based product to bring forward the idea of ‘AI for social good’.",
+   "creators": [
+    "Shweta Mohandas",
+    "Saumyaa Naidu"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20251009211940/https://cis-india.org/internet-governance/blog/ai-for-good-event-report-on-workshop-conducted-at-unbox-festival"
+  },
+  {
+   "id": "2019-12-05-making-voices-heard-announcement",
+   "title": "Making Voices Heard: Privacy, Inclusivity, and Accessibility of Voice Interfaces in India",
+   "date": "2019-12-05",
+   "authors": "Shweta Mohandas",
+   "shweta_role": "author",
+   "type": "article",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/raw/making-voices-heard-project-announcement",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2019-12-05-making-voices-heard-announcement/web-page.pdf",
+     "source_url": "https://cis-india.org/raw/making-voices-heard-project-announcement",
+     "bytes": 2696050,
+     "sha256": "b27502c7b6fd52682b205010d53f3ee01b55fe4a5ba503a257b977676d56c0be",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260510045732/https://cis-india.org/raw/making-voices-heard-project-announcement"
+    }
+   ],
+   "summary": "We believe that voice interfaces have the potential to democratise the use of internet by addressing barriers such as accessibility concerns, lack of abilities of reading and writing on digital text interfaces, and lack of options for people to interact with digital devices in their own languages. Through the Making Voice Heard Project supported by Mozilla Corporation,  we will examine the current landscape of voice interfaces in India.",
+   "creators": [
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20260510045732/https://cis-india.org/raw/making-voices-heard-project-announcement"
+  },
+  {
+   "id": "2020-02-12-comments-pdp-bill-2019",
+   "title": "Comments to the Personal Data Protection Bill 2019",
+   "date": "2020-02-12",
+   "authors": "Amber Sinha, Elonnai Hickok, Pallavi Bedi, Shweta Mohandas, Tanaya Rajwade",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/comments-to-the-personal-data-protection-bill-2019",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2020-02-12-comments-pdp-bill-2019/cis-general-comments-to-the-pdp-bill-2019.pdf",
+     "source_url": "https://cis-india.org/accessibility/blog/cis-general-comments-to-the-pdp-bill-2019",
+     "bytes": 104106,
+     "sha256": "157a8e9cac381658a321649ebf84e782702ab39f8dc3372bde2c358fefa93fda",
+     "wayback": "http://web.archive.org/web/20250304050539/https://cis-india.org/accessibility/blog/cis-general-comments-to-the-pdp-bill-2019"
+    },
+    {
+     "file": "/assets/writing/cis/2020-02-12-comments-pdp-bill-2019/cis-comments-pdp-bill-2019.pdf",
+     "source_url": "https://cis-india.org/accessibility/blog/cis-comments-pdp-bill-2019",
+     "bytes": 458925,
+     "sha256": "d87bcb2166da492bf2d8c043d873b1d932588c0c136d9001aab1c58df64d90c7",
+     "wayback": "http://web.archive.org/web/20251021103607/https://cis-india.org/accessibility/blog/cis-comments-pdp-bill-2019"
+    },
+    {
+     "file": "/assets/writing/cis/2020-02-12-comments-pdp-bill-2019/annotated-ver-pdp-bill-2019.pdf",
+     "source_url": "https://cis-india.org/accessibility/blog/annotated-ver-pdp-bill-2019",
+     "bytes": 352438,
+     "sha256": "4f3bac683cde405621ffb0fe000b8516082abcdf778a216ddc759ec53bb7e63a",
+     "wayback": "http://web.archive.org/web/20250304190614/https://cis-india.org/accessibility/blog/annotated-ver-pdp-bill-2019"
+    },
+    {
+     "file": "/assets/writing/cis/2020-02-12-comments-pdp-bill-2019/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/comments-to-the-personal-data-protection-bill-2019",
+     "bytes": 170489,
+     "sha256": "ced334970011706d0b34bb2e3424ca77e929eab2e35cf64ca6c2974182fe25c6",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260419212421/https://cis-india.org/internet-governance/blog/comments-to-the-personal-data-protection-bill-2019"
+    }
+   ],
+   "summary": "The Personal Data Protection Bill, 2019 was introduced in the Lok Sabha on December 11, 2019.",
+   "creators": [
+    "Amber Sinha",
+    "Elonnai Hickok",
+    "Pallavi Bedi",
+    "Shweta Mohandas",
+    "Tanaya Rajwade"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20260419212421/https://cis-india.org/internet-governance/blog/comments-to-the-personal-data-protection-bill-2019"
+  },
+  {
+   "id": "2020-10-05-comments-ndhm-health-data-policy",
+   "title": "Comments to National Digital Health Mission: Health Data Management Policy",
+   "date": "2020-10-05",
+   "authors": "Shweta Mohandas, Pallavi Bedi, Shweta Reddy, and Saumyaa Naidu",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/comments-to-national-digital-health-mission-health-data-management-policy",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2020-10-05-comments-ndhm-health-data-policy/comments-to-national-digital-health-mission-health-data-management-policy-pdf.pdf",
+     "source_url": "https://cis-india.org/internet-governance/comments-to-national-digital-health-mission-health-data-management-policy-pdf",
+     "bytes": 213117,
+     "sha256": "d26739da5dd8b318d13ef208d5108b24e9f7229656e1a1fa89583e534013259c",
+     "wayback": "http://web.archive.org/web/20250304183632/https://cis-india.org/internet-governance/comments-to-national-digital-health-mission-health-data-management-policy-pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2020-10-05-comments-ndhm-health-data-policy/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/comments-to-national-digital-health-mission-health-data-management-policy",
+     "bytes": 55928,
+     "sha256": "143f45cdaaf1da4d94eeb1e90808254cc04e9cae26df9a1ecf55a44eb6d38ff3",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20250803060743/https://cis-india.org/internet-governance/blog/comments-to-national-digital-health-mission-health-data-management-policy"
+    }
+   ],
+   "summary": "CIS has submitted comments to the National Health Data Management Policy. We welcome the opportunity provided to our comments on the Policy and we hope that the final Policy will consider the interests of all the stakeholders to ensure that it protects the privacy of the individual while encouraging a digital health ecosystem.",
+   "creators": [
+    "Shweta Mohandas",
+    "Pallavi Bedi",
+    "Shweta Reddy",
+    "Saumyaa Naidu"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20250803060743/https://cis-india.org/internet-governance/blog/comments-to-national-digital-health-mission-health-data-management-policy"
+  },
+  {
+   "id": "2020-11-12-pdp-bill-privacy-by-design",
+   "title": "The PDP Bill 2019 Through the Lens of Privacy by Design",
+   "date": "2020-11-12",
+   "authors": "Saumyaa Naidu, Akash Sheshadri, Shweta Mohandas, and Pranav M Bidare; Edited by Arindrajit Basu, Shweta Reddy; With inputs from Amber Sinha",
+   "shweta_role": "co-author",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/the-pdp-bill-2019-through-the-lens-of-privacy-by-design",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2020-11-12-pdp-bill-privacy-by-design/the-pdp-bill-2019-through-the-lens-of-privacy-by-design.pdf",
+     "source_url": "https://cis-india.org/internet-governance/the-pdp-bill-2019-through-the-lens-of-privacy-by-design/at_download/file",
+     "bytes": 322137,
+     "sha256": "63f7fba2ebd101b714a7c6c4ea1d5c6a37f29378291ac794097848d16f91edd6",
+     "wayback": "http://web.archive.org/web/20250304220551/https://cis-india.org/internet-governance/the-pdp-bill-2019-through-the-lens-of-privacy-by-design/at_download/file"
+    },
+    {
+     "file": "/assets/writing/cis/2020-11-12-pdp-bill-privacy-by-design/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/the-pdp-bill-2019-through-the-lens-of-privacy-by-design",
+     "bytes": 96387,
+     "sha256": "da572039622d238110a6b0ce595fb68cd137dd7ae027ea87dbda5c39e07b662f",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251008110739/https://cis-india.org/internet-governance/blog/the-pdp-bill-2019-through-the-lens-of-privacy-by-design"
+    }
+   ],
+   "summary": "This paper evaluates the PDP Bill based on the Privacy by Design approach. It examines the implications of Bill in terms of the data ecosystem it may lead to, and the visual interface design in digital platforms. This paper focuses on the notice and consent communication suggested by the Bill, and the role and accountability of design in its interpretation.",
+   "creators": [
+    "Saumyaa Naidu",
+    "Akash Sheshadri",
+    "Shweta Mohandas",
+    "Pranav M Bidare"
+   ],
+   "contributors": [
+    {
+     "name": "Arindrajit Basu",
+     "role": "Editor"
+    },
+    {
+     "name": "Shweta Reddy",
+     "role": "Editor"
+    },
+    {
+     "name": "Amber Sinha",
+     "role": "Other"
+    }
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20251008110739/https://cis-india.org/internet-governance/blog/the-pdp-bill-2019-through-the-lens-of-privacy-by-design"
+  },
+  {
+   "id": "2020-11-30-comments-depa",
+   "title": "Comments and Recommendations to the Data Empowerment and Protection Architecture (DEPA)",
+   "date": "2020-11-30",
+   "authors": "Shweta Reddy, Pallavi Bedi, Anubha Sinha, Shweta Mohandas",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/depacomments1",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2020-11-30-comments-depa/depacomments1.pdf",
+     "source_url": "https://cis-india.org/depacomments1",
+     "bytes": 167958,
+     "sha256": "33525080ca03ac72a66a543953c5a4c8737757a9fd6030da7ce87d7e2510625c",
+     "wayback": "http://web.archive.org/web/20250305002936/https://cis-india.org/depacomments1"
+    }
+   ],
+   "creators": [
+    "Shweta Reddy",
+    "Pallavi Bedi",
+    "Anubha Sinha",
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "report",
+   "summary": "The Centre for Internet and Society's comments and recommendations on the draft Data Empowerment and Protection Architecture (DEPA), submitted on 30 November 2020.",
+   "summary_written_for_archive": true,
+   "wayback": "http://web.archive.org/web/20250305002936/https://cis-india.org/depacomments1"
+  },
+  {
+   "id": "2020-12-30-inputs-npd-governance-framework",
+   "title": "Inputs to the Report on the Non-Personal Data Governance Framework",
+   "date": "2020-12-30",
+   "authors": "Aayush Rathi, Aman Nair, Ambika Tandon, Pallavi Bedi, Sapni Krishna, Shweta Mohandas; reviewed by Sumandro Chattapadhyay",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/raw/inputs-to-report-on-non-personal-data-governance-framework",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2020-12-30-inputs-npd-governance-framework/cis-inputs-to-report-on-non-personal-data-governance-framework.pdf",
+     "source_url": "https://cis-india.org/raw/files/cis-inputs-to-report-on-non-personal-data-governance-framework",
+     "bytes": 181341,
+     "sha256": "ff90d49193100d2c2014a51a07c54a88cecdd2abb49c5680b97aa2176b802965",
+     "wayback": "http://web.archive.org/web/20250304203605/https://cis-india.org/raw/files/cis-inputs-to-report-on-non-personal-data-governance-framework"
+    },
+    {
+     "file": "/assets/writing/cis/2020-12-30-inputs-npd-governance-framework/web-page.pdf",
+     "source_url": "https://cis-india.org/raw/inputs-to-report-on-non-personal-data-governance-framework",
+     "bytes": 172752,
+     "sha256": "1ff3537d6aae0f7a5f6d6d620fc2fce6dd56dbbd4072198fee395e8bfbb22eae",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20250322123357/https://cis-india.org/raw/inputs-to-report-on-non-personal-data-governance-framework/"
+    }
+   ],
+   "summary": "This submission presents a response by researchers at the Centre for Internet and Society, India (CIS) to the draft Report on Non-Personal Data Governance Framework prepared by the Committee of Experts under the Chairmanship of Shri Kris Gopalakrishnan. The inputs are authored by Aayush Rathi, Aman Nair, Ambika Tandon, Pallavi Bedi, Sapni Krishna, and Shweta Mohandas (in alphabetical order), and reviewed by Sumandro Chattapadhyay.",
+   "creators": [
+    "Aayush Rathi",
+    "Aman Nair",
+    "Ambika Tandon",
+    "Pallavi Bedi",
+    "Sapni Krishna",
+    "Shweta Mohandas"
+   ],
+   "contributors": [
+    {
+     "name": "Sumandro Chattapadhyay",
+     "role": "Editor"
+    }
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20250322123357/https://cis-india.org/raw/inputs-to-report-on-non-personal-data-governance-framework/"
+  },
+  {
+   "id": "2020-12-31-workplace-surveillance-in-india",
+   "title": "The Boss Will See You Now - The Growth of Workplace Surveillance in India, is Data Protection Legislation the Answer?",
+   "date": "2020-12-31",
+   "authors": "Shweta Mohandas and Deepika Nandagudi Srinivasa",
+   "shweta_role": "co-author",
+   "type": "article",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/the-boss-will-see-you-now-the-growth-of-workplace-surveillance-in-india-is-data-protection-legislation-the-answer",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2020-12-31-workplace-surveillance-in-india/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/the-boss-will-see-you-now-the-growth-of-workplace-surveillance-in-india-is-data-protection-legislation-the-answer",
+     "bytes": 172050,
+     "sha256": "3e8a30fb70910231feb9e9ba60786818426b480730a52e227698c672ebee2325",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260512085635/https://cis-india.org/internet-governance/blog/the-boss-will-see-you-now-the-growth-of-workplace-surveillance-in-india-is-data-protection-legislation-the-answer"
+    }
+   ],
+   "summary": "The use of pervasive technologies to monitor employees was picking up pace in India, the pandemic accelerated it. The pandemic has changed the way we work either through permanent work from home mandates for those who can work remotely, to heightened social distancing norms for office goers.",
+   "creators": [
+    "Shweta Mohandas",
+    "Deepika Nandagudi Srinivasa"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20260512085635/https://cis-india.org/internet-governance/blog/the-boss-will-see-you-now-the-growth-of-workplace-surveillance-in-india-is-data-protection-legislation-the-answer"
+  },
+  {
+   "id": "2021-04-05-comments-influencer-advertising-guidelines",
+   "title": "Comments and recommendations to the Guidelines for “Influencer Advertising on Digital Media”",
+   "date": "2021-04-05",
+   "authors": "Torsha Sarkar and Shweta Mohandas; edited by Pranav M B; research assistance by Merrin Muhammed",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/comments-and-recommendations-to-the-guidelines-for-201cinfluencer-advertising-on-digital-media201d",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2021-04-05-comments-influencer-advertising-guidelines/influencers-guidelines-comments.pdf",
+     "source_url": "https://cis-india.org/internet-governance/files/influencers-guidelines-comments",
+     "recovered_from": "http://web.archive.org/web/20250808173300/https://cis-india.org/internet-governance/files/influencers-guidelines-comments",
+     "bytes": 227368,
+     "sha256": "3f4417ba95877418b3215134701830be577dfff0ecc631f64ec9f51fbb477932"
+    },
+    {
+     "file": "/assets/writing/cis/2021-04-05-comments-influencer-advertising-guidelines/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/comments-and-recommendations-to-the-guidelines-for-201cinfluencer-advertising-on-digital-media201d",
+     "bytes": 147279,
+     "sha256": "ddcf7c854a1bbc4b98474592d87666ade7fe47de30a0578ecaf5818d27f0424b",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260308184505/https://cis-india.org/internet-governance/blog/comments-and-recommendations-to-the-guidelines-for-201cinfluencer-advertising-on-digital-media201d"
+    }
+   ],
+   "summary": "In February, the Advertising Standards Council of India (ASCI) had issued draft rules for regulation of digital influencers, with an aim to \"understand the peculiarities of [online] advertisements and the way consumers view them\", as well as to ensure that: \"consumers must be able to distinguish when something is being promoted with an intention to influence their opinion or behaviour for an immediate or eventual commercial gain\". In lieu of this, we presented our responses.",
+   "creators": [
+    "Torsha Sarkar",
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "report",
+   "contributors": [
+    {
+     "name": "Pranav M B",
+     "role": "Editor"
+    },
+    {
+     "name": "Merrin Muhammed",
+     "role": "Researcher"
+    }
+   ],
+   "wayback": "http://web.archive.org/web/20260308184505/https://cis-india.org/internet-governance/blog/comments-and-recommendations-to-the-guidelines-for-201cinfluencer-advertising-on-digital-media201d"
+  },
+  {
+   "id": "2022-02-14-comments-data-protection-bill-2021",
+   "title": "CIS Comments and Recommendations on the Data Protection Bill, 2021",
+   "date": "2022-02-14",
+   "authors": "Pallavi Bedi and Shweta Mohandas",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/pallavi-bedi-and-shweta-mohandas-cis-comments-on-data-protection-bill",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2022-02-14-comments-data-protection-bill-2021/general-comments-data-protection-bill.pdf",
+     "source_url": "https://cis-india.org/internet-governance/general-comments-data-protection-bill.pdf",
+     "bytes": 285435,
+     "sha256": "617935489bc7b3db4963e90ea18de841e9e8185eb3ce06c503e9662ce9e2d7a0",
+     "wayback": "http://web.archive.org/web/20260417054946/https://cis-india.org/internet-governance/general-comments-data-protection-bill.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-02-14-comments-data-protection-bill-2021/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/pallavi-bedi-and-shweta-mohandas-cis-comments-on-data-protection-bill",
+     "bytes": 69373,
+     "sha256": "4337b756b461e79412ef7fd0d6f8d08941e420a7386edd875a31442e3826034f",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20250711123809/https://cis-india.org/internet-governance/blog/pallavi-bedi-and-shweta-mohandas-cis-comments-on-data-protection-bill"
+    }
+   ],
+   "summary": "This document is a revised version of the comments we provided on the 2019 Bill on 20 February 2020, with updates based on the amendments in the 2021 Bill.",
+   "creators": [
+    "Pallavi Bedi",
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20250711123809/https://cis-india.org/internet-governance/blog/pallavi-bedi-and-shweta-mohandas-cis-comments-on-data-protection-bill"
+  },
+  {
+   "id": "2022-02-27-comments-indea-2",
+   "title": "Comments on InDEA 2.0",
+   "date": "2022-02-27",
+   "authors": "Divyank Katira, Shweta Mohandas, Shruti Trikanand",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/comments-on-indea-2.0",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2022-02-27-comments-indea-2/comments-on-indea-2-0.pdf",
+     "source_url": "https://cis-india.org/internet-governance/comments-on-indea-2.0",
+     "bytes": 242252,
+     "sha256": "f0a4f03c0dfbf798539564727dc1b27a3e5067a000d2a07ec0175fb53b15cefd",
+     "wayback": "http://web.archive.org/web/20250717001755/https://cis-india.org/internet-governance/comments-on-indea-2.0"
+    }
+   ],
+   "creators": [
+    "Divyank Katira",
+    "Shweta Mohandas",
+    "Shruti Trikanand"
+   ],
+   "zenodo_type": "report",
+   "summary": "The Centre for Internet and Society's comments on the draft India Digital Ecosystem Architecture (InDEA) 2.0, submitted on 27 February 2022.",
+   "summary_written_for_archive": true,
+   "wayback": "http://web.archive.org/web/20250717001755/https://cis-india.org/internet-governance/comments-on-indea-2.0"
+  },
+  {
+   "id": "2022-03-06-childrens-data-ijlt",
+   "title": "Nothing to Kid About – Children's Data Under the New Data Protection Bill",
+   "date": "2022-03-06",
+   "authors": "Shweta Mohandas and Anamika Kundu",
+   "shweta_role": "co-author",
+   "type": "op-ed",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/ijlt-shweta-mohandas-and-anamika-kundu-march-6-2022-nothing-to-kid-about-childrens-data-under-the-new-data-protection-bill",
+   "licence": "CC BY 4.0",
+   "zenodo": "no",
+   "first_published": "Indian Journal of Law and Technology blog",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2022-03-06-childrens-data-ijlt/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/ijlt-shweta-mohandas-and-anamika-kundu-march-6-2022-nothing-to-kid-about-childrens-data-under-the-new-data-protection-bill",
+     "bytes": 119589,
+     "sha256": "6f8364e27e85f76097cc81e43a4ac16a8f0d576836ab51bb03d665cd37d88156",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20250911192051/https://cis-india.org/internet-governance/blog/ijlt-shweta-mohandas-and-anamika-kundu-march-6-2022-nothing-to-kid-about-childrens-data-under-the-new-data-protection-bill"
+    }
+   ],
+   "summary": "The pandemic has forced policymakers to adapt their approach to people's changing practices, from looking at contactless ways of payment to the shifting of educational institutions online.",
+   "creators": [
+    "Shweta Mohandas",
+    "Anamika Kundu"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20250911192051/https://cis-india.org/internet-governance/blog/ijlt-shweta-mohandas-and-anamika-kundu-march-6-2022-nothing-to-kid-about-childrens-data-under-the-new-data-protection-bill"
+  },
+  {
+   "id": "2022-03-30-pdp-bill-pandemic-news9",
+   "title": "Personal Data Protection Bill must examine data collection practices that emerged during pandemic",
+   "date": "2022-03-30",
+   "authors": "Shweta Mohandas and Anamika Kundu",
+   "shweta_role": "co-author",
+   "type": "op-ed",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/news-nine-shweta-mohandas-and-anamika-kundu-personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic",
+   "licence": "CC BY 4.0",
+   "zenodo": "no",
+   "first_published": "News9",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2022-03-30-pdp-bill-pandemic-news9/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/news-nine-shweta-mohandas-and-anamika-kundu-personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic",
+     "bytes": 110107,
+     "sha256": "69377f4ba5ed85b870865777c192c68e41c605f0f60586d4d15e9eb6ae977a6a",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260818212252/https://cis-india.org/internet-governance/blog/news-nine-shweta-mohandas-and-anamika-kundu-personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic"
+    }
+   ],
+   "summary": "The PDP bill is speculated to be introduced during the winter session of the parliament soon. The PDP Bill in its current form provides wide-ranging exemptions which allow government agencies to process citizen’s data in order to fulfil its responsibilities. The bill could ensure that employers have some responsibility towards the data they collect from the employees.",
+   "creators": [
+    "Shweta Mohandas",
+    "Anamika Kundu"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20260818212252/https://cis-india.org/internet-governance/blog/news-nine-shweta-mohandas-and-anamika-kundu-personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic"
+  },
+  {
+   "id": "2022-06-27-making-voices-heard",
+   "title": "Making Voices Heard",
+   "date": "2022-06-27",
+   "authors": "Research by Shweta Mohandas, Saumyaa Naidu, Deepika Nandagudi Srinivasa, Divya Pinheiro, Sweta Bisht",
+   "shweta_role": "author",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/making-voices-heard",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MakingVoicesHeard_FullReport.pdf",
+     "title": "Full report (100 pages)",
+     "source_url": "https://voice.cis-india.org/docs/MakingVoicesHeard_FullReport.pdf",
+     "bytes": 10607358,
+     "sha256": "bfc3ba71d542824002c62d27f9d996de5757490ed6f0468a4673639eaf8aabab",
+     "wayback": "http://web.archive.org/web/20260208145611/https://voice.cis-india.org/docs/MakingVoicesHeard_FullReport.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_PolicyBrief_02.pdf",
+     "title": "Policy brief",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_PolicyBrief_02.pdf",
+     "bytes": 1452837,
+     "sha256": "66bfe22a0417ae94ddffd0e771731db6c0461b695bee266940f5996ed040e0c2",
+     "wayback": "http://web.archive.org/web/20250110060126/http://voice.cis-india.org/docs/MozVoice_PolicyBrief_02.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_DesignBrief_02.pdf",
+     "title": "Design brief",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_DesignBrief_02.pdf",
+     "bytes": 3855509,
+     "sha256": "781ca58903e2504d29fd3dbe86b9dfbba17a560bd0a69a080b75adf61e48d0fb",
+     "wayback": "http://web.archive.org/web/20250109110433/http://voice.cis-india.org/docs/MozVoice_DesignBrief_02.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_CaseStudies_CV_02.pdf",
+     "title": "Case study: Common Voice",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_CaseStudies_CV_02.pdf",
+     "bytes": 570865,
+     "sha256": "8a936c5d25d3c7e448949ce60c5aae81604556c95e961127b096801afd9485d5",
+     "wayback": "http://web.archive.org/web/20250110172958/http://voice.cis-india.org/docs/MozVoice_CaseStudies_CV_02.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_CaseStudies_IndicTTS_01.pdf",
+     "title": "Case study: Indic TTS",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_CaseStudies_IndicTTS_01.pdf",
+     "bytes": 436538,
+     "sha256": "67dd16d79395723b57d28ceb2ae8eac3916c0fd30859d7797cf33c50b62ec777",
+     "wayback": "http://web.archive.org/web/20240814175611/https://voice.cis-india.org/docs/MozVoice_CaseStudies_IndicTTS_01.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_CaseStudies_Niki_02.pdf",
+     "title": "Case study: Niki",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_CaseStudies_Niki_02.pdf",
+     "bytes": 618291,
+     "sha256": "61f676e5952ee8f5606759d07e665b13c70e0d9c1d32bab506b9c4ddd04fa62c",
+     "wayback": "http://web.archive.org/web/20240814155146/https://voice.cis-india.org/docs/MozVoice_CaseStudies_Niki_02.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_LitSurvey_Accessibility_01.pdf",
+     "title": "Literature survey: accessibility",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_LitSurvey_Accessibility_01.pdf",
+     "bytes": 258743,
+     "sha256": "9b3399ba4fb288e7a389f6d9feeed61595cef818a7ce5414c16acd839661979c",
+     "wayback": "http://web.archive.org/web/20240814165150/https://voice.cis-india.org/docs/MozVoice_LitSurvey_Accessibility_01.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_LitSurvey_Evolution_01.pdf",
+     "title": "Literature survey: evolution of voice interfaces",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_LitSurvey_Evolution_01.pdf",
+     "bytes": 278280,
+     "sha256": "9e306feec68a107816b0eb4bf23e4335b467d67e4c799dcc9434a4cea9d52680",
+     "wayback": "http://web.archive.org/web/20240814160259/https://voice.cis-india.org/docs/MozVoice_LitSurvey_Evolution_01.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_LitSurvey_Languages_01.pdf",
+     "title": "Literature survey: languages",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_LitSurvey_Languages_01.pdf",
+     "bytes": 360996,
+     "sha256": "1c47951ced28dddd9582d433c8e15348ec47af54030b0986a5cd5afda8becb06",
+     "wayback": "http://web.archive.org/web/20240814165002/https://voice.cis-india.org/docs/MozVoice_LitSurvey_Languages_01.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/MozVoice_LitSurvey_Privacy_01.pdf",
+     "title": "Literature survey: privacy",
+     "source_url": "https://voice.cis-india.org/docs/MozVoice_LitSurvey_Privacy_01.pdf",
+     "bytes": 266239,
+     "sha256": "0e156056453aff8538e7e20e594ba05d9edf611e9daf6572c7546e50247f1853",
+     "wayback": "http://web.archive.org/web/20260208144051/https://voice.cis-india.org/docs/MozVoice_LitSurvey_Privacy_01.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2022-06-27-making-voices-heard/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/making-voices-heard",
+     "bytes": 227898,
+     "sha256": "80281fd134c115b332fd1dd580962da0326202c8b78d0af241cfdfa75e806541",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20261002121740/https://cis-india.org/internet-governance/blog/making-voices-heard"
+    }
+   ],
+   "also": "Project site: https://voice.cis-india.org/ (source: https://github.com/cis-india/mozvoice)",
+   "summary": "We are happy to announce the launch of our final report on the study ‘Making Voices Heard: Privacy, Inclusivity, and Accessibility of Voice Interfaces in India. The study was undertaken with support from the Mozilla Corporation.",
+   "creators": [
+    "Shweta Mohandas",
+    "Saumyaa Naidu",
+    "Deepika Nandagudi Srinivasa",
+    "Divya Pinheiro",
+    "Sweta Bisht"
+   ],
+   "contributors": [
+    {
+     "name": "Sumandro Chattapadhyay",
+     "role": "Other"
+    },
+    {
+     "name": "Puthiya Purayil Sneha",
+     "role": "Other"
+    },
+    {
+     "name": "Kruthika NS",
+     "role": "Other"
+    }
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20261002121740/https://cis-india.org/internet-governance/blog/making-voices-heard"
+  },
+  {
+   "id": "2023-03-28-cis-statement-wipo-sccr-43",
+   "title": "CIS Statement in WIPO SCCR 43",
+   "date": "2023-03-28",
+   "authors": "Shweta Mohandas and Anubha Sinha",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/a2k/blogs/cis-statement-in-wipo-sccr-43",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2023-03-28-cis-statement-wipo-sccr-43/web-page.pdf",
+     "source_url": "https://cis-india.org/a2k/blogs/cis-statement-in-wipo-sccr-43",
+     "bytes": 55734,
+     "sha256": "9cd191a7e36f8b560bdb972c34c8cd0080ec0e5907d4db9dcbf3f9657019ed14",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251028014515/https://cis-india.org/a2k/blogs/cis-statement-in-wipo-sccr-43"
+    }
+   ],
+   "summary": "Shweta Mohandas delivered a statement on behalf of CIS, on day 1 of the 43rd WIPO SCCR session on the Broadcast Treaty.",
+   "creators": [
+    "Shweta Mohandas",
+    "Anubha Sinha"
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20251028014515/https://cis-india.org/a2k/blogs/cis-statement-in-wipo-sccr-43"
+  },
+  {
+   "id": "2023-04-27-wipo-sccr-43-notes-day-2",
+   "title": "WIPO SCCR 43: Notes from Day 2",
+   "date": "2023-04-27",
+   "authors": "Shweta Mohandas",
+   "shweta_role": "author",
+   "type": "article",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-2",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2023-04-27-wipo-sccr-43-notes-day-2/web-page.pdf",
+     "source_url": "https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-2",
+     "bytes": 97501,
+     "sha256": "76d1fc29fc78f7b86fffe1ad62cbe7c552051c90909308f7edf6669e3f38e3d2",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260413234155/https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-2"
+    }
+   ],
+   "creators": [
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "other",
+   "summary": "Notes from the second day of the 43rd session of WIPO's Standing Committee on Copyright and Related Rights (SCCR 43), including discussion of the proposed broadcasting treaty.",
+   "summary_written_for_archive": true,
+   "wayback": "http://web.archive.org/web/20260413234155/https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-2"
+  },
+  {
+   "id": "2023-04-28-wipo-sccr-43-notes-day-1",
+   "title": "WIPO SCCR 43: Notes from Day 1",
+   "date": "2023-04-28",
+   "authors": "Shweta Mohandas",
+   "shweta_role": "author",
+   "type": "article",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-1",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2023-04-28-wipo-sccr-43-notes-day-1/web-page.pdf",
+     "source_url": "https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-1",
+     "bytes": 104408,
+     "sha256": "e56a7e0f405306ff06f32c3a4cae4ea96f449690efc8ffa88bd265992df1ba8b",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20251028004829/https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-1"
+    }
+   ],
+   "summary": "Member states delivered opening statements and deliberated on the progress, substantive provisions, and method of work on the draft broadcasting treaty text. This blog post summarises positions and contentions that supported: 1)The need for balance between rights of broadcasters and that of users and researchers  2) Questions around fixation and signal piracy 3) Need for consensus and towards a diplomatic conference",
+   "creators": [
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20251028004829/https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-1"
+  },
+  {
+   "id": "2023-04-28-wipo-sccr-43-notes-day-3",
+   "title": "WIPO SCCR 43: Notes from Day 3",
+   "date": "2023-04-28",
+   "authors": "Shweta Mohandas",
+   "shweta_role": "author",
+   "type": "article",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-3",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2023-04-28-wipo-sccr-43-notes-day-3/web-page.pdf",
+     "source_url": "https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-3",
+     "bytes": 82952,
+     "sha256": "4b4fd309a0c07a078510bd8409be67ef0cf4084223ee94d1e8485508ce404d5e",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260415062915/https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-3"
+    }
+   ],
+   "creators": [
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "other",
+   "summary": "Notes from the third day of the 43rd session of WIPO's Standing Committee on Copyright and Related Rights (SCCR 43), including discussion of limitations and exceptions to copyright.",
+   "summary_written_for_archive": true,
+   "wayback": "http://web.archive.org/web/20260415062915/https://cis-india.org/a2k/blogs/wipo-sccr-43-notes-from-day-3"
+  },
+  {
+   "id": "2023-06-19-cowin-breach-the-quint",
+   "title": "CoWIN Breach: What Makes India's Health Data an Easy Target for Bad Actors?",
+   "date": "2023-06-19",
+   "authors": "Shweta Mohandas and Pallavi Bedi",
+   "shweta_role": "co-author",
+   "type": "op-ed",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/quint-shweta-mohandas-and-pallavi-bedi-june-19-2023-cowin-data-breach-health-sensitive-details-policies-solution",
+   "licence": "CC BY 4.0",
+   "zenodo": "no",
+   "first_published": "The Quint",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2023-06-19-cowin-breach-the-quint/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/quint-shweta-mohandas-and-pallavi-bedi-june-19-2023-cowin-data-breach-health-sensitive-details-policies-solution",
+     "bytes": 128852,
+     "sha256": "00e38e6a8aaabc6d6de29d199de9c808854f44f5745239a2fe30be651801c246",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260417161938/https://cis-india.org/internet-governance/blog/quint-shweta-mohandas-and-pallavi-bedi-june-19-2023-cowin-data-breach-health-sensitive-details-policies-solution"
+    }
+   ],
+   "summary": "Recent health data policies have failed to even mention the CoWIN platform.",
+   "creators": [
+    "Shweta Mohandas",
+    "Pallavi Bedi"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20260417161938/https://cis-india.org/internet-governance/blog/quint-shweta-mohandas-and-pallavi-bedi-june-19-2023-cowin-data-breach-health-sensitive-details-policies-solution"
+  },
+  {
+   "id": "2023-07-10-health-data-policies-eu-and-india",
+   "title": "Health Data Management Policies - Differences Between the EU and India",
+   "date": "2023-07-10",
+   "authors": "Shweta Mohandas",
+   "shweta_role": "author",
+   "type": "article",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/health-data-management-policies",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2023-07-10-health-data-policies-eu-and-india/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/health-data-management-policies",
+     "bytes": 184920,
+     "sha256": "8eb35f3762f88e77fdc4104b022c4c7bed057decf7e73dee77fc73b55dcb5003",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260311101208/https://cis-india.org/internet-governance/blog/health-data-management-policies"
+    }
+   ],
+   "summary": "Through this issue brief we would like to highlight the differences in approaches to health data management taken by the EU and India, and look at possible recommendations for India, in creating a privacy preserving health data management policy.",
+   "creators": [
+    "Shweta Mohandas"
+   ],
+   "zenodo_type": "other",
+   "wayback": "http://web.archive.org/web/20260311101208/https://cis-india.org/internet-governance/blog/health-data-management-policies"
+  },
+  {
+   "id": "2023-12-22-comments-telecommunications-bill-2023",
+   "title": "CIS Comments to the Draft Telecommunications Bill, 2023",
+   "date": "2023-12-22",
+   "authors": "Isha Suri, Nishant Shankar, Shweta Mohandas, Vipul Kharbanda",
+   "shweta_role": "co-author",
+   "type": "policy-submission",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/telecom/files/cis-comments-to-telecommunications-bill-2023",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2023-12-22-comments-telecommunications-bill-2023/cis-comments-to-telecommunications-bill-2023.pdf",
+     "source_url": "https://cis-india.org/telecom/files/cis-comments-to-telecommunications-bill-2023",
+     "bytes": 139629,
+     "sha256": "08e869993000f6d4489258a311d5ffdd01d2c6006b5dec4fc2fe3d48aecb4a95",
+     "wayback": "http://web.archive.org/web/20251106233643/https://cis-india.org/telecom/files/cis-comments-to-telecommunications-bill-2023"
+    }
+   ],
+   "creators": [
+    "Isha Suri",
+    "Nishant Shankar",
+    "Shweta Mohandas",
+    "Vipul Kharbanda"
+   ],
+   "zenodo_type": "report",
+   "summary": "The Centre for Internet and Society's comments on the Telecommunications Bill, 2023, submitted on 22 December 2023. The comments cover the definition of telecommunication services, the power of authorisation and related concerns.",
+   "summary_written_for_archive": true,
+   "wayback": "http://web.archive.org/web/20251106233643/https://cis-india.org/telecom/files/cis-comments-to-telecommunications-bill-2023"
+  }
+ ],
+ "other_wayback": {
+  "https://voice.cis-india.org/": "http://web.archive.org/web/20261002235040/https://voice.cis-india.org/",
+  "https://cis-india.org/author/shweta": "http://web.archive.org/web/20251106170307/https://cis-india.org/author/shweta"
+ }
+}
