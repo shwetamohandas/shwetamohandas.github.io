@@ -1,28 +1,29 @@
 {%- comment -%}
   A list of works, newest first. Used by the homepage, Writing, Speaking and Media.
   items: entries from _data/writing.json, media.json or speaking.json
-  Each entry: title, url, venue, and optionally date, with, role, lang, pdf, pdf_label,
-  links (label, href) and archive (an id in _data/cis_archive.json, for its DOI and its own page in _works/).
-  Titles open the work's own page when one exists, otherwise item.url. Extra links (PDF copy,
+  Each entry: title, url, venue, and optionally date, with, role, lang, pdf, pdf_label, links (label, href),
+  archive (an id in _data/cis_archive.json, for its DOI) and id (its own page in _works/ has `work: <id>`).
+  Titles open the work's own page, in a new tab, when one exists, otherwise item.url. Extra links (PDF copy,
   briefs, DOI) show here only for works without their own page; the page lists them.
   heading: element for each title, "h3" by default; pass "h2" where the list sits right under the page title.
-  The year is shown once per run of works from the same year.
+  hide_year: pass "true" to leave the years out, as in the homepage's short Selected Writing list.
+  Otherwise the year is shown once per run of works from the same year.
 {%- endcomment -%}
 {%- assign tag = include.heading | default: "h3" -%}
 {%- assign prev_year = "" -%}
-<ol class="works" role="list">
+<ol class="works{% if include.hide_year %} works-undated{% endif %}" role="list">
 {%- for item in include.items -%}
   {%- if item.date -%}{%- assign year = item.date | date: "%Y" -%}{%- else -%}{%- assign year = "" -%}{%- endif -%}
   {%- assign record = site.data.cis_archive.works | where: "id", item.archive | first -%}
   {%- assign work_page = nil -%}
-  {%- if item.archive -%}{%- assign work_page = site.works | where: "work", item.archive | first -%}{%- endif -%}
+  {%- if item.id -%}{%- assign work_page = site.works | where: "work", item.id | first -%}{%- endif -%}
   {%- if work_page -%}{%- assign title_href = work_page.url | relative_url -%}{%- else -%}{%- assign title_href = item.url -%}{%- endif %}
   <li class="work">
-    {%- if item.date %}
+    {%- if item.date and include.hide_year == nil %}
     <time class="work-year{% if year == prev_year %} is-repeat{% endif %}" datetime="{{ item.date }}">{{ year }}</time>
     {%- endif %}
     <div class="work-body">
-      <{{ tag }} class="work-title"><a href="{{ title_href }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}</a></{{ tag }}>
+      <{{ tag }} class="work-title"><a href="{{ title_href }}"{% if work_page %} target="_blank" rel="noopener"{% endif %}{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}</a></{{ tag }}>
       <p class="work-meta">
         {%- if item.role %}{{ item.role }} · {% endif -%}
         {%- if item.with %}With {{ item.with }} · {% endif -%}

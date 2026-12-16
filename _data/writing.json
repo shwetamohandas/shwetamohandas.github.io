@@ -7,6 +7,7 @@
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2022-06-27-making-voices-heard/MakingVoicesHeard_FullReport.pdf",
   "archive": "2022-06-27-making-voices-heard",
+  "id": "2022-06-27-making-voices-heard",
   "links": [
    {
     "label": "Policy Brief",
@@ -28,7 +29,14 @@
   "section": "reports",
   "with": "Shivangi Rai",
   "venue": "C-HELP with Privacy International and Just Treatment",
-  "url": "https://www.c-help.org/post/is-your-doctor-an-app-now"
+  "url": "https://www.c-help.org/post/is-your-doctor-an-app-now",
+  "authors": [
+   "Shivangi Rai",
+   "Shweta Mohandas"
+  ],
+  "precision": "month",
+  "source": "C-HELP",
+  "id": "2026-11-30-is-your-doctor-an-app-now"
  },
  {
   "title": "The Imaginary of Informed Consent: Rethinking Approaches to Data Use for AI in Healthcare",
@@ -36,7 +44,14 @@
   "section": "reports",
   "with": "Amrita Sengupta",
   "venue": "Computer Law & Security Review",
-  "url": "https://doi.org/10.1016/j.clsr.2026.106309"
+  "url": "https://doi.org/10.1016/j.clsr.2026.106309",
+  "authors": [
+   "Amrita Sengupta",
+   "Shweta Mohandas"
+  ],
+  "precision": "month",
+  "source": "ScienceDirect",
+  "id": "2026-07-01-imaginary-of-informed-consent"
  },
  {
   "title": "Cost or Benefit? The Impact of AI on the Work of Medical Practitioners",
@@ -45,6 +60,12 @@
   "with": "Amrita Sengupta",
   "venue": "AI from the Global Majority (Springer Nature)",
   "url": "https://doi.org/10.1007/978-3-032-07830-8_19",
+  "authors": [
+   "Amrita Sengupta",
+   "Shweta Mohandas"
+  ],
+  "source": "Springer Nature Link",
+  "id": "2026-04-01-cost-or-benefit-ai-medical-practitioners",
   "featured": true
  },
  {
@@ -54,7 +75,8 @@
   "with": "Chakshu Sang",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2025-01-10-privacy-policy-framework-mental-health-apps/privacy-policy-framework.pdf",
-  "archive": "2025-01-10-privacy-policy-framework-mental-health-apps"
+  "archive": "2025-01-10-privacy-policy-framework-mental-health-apps",
+  "id": "2025-01-10-privacy-policy-framework-mental-health-apps"
  },
  {
   "title": "AI for Healthcare: Understanding Data Supply Chain and Auditability in India",
@@ -64,6 +86,7 @@
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2024-11-29-ai-for-healthcare-data-supply-chain-auditability/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india.pdf",
   "archive": "2024-11-29-ai-for-healthcare-data-supply-chain-auditability",
+  "id": "2024-11-29-ai-for-healthcare-data-supply-chain-auditability",
   "featured": true
  },
  {
@@ -71,7 +94,12 @@
   "date": "2024-06-29",
   "section": "reports",
   "venue": "Panorama, Konrad-Adenauer-Stiftung",
-  "url": "https://www.kas.de/documents/d/politikdialog-asien/panorama_2024-1-107-122"
+  "url": "https://www.kas.de/documents/d/politikdialog-asien/panorama_2024-1-107-122",
+  "authors": [
+   "Shweta Mohandas"
+  ],
+  "source": "Konrad-Adenauer-Stiftung",
+  "id": "2024-06-29-privacy-policy-preparedness-digital-health"
  },
  {
   "title": "The PDP Bill 2019 Through the Lens of Privacy by Design",
@@ -80,7 +108,8 @@
   "with": "Saumyaa Naidu, Akash Sheshadri and Pranav M. Bidare",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2020-11-12-pdp-bill-privacy-by-design/the-pdp-bill-2019-through-the-lens-of-privacy-by-design.pdf",
-  "archive": "2020-11-12-pdp-bill-privacy-by-design"
+  "archive": "2020-11-12-pdp-bill-privacy-by-design",
+  "id": "2020-11-12-pdp-bill-privacy-by-design"
  },
  {
   "title": "FinTech in India: A Study of Privacy and Security Commitments",
@@ -89,7 +118,8 @@
   "with": "Aayush Rathi",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2019-04-30-fintech-privacy-and-security-commitments/Hewlett-A-study-of-FinTech-companies-and-their-privacy-policies.pdf",
-  "archive": "2019-04-30-fintech-privacy-and-security-commitments"
+  "archive": "2019-04-30-fintech-privacy-and-security-commitments",
+  "id": "2019-04-30-fintech-privacy-and-security-commitments"
  },
  {
   "title": "The AI Task Force Report – The first steps towards India’s AI framework",
@@ -98,7 +128,8 @@
   "with": "Elonnai Hickok and Swaraj Paul Barooah",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2018-06-27-ai-task-force-report/ai-task-force-report.pdf",
-  "archive": "2018-06-27-ai-task-force-report"
+  "archive": "2018-06-27-ai-task-force-report",
+  "id": "2018-06-27-ai-task-force-report"
  },
  {
   "title": "NITI Aayog Discussion Paper: An aspirational step towards India’s AI policy",
@@ -107,7 +138,8 @@
   "with": "Sunil Abraham, Elonnai Hickok, Amber Sinha and 5 others",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2018-06-13-niti-aayog-ai-discussion-paper/niti-aayog-discussion-paper.pdf",
-  "archive": "2018-06-13-niti-aayog-ai-discussion-paper"
+  "archive": "2018-06-13-niti-aayog-ai-discussion-paper",
+  "id": "2018-06-13-niti-aayog-ai-discussion-paper"
  },
  {
   "title": "Artificial Intelligence in India: A Compendium",
@@ -117,6 +149,7 @@
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2018-01-26-ai-in-india-compendium/web-page.pdf",
   "archive": "2018-01-26-ai-in-india-compendium",
+  "id": "2018-01-26-ai-in-india-compendium",
   "links": [
    {
     "label": "Healthcare",
@@ -142,7 +175,8 @@
   "section": "articles",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2017-12-16-ai-and-healthcare-in-india-looking-forward/ai-and-healthcare-report.pdf",
-  "archive": "2017-12-16-ai-and-healthcare-in-india-looking-forward"
+  "archive": "2017-12-16-ai-and-healthcare-in-india-looking-forward",
+  "id": "2017-12-16-ai-and-healthcare-in-india-looking-forward"
  },
  {
   "title": "Joining the Dots in India’s Big-Ticket Mobile Phone SEP Litigation",
@@ -153,7 +187,8 @@
   "url": "https://ssrn.com/abstract=3120364",
   "pdf": "/assets/writing/cis/2019-06-30-sep-litigation-joining-the-dots/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2019-06-30-sep-litigation-joining-the-dots"
+  "archive": "2019-06-30-sep-litigation-joining-the-dots",
+  "id": "2019-06-30-sep-litigation-joining-the-dots"
  },
  {
   "title": "Patents are Windows or they are Walls: Open Licensing of Publicly-funded Research",
@@ -161,7 +196,12 @@
   "section": "reports",
   "with": "Feroz Ali",
   "venue": "SSRN",
-  "url": "https://ssrn.com/abstract=3307768"
+  "url": "https://ssrn.com/abstract=3307768",
+  "authors": [
+   "Feroz Ali",
+   "Shweta Mohandas"
+  ],
+  "id": "2017-10-09-patents-windows-or-walls"
  },
  {
   "title": "Submission to the MoHFW, Department of Health Research on the Draft National Health Research Policy 2026",
@@ -170,6 +210,12 @@
   "with": "Shivangi Rai",
   "venue": "Centre for Health Equity, Law & Policy",
   "url": "https://www.c-help.org/post/submission-to-the-mhfw-department-of-health-research-on-the-draft-national-health-research-policy-2",
+  "authors": [
+   "Shivangi Rai",
+   "Shweta Mohandas"
+  ],
+  "source": "C-HELP",
+  "id": "2026-07-27-submission-national-health-research-policy-2026",
   "featured": true
  },
  {
@@ -179,7 +225,8 @@
   "with": "Isha Suri, Nishant Shankar and Vipul Kharbanda",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2023-12-22-comments-telecommunications-bill-2023/cis-comments-to-telecommunications-bill-2023.pdf",
-  "archive": "2023-12-22-comments-telecommunications-bill-2023"
+  "archive": "2023-12-22-comments-telecommunications-bill-2023",
+  "id": "2023-12-22-comments-telecommunications-bill-2023"
  },
  {
   "title": "Comments on InDEA 2.0",
@@ -188,7 +235,8 @@
   "with": "Divyank Katira and Shruti Trikanand",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2022-02-27-comments-indea-2/comments-on-indea-2-0.pdf",
-  "archive": "2022-02-27-comments-indea-2"
+  "archive": "2022-02-27-comments-indea-2",
+  "id": "2022-02-27-comments-indea-2"
  },
  {
   "title": "CIS Comments and Recommendations on the Data Protection Bill, 2021",
@@ -197,7 +245,8 @@
   "with": "Pallavi Bedi",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2022-02-14-comments-data-protection-bill-2021/general-comments-data-protection-bill.pdf",
-  "archive": "2022-02-14-comments-data-protection-bill-2021"
+  "archive": "2022-02-14-comments-data-protection-bill-2021",
+  "id": "2022-02-14-comments-data-protection-bill-2021"
  },
  {
   "title": "Comments and recommendations to the Guidelines for “Influencer Advertising on Digital Media”",
@@ -206,7 +255,8 @@
   "with": "Torsha Sarkar",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2021-04-05-comments-influencer-advertising-guidelines/influencers-guidelines-comments.pdf",
-  "archive": "2021-04-05-comments-influencer-advertising-guidelines"
+  "archive": "2021-04-05-comments-influencer-advertising-guidelines",
+  "id": "2021-04-05-comments-influencer-advertising-guidelines"
  },
  {
   "title": "Inputs to the Report on the Non-Personal Data Governance Framework",
@@ -215,7 +265,8 @@
   "with": "Aayush Rathi, Aman Nair, Ambika Tandon and 2 others",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2020-12-30-inputs-npd-governance-framework/cis-inputs-to-report-on-non-personal-data-governance-framework.pdf",
-  "archive": "2020-12-30-inputs-npd-governance-framework"
+  "archive": "2020-12-30-inputs-npd-governance-framework",
+  "id": "2020-12-30-inputs-npd-governance-framework"
  },
  {
   "title": "Comments and Recommendations to the Data Empowerment and Protection Architecture (DEPA)",
@@ -224,7 +275,8 @@
   "with": "Shweta Reddy, Pallavi Bedi and Anubha Sinha",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2020-11-30-comments-depa/depacomments1.pdf",
-  "archive": "2020-11-30-comments-depa"
+  "archive": "2020-11-30-comments-depa",
+  "id": "2020-11-30-comments-depa"
  },
  {
   "title": "Comments to National Digital Health Mission: Health Data Management Policy",
@@ -233,7 +285,8 @@
   "with": "Pallavi Bedi, Shweta Reddy and Saumyaa Naidu",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2020-10-05-comments-ndhm-health-data-policy/comments-to-national-digital-health-mission-health-data-management-policy-pdf.pdf",
-  "archive": "2020-10-05-comments-ndhm-health-data-policy"
+  "archive": "2020-10-05-comments-ndhm-health-data-policy",
+  "id": "2020-10-05-comments-ndhm-health-data-policy"
  },
  {
   "title": "Comments to the Personal Data Protection Bill 2019",
@@ -243,6 +296,7 @@
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2020-02-12-comments-pdp-bill-2019/cis-comments-pdp-bill-2019.pdf",
   "archive": "2020-02-12-comments-pdp-bill-2019",
+  "id": "2020-02-12-comments-pdp-bill-2019",
   "links": [
    {
     "label": "General Comments",
@@ -261,7 +315,8 @@
   "with": "Amber Sinha, Elonnai Hickok and Arindrajit Basu",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2018-07-28-comments-pdp-bill-2018/comments-the-personal-data-protection-bill.pdf",
-  "archive": "2018-07-28-comments-pdp-bill-2018"
+  "archive": "2018-07-28-comments-pdp-bill-2018",
+  "id": "2018-07-28-comments-pdp-bill-2018"
  },
  {
   "title": "Health Data Management Policies – Differences Between the EU and India",
@@ -269,7 +324,8 @@
   "section": "articles",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2023-07-10-health-data-policies-eu-and-india/web-page.pdf",
-  "archive": "2023-07-10-health-data-policies-eu-and-india"
+  "archive": "2023-07-10-health-data-policies-eu-and-india",
+  "id": "2023-07-10-health-data-policies-eu-and-india"
  },
  {
   "title": "WIPO SCCR 43: Notes from Days 1 to 3",
@@ -278,6 +334,7 @@
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2023-04-28-wipo-sccr-43-notes-day-1/web-page.pdf",
   "archive": "2023-04-28-wipo-sccr-43-notes-day-1",
+  "id": "2023-04-28-wipo-sccr-43-notes-day-1",
   "links": [
    {
     "label": "Day 1",
@@ -297,15 +354,30 @@
   "title": "Finding Needles in Haystacks: Discussing the Role of Automated Filtering in the New Indian Intermediary Liability Rules",
   "date": "2021-07-29",
   "section": "articles",
+  "with": "Torsha Sarkar",
   "venue": "CiTiP Blog, KU Leuven",
-  "url": "https://www.law.kuleuven.be/citip/blog/finding-needles-in-haystacks/"
+  "url": "https://www.law.kuleuven.be/citip/blog/finding-needles-in-haystacks/",
+  "authors": [
+   "Shweta Mohandas",
+   "Torsha Sarkar"
+  ],
+  "id": "2021-07-29-finding-needles-in-haystacks"
  },
  {
   "title": "Your Phone Number is Not Only Yours",
   "date": "2021-01-01",
   "section": "articles",
+  "with": "Saumyaa Naidu",
   "venue": "The Glass Room, Tactical Tech",
-  "url": "https://theglassroom.org/en/capsule-1-0/exhibits/your-phone-number-is-not-only-yours/"
+  "url": "https://theglassroom.org/en/capsule-1-0/exhibits/your-phone-number-is-not-only-yours/",
+  "authors": [
+   "Shweta Mohandas",
+   "Saumyaa Naidu"
+  ],
+  "precision": "year",
+  "source": "The Glass Room",
+  "credit": "Conceptualisation and research by",
+  "id": "2021-01-01-your-phone-number-is-not-only-yours"
  },
  {
   "title": "The Boss Will See You Now – The Growth of Workplace Surveillance in India, is Data Protection Legislation the Answer?",
@@ -314,14 +386,21 @@
   "with": "Deepika Nandagudi Srinivasa",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2020-12-31-workplace-surveillance-in-india/web-page.pdf",
-  "archive": "2020-12-31-workplace-surveillance-in-india"
+  "archive": "2020-12-31-workplace-surveillance-in-india",
+  "id": "2020-12-31-workplace-surveillance-in-india"
  },
  {
   "title": "Separating The Wheat From The Chaff: The Use Of AI In Content Moderation",
   "date": "2020-09-07",
   "section": "articles",
+  "with": "Torsha Sarkar",
   "venue": "RGNUL Student Research Review",
-  "url": "https://www.rsrr.in/post/separating-the-wheat-from-the-chaff-the-use-of-ai-in-content-moderation"
+  "url": "https://www.rsrr.in/post/separating-the-wheat-from-the-chaff-the-use-of-ai-in-content-moderation",
+  "authors": [
+   "Shweta Mohandas",
+   "Torsha Sarkar"
+  ],
+  "id": "2020-09-07-ai-in-content-moderation"
  },
  {
   "title": "AI for Good",
@@ -330,7 +409,8 @@
   "with": "Saumyaa Naidu",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2019-10-09-ai-for-good-unbox-workshop/web-page.pdf",
-  "archive": "2019-10-09-ai-for-good-unbox-workshop"
+  "archive": "2019-10-09-ai-for-good-unbox-workshop",
+  "id": "2019-10-09-ai-for-good-unbox-workshop"
  },
  {
   "title": "People Driven and Tech Enabled – How AI and ML are Changing the Future of Cyber Security in India",
@@ -338,7 +418,8 @@
   "section": "articles",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2018-03-11-ai-ml-and-cyber-security-in-india/web-page.pdf",
-  "archive": "2018-03-11-ai-ml-and-cyber-security-in-india"
+  "archive": "2018-03-11-ai-ml-and-cyber-security-in-india",
+  "id": "2018-03-11-ai-ml-and-cyber-security-in-india"
  },
  {
   "title": "CoWIN Breach: What Makes India’s Health Data an Easy Target for Bad Actors?",
@@ -349,7 +430,8 @@
   "url": "https://www.thequint.com/opinion/cowin-data-breach-health-sensitive-details-policies-solution",
   "pdf": "/assets/writing/cis/2023-06-19-cowin-breach-the-quint/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2023-06-19-cowin-breach-the-quint"
+  "archive": "2023-06-19-cowin-breach-the-quint",
+  "id": "2023-06-19-cowin-breach-the-quint"
  },
  {
   "title": "Nothing to Kid About: Children’s Data Under the New Data Protection Bill",
@@ -360,14 +442,21 @@
   "url": "https://web.archive.org/web/20250613232030/https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
   "pdf": "/assets/writing/cis/2022-03-06-childrens-data-ijlt/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2022-03-06-childrens-data-ijlt"
+  "archive": "2022-03-06-childrens-data-ijlt",
+  "id": "2022-03-06-childrens-data-ijlt"
  },
  {
   "title": "The Data Protection Bill 2021: A Missed Health Opportunity",
   "date": "2022-02-22",
   "section": "opinion",
+  "with": "Pallavi Bedi",
   "venue": "MediaNama",
-  "url": "https://www.medianama.com/2022/02/223-data-protection-bill-health-data-unique-id/"
+  "url": "https://www.medianama.com/2022/02/223-data-protection-bill-health-data-unique-id/",
+  "authors": [
+   "Shweta Mohandas",
+   "Pallavi Bedi"
+  ],
+  "id": "2022-02-22-data-protection-bill-2021-missed-health-opportunity"
  },
  {
   "title": "Personal Data Protection Bill must examine data collection practices that emerged during pandemic",
@@ -378,7 +467,8 @@
   "url": "https://web.archive.org/web/20230606125840/https://www.news9live.com/technology/personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic-137031",
   "pdf": "/assets/writing/cis/2022-03-30-pdp-bill-pandemic-news9/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2022-03-30-pdp-bill-pandemic-news9"
+  "archive": "2022-03-30-pdp-bill-pandemic-news9",
+  "id": "2022-03-30-pdp-bill-pandemic-news9"
  },
  {
   "title": "In India, Privacy Policies of Fintech Companies Pay Lip Service to User Rights",
@@ -388,7 +478,8 @@
   "url": "https://thewire.in/tech/india-fintech-data-privacy",
   "pdf": "/assets/writing/cis/2019-07-30-fintech-privacy-policies-the-wire/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2019-07-30-fintech-privacy-policies-the-wire"
+  "archive": "2019-07-30-fintech-privacy-policies-the-wire",
+  "id": "2019-07-30-fintech-privacy-policies-the-wire"
  },
  {
   "title": "The DNA Bill has a sequence of problems that need to be resolved",
@@ -399,7 +490,8 @@
   "url": "https://www.newslaundry.com/2019/01/14/the-dna-bill-has-a-sequence-of-problems-that-need-to-be-resolved",
   "pdf": "/assets/writing/cis/2019-01-14-dna-bill-newslaundry/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2019-01-14-dna-bill-newslaundry"
+  "archive": "2019-01-14-dna-bill-newslaundry",
+  "id": "2019-01-14-dna-bill-newslaundry"
  },
  {
   "title": "Is the new ‘interception’ order old wine in a new bottle?",
@@ -410,13 +502,20 @@
   "url": "https://www.newslaundry.com/2018/12/27/is-the-new-interception-order-old-wine-in-a-new-bottle",
   "pdf": "/assets/writing/cis/2018-12-27-interception-order-newslaundry/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2018-12-27-interception-order-newslaundry"
+  "archive": "2018-12-27-interception-order-newslaundry",
+  "id": "2018-12-27-interception-order-newslaundry"
  },
  {
   "title": "The Compulsive Patent Hoarding Disorder",
   "date": "2017-03-24",
   "section": "opinion",
+  "with": "Feroz Ali",
   "venue": "The Hindu",
-  "url": "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article62113454.ece"
+  "url": "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article62113454.ece",
+  "authors": [
+   "Feroz Ali",
+   "Shweta Mohandas"
+  ],
+  "id": "2017-03-24-compulsive-patent-hoarding-disorder"
  }
 ]

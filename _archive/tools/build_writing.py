@@ -33,6 +33,7 @@ def cis(wid, section, pdf=None, title=None, date=None, url=None, links=None, rol
         "venue": CIS,
         "url": f(wid, pdf) if pdf else offline_url,
         "archive": wid,
+        "id": wid,  # its page in _works/ has `work: <id>`
     }
     assert item["url"], wid
     if role:
@@ -42,10 +43,19 @@ def cis(wid, section, pdf=None, title=None, date=None, url=None, links=None, rol
     return {k: v for k, v in item.items() if v is not None}
 
 
-def ext(title, date, section, venue, url, co=None, year_only=False, links=None, pdf=None, archive=None, pdf_label=None):
-    item = {"title": title, "date": date, "section": section, "with": with_(co or []), "venue": venue, "url": url}
-    if year_only:
-        item["year_only"] = True
+def ext(title, date, section, venue, url, co=None, links=None, pdf=None, archive=None, pdf_label=None,
+        id=None, authors=None, precision=None, source=None, credit=None):
+    """Work first published outside CIS. Every item gets a page in _works/, keyed by `id`: its CIS archive
+    id where the archive holds a copy, otherwise the `id` given here (a date and a short slug).
+    authors: everyone credited, in order; pages without an archive record show these.
+    precision: "month" or "year" where the exact day is not known.
+    source: short name of the site the title links to, for the button on its page, where the venue is long.
+    credit: byline wording where it is not "By"."""
+    assert archive or authors, title
+    item = {"title": title, "date": date, "section": section, "with": with_(authors or co or []), "venue": venue, "url": url}
+    for k, v in (("authors", authors), ("precision", precision), ("source", source), ("credit", credit)):
+        if v:
+            item[k] = v
     if links:
         item["links"] = links
     if pdf:
@@ -55,6 +65,8 @@ def ext(title, date, section, venue, url, co=None, year_only=False, links=None, 
         item["pdf_label"] = pdf_label
     if archive:
         item["archive"] = archive
+    item["id"] = archive or id
+    assert item["id"], title
     return {k: v for k, v in item.items() if v is not None}
 
 
@@ -71,22 +83,28 @@ items = [
     # 2 Dec 2026). Drafted for C-HELP by Shivangi Rai and Shweta Mohandas. CC BY-NC-ND 4.0.
     ext("Is Your Doctor an App Now? Safety, Fairness and Privacy in Digital Health Tools", "2026-11-30", "reports",
         "C-HELP with Privacy International and Just Treatment", "https://www.c-help.org/post/is-your-doctor-an-app-now",
-        co=["Shivangi Rai"]),
+        id="2026-11-30-is-your-doctor-an-app-now", authors=["Shivangi Rai", "Shweta Mohandas"], precision="month",
+        source="C-HELP"),
     # Journal article (vol. 61, July 2026, 106309), all rights reserved by Elsevier, so no copy
     # on the site; the DOI leads to ScienceDirect.
     ext("The Imaginary of Informed Consent: Rethinking Approaches to Data Use for AI in Healthcare", "2026-07-01", "reports",
-        "Computer Law & Security Review", "https://doi.org/10.1016/j.clsr.2026.106309", co=["Amrita Sengupta"]),
+        "Computer Law & Security Review", "https://doi.org/10.1016/j.clsr.2026.106309",
+        id="2026-07-01-imaginary-of-informed-consent", authors=["Amrita Sengupta", "Shweta Mohandas"], precision="month",
+        source="ScienceDirect"),
     # Book chapter, not open access, so no copy on the site; the DOI leads to SpringerLink.
     # An earlier version is in the UN IGF DC-DAIG outcome report of the same name (8 Oct 2023).
     ext("Cost or Benefit? The Impact of AI on the Work of Medical Practitioners", "2026-04-01", "reports",
-        "AI from the Global Majority (Springer Nature)", "https://doi.org/10.1007/978-3-032-07830-8_19", co=["Amrita Sengupta"]),
+        "AI from the Global Majority (Springer Nature)", "https://doi.org/10.1007/978-3-032-07830-8_19",
+        id="2026-04-01-cost-or-benefit-ai-medical-practitioners", authors=["Amrita Sengupta", "Shweta Mohandas"],
+        source="Springer Nature Link"),
     cis("2025-01-10-privacy-policy-framework-mental-health-apps", "reports", pdf="privacy-policy-framework.pdf"),
     cis("2024-11-29-ai-for-healthcare-data-supply-chain-auditability", "reports",
         pdf="ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india.pdf"),
     # Panorama 2024/1, "E-health Development in Asia and Europe" (KAS, 29 June 2024), pp. 105-117.
     # All rights reserved by KAS, so no copy on the site. Wayback has the PDF (20241210094139).
     ext("Privacy, Policy and Preparedness and the Road Towards India's Digital Health Ecosystem", "2024-06-29", "reports",
-        "Panorama, Konrad-Adenauer-Stiftung", "https://www.kas.de/documents/d/politikdialog-asien/panorama_2024-1-107-122"),
+        "Panorama, Konrad-Adenauer-Stiftung", "https://www.kas.de/documents/d/politikdialog-asien/panorama_2024-1-107-122",
+        id="2024-06-29-privacy-policy-preparedness-digital-health", authors=["Shweta Mohandas"], source="Konrad-Adenauer-Stiftung"),
     cis("2020-11-12-pdp-bill-privacy-by-design", "reports", pdf="the-pdp-bill-2019-through-the-lens-of-privacy-by-design.pdf"),
     cis("2019-04-30-fintech-privacy-and-security-commitments", "reports", pdf="Hewlett-A-study-of-FinTech-companies-and-their-privacy-policies.pdf"),
     cis("2018-06-27-ai-task-force-report", "articles", offline_url="(set below)"),
@@ -101,13 +119,13 @@ items = [
         "https://ssrn.com/abstract=3120364", co=["Rohini Lakshané"], archive="2019-06-30-sep-litigation-joining-the-dots",
         pdf=f("2019-06-30-sep-litigation-joining-the-dots", "web-page.pdf")),
     ext("Patents are Windows or they are Walls: Open Licensing of Publicly-funded Research", "2017-10-09", "reports", "SSRN",
-        "https://ssrn.com/abstract=3307768", co=["Feroz Ali"]),
+        "https://ssrn.com/abstract=3307768", id="2017-10-09-patents-windows-or-walls", authors=["Feroz Ali", "Shweta Mohandas"]),
     # Policy submissions
     # C-HELP submission dated 27 July 2026, prepared by Shivangi Rai and Shweta Mohandas.
     ext("Submission to the MoHFW, Department of Health Research on the Draft National Health Research Policy 2026",
         "2026-07-27", "submissions", "Centre for Health Equity, Law & Policy",
         "https://www.c-help.org/post/submission-to-the-mhfw-department-of-health-research-on-the-draft-national-health-research-policy-2",
-        co=["Shivangi Rai"]),
+        id="2026-07-27-submission-national-health-research-policy-2026", authors=["Shivangi Rai", "Shweta Mohandas"], source="C-HELP"),
     cis("2023-12-22-comments-telecommunications-bill-2023", "submissions", pdf="cis-comments-to-telecommunications-bill-2023.pdf"),
     # CIS Statement in WIPO SCCR 43 (2023-03-28) is left out: the same statement is in
     # "WIPO SCCR 43: Notes from Days 1 to 3". Its old page redirects there (redirects/).
@@ -129,12 +147,16 @@ items = [
                {"label": "Day 2", "href": f("2023-04-27-wipo-sccr-43-notes-day-2", "web-page.pdf")},
                {"label": "Day 3", "href": f("2023-04-28-wipo-sccr-43-notes-day-3", "web-page.pdf")}]),
     ext("Finding Needles in Haystacks: Discussing the Role of Automated Filtering in the New Indian Intermediary Liability Rules",
-        "2021-07-29", "articles", "CiTiP Blog, KU Leuven", "https://www.law.kuleuven.be/citip/blog/finding-needles-in-haystacks/"),
+        "2021-07-29", "articles", "CiTiP Blog, KU Leuven", "https://www.law.kuleuven.be/citip/blog/finding-needles-in-haystacks/",
+        id="2021-07-29-finding-needles-in-haystacks", authors=["Shweta Mohandas", "Torsha Sarkar"]),
     ext("Your Phone Number is Not Only Yours", "2021-01-01", "articles", "The Glass Room, Tactical Tech",
-        "https://theglassroom.org/en/capsule-1-0/exhibits/your-phone-number-is-not-only-yours/", year_only=True),
+        "https://theglassroom.org/en/capsule-1-0/exhibits/your-phone-number-is-not-only-yours/",
+        id="2021-01-01-your-phone-number-is-not-only-yours", authors=["Shweta Mohandas", "Saumyaa Naidu"], precision="year",
+        source="The Glass Room", credit="Conceptualisation and research by"),
     cis("2020-12-31-workplace-surveillance-in-india", "articles", pdf="web-page.pdf"),
     ext("Separating The Wheat From The Chaff: The Use Of AI In Content Moderation", "2020-09-07", "articles",
-        "RGNUL Student Research Review", "https://www.rsrr.in/post/separating-the-wheat-from-the-chaff-the-use-of-ai-in-content-moderation"),
+        "RGNUL Student Research Review", "https://www.rsrr.in/post/separating-the-wheat-from-the-chaff-the-use-of-ai-in-content-moderation",
+        id="2020-09-07-ai-in-content-moderation", authors=["Shweta Mohandas", "Torsha Sarkar"]),
     cis("2019-10-09-ai-for-good-unbox-workshop", "articles", pdf="web-page.pdf"),
     cis("2018-03-11-ai-ml-and-cyber-security-in-india", "articles", pdf="web-page.pdf"),
     # Opinion pieces (title links to the outlet; PDF is the CIS repost)
@@ -145,7 +167,8 @@ items = [
         "Indian Journal of Law and Technology", "https://web.archive.org/web/20250613232030/https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
         co=["Anamika Kundu"], pdf=f("2022-03-06-childrens-data-ijlt", "web-page.pdf"), archive="2022-03-06-childrens-data-ijlt"),
     ext("The Data Protection Bill 2021: A Missed Health Opportunity", "2022-02-22", "opinion", "MediaNama",
-        "https://www.medianama.com/2022/02/223-data-protection-bill-health-data-unique-id/"),
+        "https://www.medianama.com/2022/02/223-data-protection-bill-health-data-unique-id/",
+        id="2022-02-22-data-protection-bill-2021-missed-health-opportunity", authors=["Shweta Mohandas", "Pallavi Bedi"]),
     ext("Personal Data Protection Bill must examine data collection practices that emerged during pandemic", "2021-11-29", "opinion",
         "News9", "https://web.archive.org/web/20230606125840/https://www.news9live.com/technology/personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic-137031",
         co=["Anamika Kundu"], pdf=f("2022-03-30-pdp-bill-pandemic-news9", "web-page.pdf"), archive="2022-03-30-pdp-bill-pandemic-news9"),
@@ -160,7 +183,8 @@ items = [
         co=["Elonnai Hickok", "Vipul Kharbanda", "Pranav M. Bidare"],
         pdf=f("2018-12-27-interception-order-newslaundry", "web-page.pdf"), archive="2018-12-27-interception-order-newslaundry"),
     ext("The Compulsive Patent Hoarding Disorder", "2017-03-24", "opinion", "The Hindu",
-        "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article62113454.ece"),
+        "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article62113454.ece",
+        id="2017-03-24-compulsive-patent-hoarding-disorder", authors=["Feroz Ali", "Shweta Mohandas"]),
 ]
 # AI task force: CIS page attaches a PDF; pick it
 tf = arch["2018-06-27-ai-task-force-report"]
@@ -198,7 +222,6 @@ for it in items:
     it["title"] = smart(it["title"])
     if it.get("with"):
         it["with"] = it["with"].replace("Pranav M Bidare", "Pranav M. Bidare")
-    it.pop("year_only", None)
 assert found == FEATURED, FEATURED - found
 json.dump(items, open(os.path.join(REPO, "_data", "writing.json"), "w"), indent=1, ensure_ascii=False)
 print(len(items), "entries;", {s: sum(1 for i in items if i["section"] == s) for s in ("reports", "submissions", "articles", "opinion")})

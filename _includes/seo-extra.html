@@ -31,8 +31,14 @@
 {%- endif -%}
 
 {%- if page.collection == "works" -%}
-  {%- assign item = site.data.writing | where: "archive", page.work | first -%}
-  {%- assign record = site.data.cis_archive.works | where: "id", page.work | first -%}
+  {%- assign item = site.data.writing | where: "id", page.work | first -%}
+  {%- assign record = site.data.cis_archive.works | where: "id", item.archive | first -%}
+  {%- assign creators = record.creators | default: item.authors -%}
+  {%- case item.precision -%}
+    {%- when "year" -%}{%- assign date_format = "%Y" -%}{%- assign date_iso = item.date | slice: 0, 4 -%}
+    {%- when "month" -%}{%- assign date_format = "%B %Y" -%}{%- assign date_iso = item.date | slice: 0, 7 -%}
+    {%- else -%}{%- assign date_format = "%-d %B %Y" -%}{%- assign date_iso = item.date -%}
+  {%- endcase -%}
   {%- include work-labels.html section=item.section -%}
   {%- assign first_char = item.url | slice: 0 -%}
   {%- if first_char == "/" -%}{%- assign file_url = item.url | absolute_url -%}{%- elsif item.pdf -%}{%- assign file_url = item.pdf | absolute_url -%}{%- else -%}{%- assign file_url = nil -%}{%- endif -%}
@@ -43,11 +49,11 @@
     {%- else -%}{%- assign schema_type = "Article" -%}
   {%- endcase -%}
   {%- assign abstract = page.content | markdownify | strip_html | strip_newlines | strip -%}
-  {%- if record.creators contains "Shweta Mohandas" -%}{%- assign is_author = true -%}{%- else -%}{%- assign is_author = false -%}{%- endif -%}
+  {%- if creators contains "Shweta Mohandas" -%}{%- assign is_author = true -%}{%- else -%}{%- assign is_author = false -%}{%- endif -%}
 
   {%- if first_char == "/" and is_author %}{% if item.section == "reports" or item.section == "submissions" %}
   <meta name="citation_title" content="{{ page.title | escape }}">
-    {%- for c in record.creators %}
+    {%- for c in creators %}
   <meta name="citation_author" content="{{ c | escape }}">
     {%- endfor %}
   <meta name="citation_publication_date" content="{{ item.date | date: "%Y/%m/%d" }}">
@@ -65,13 +71,13 @@
     "name": {{ page.title | jsonify }},
     "headline": {{ page.title | truncate: 110 | jsonify }},
     "description": {{ abstract | jsonify }},
-    "datePublished": {{ item.date | jsonify }},
+    "datePublished": {{ date_iso | jsonify }},
     "inLanguage": "en",
     "url": {{ page.url | absolute_url | jsonify }},
     "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
     "image": {{ "/assets/img/home.png" | absolute_url | jsonify }},
     "author": [
-      {%- for c in record.creators -%}
+      {%- for c in creators -%}
         {%- if c == "Shweta Mohandas" -%}{"@type": "Person", "@id": {{ person_id | jsonify }}, "name": "Shweta Mohandas", "url": {{ "/" | absolute_url | jsonify }}}
         {%- elsif c contains "Centre for Internet" -%}{"@type": "Organization", "name": {{ c | jsonify }}}
         {%- else -%}{"@type": "Person", "name": {{ c | jsonify }}}{%- endif -%}

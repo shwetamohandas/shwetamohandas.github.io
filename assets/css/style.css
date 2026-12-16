@@ -489,6 +489,15 @@ a:active {
   }
 }
 
+/* Lists shown without years, such as Selected Writing on the homepage */
+.works-undated .work {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.works-undated .work-body {
+  grid-column: auto;
+}
+
 /* A work's own page (_layouts/work.html) ---------------------------------- */
 
 .breadcrumb ol {

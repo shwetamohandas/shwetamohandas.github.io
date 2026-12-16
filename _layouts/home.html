@@ -23,7 +23,7 @@ layout: default
     <h2 id="selected-heading">Selected Writing</h2>
     <a class="more-link" href="{{ "/writing/" | relative_url }}">All Writing <span aria-hidden="true">→</span></a>
   </div>
-  {% include work-list.html items=featured %}
+  {% include work-list.html items=featured hide_year="true" %}
 </section>
 {%- endif %}
 

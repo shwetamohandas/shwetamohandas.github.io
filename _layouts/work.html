@@ -2,12 +2,19 @@
 layout: default
 ---
 {%- comment -%}
-  One page per work (files in _works/). Details come from _data/writing.json (display) and
-  _data/cis_archive.json (authors, original address); the page body is the abstract.
+  One page per work (files in _works/, matched by id). Details come from _data/writing.json and, for works
+  archived from CIS, _data/cis_archive.json (authors, original address); the page body is the abstract.
+  Works without an archive record carry their own authors, and a date precision where the day is unknown.
   Structured data and Google Scholar tags for this page are in _includes/seo-extra.html.
 {%- endcomment -%}
-{%- assign item = site.data.writing | where: "archive", page.work | first -%}
-{%- assign record = site.data.cis_archive.works | where: "id", page.work | first -%}
+{%- assign item = site.data.writing | where: "id", page.work | first -%}
+{%- assign record = site.data.cis_archive.works | where: "id", item.archive | first -%}
+{%- assign creators = record.creators | default: item.authors -%}
+{%- case item.precision -%}
+  {%- when "year" -%}{%- assign date_format = "%Y" -%}{%- assign date_iso = item.date | slice: 0, 4 -%}
+  {%- when "month" -%}{%- assign date_format = "%B %Y" -%}{%- assign date_iso = item.date | slice: 0, 7 -%}
+  {%- else -%}{%- assign date_format = "%-d %B %Y" -%}{%- assign date_iso = item.date -%}
+{%- endcase -%}
 {%- include work-labels.html section=item.section -%}
 {%- assign local = item.url | slice: 0 -%}
 {%- if record.licence == "CC BY-SA 4.0" -%}{%- assign licence_url = "https://creativecommons.org/licenses/by-sa/4.0/" -%}{%- else -%}{%- assign licence_url = "https://creativecommons.org/licenses/by/4.0/" -%}{%- endif -%}
@@ -25,14 +32,14 @@ layout: default
       {%- if item.role -%}
         {{ item.role }} by Shweta Mohandas
       {%- else -%}
-        {%- assign n = record.creators | size -%}
-        By {% for c in record.creators %}{% if forloop.last and n > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}{{ c }}{% endfor %}
+        {%- assign n = creators | size -%}
+        {{ item.credit | default: "By" }} {% for c in creators %}{% if forloop.last and n > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}{{ c }}{% endfor %}
         {%- comment -%} Where Shweta is credited but not as an author, say how (e.g. the Compendium). {%- endcomment -%}
-        {%- unless record.creators contains "Shweta Mohandas" -%}{%- if record.shweta_role -%}; {{ record.shweta_role }} by Shweta Mohandas{%- endif -%}{%- endunless -%}
+        {%- unless creators contains "Shweta Mohandas" -%}{%- if record.shweta_role -%}; {{ record.shweta_role }} by Shweta Mohandas{%- endif -%}{%- endunless -%}
       {%- endif -%}
     </p>
     <p class="work-page-meta">
-      <time datetime="{{ item.date }}">{{ item.date | date: "%-d %B %Y" }}</time> · {{ item.venue }}
+      <time datetime="{{ date_iso }}">{{ item.date | date: date_format }}</time> · {{ item.venue }}
     </p>
   </header>
 
@@ -44,7 +51,7 @@ layout: default
     {%- if local == "/" %}
     <li><a class="button" href="{{ item.url }}">Read the {{ section_noun }} (PDF)</a></li>
     {%- else %}
-    <li><a class="button" href="{{ item.url }}">Read at {{ item.venue }}{% if item.url contains "web.archive.org" %} (Archived Copy){% endif %}</a></li>
+    <li><a class="button" href="{{ item.url }}">Read at {{ item.source | default: item.venue }}{% if item.url contains "web.archive.org" %} (Archived Copy){% endif %}</a></li>
     {%- endif -%}
     {%- if item.pdf %}
     <li><a class="button button-secondary" href="{{ item.pdf }}">{{ item.pdf_label | default: "PDF Copy" }}</a></li>
@@ -64,7 +71,7 @@ layout: default
     </div>
     <div>
       <dt>Published</dt>
-      <dd>{{ item.date | date: "%-d %B %Y" }}, {{ item.venue }}</dd>
+      <dd>{{ item.date | date: date_format }}, {{ item.venue }}</dd>
     </div>
     {%- if local == "/" %}
     <div>
