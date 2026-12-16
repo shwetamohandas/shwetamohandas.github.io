@@ -14,6 +14,12 @@ def f(wid, name):
     return path
 
 
+def kept(path):
+    """A copy kept on the site of work published elsewhere (for example C-HELP's PDFs)."""
+    assert os.path.exists(os.path.join(REPO, path.lstrip("/"))), path
+    return path
+
+
 def with_(names):
     names = [n for n in names if n != "Shweta Mohandas"]
     if not names:
@@ -80,11 +86,14 @@ items = [
                {"label": "Design Brief", "href": f(MVH, "MozVoice_DesignBrief_02.pdf")},
                {"label": "Project Announcement (2019)", "href": f("2019-12-05-making-voices-heard-announcement", "web-page.pdf")}]),
     # C-HELP report with Privacy International and Just Treatment, dated November 2026 (C-HELP post
-    # 2 Dec 2026). Drafted for C-HELP by Shivangi Rai and Shweta Mohandas. CC BY-NC-ND 4.0.
+    # 2 Dec 2026). Drafted for C-HELP by Shivangi Rai and Shweta Mohandas. CC BY-NC-ND 4.0, which allows
+    # this unchanged copy. Copy of https://bfda9b73-bb63-4945-b64d-2477e3eb985d.usrfiles.com/ugd/bfda9b_66246eae6dfc4e9eb94ac5dd4b252a83.pdf
+    # sha256 a96231464f27e5a55bb2b7e5dbbabe505935f8b495661b9d810516e4c92667e8
+    # Wayback: post 20261216194816, PDF 20261216194851 (same sha256 as the copy here).
     ext("Is Your Doctor an App Now? Safety, Fairness and Privacy in Digital Health Tools", "2026-11-30", "reports",
         "C-HELP with Privacy International and Just Treatment", "https://www.c-help.org/post/is-your-doctor-an-app-now",
         id="2026-11-30-is-your-doctor-an-app-now", authors=["Shivangi Rai", "Shweta Mohandas"], precision="month",
-        source="C-HELP"),
+        source="C-HELP", pdf=kept("/assets/writing/c-help/2026-11-30-is-your-doctor-an-app-now/is-your-doctor-an-app-now.pdf")),
     # Journal article (vol. 61, July 2026, 106309), all rights reserved by Elsevier, so no copy
     # on the site; the DOI leads to ScienceDirect.
     ext("The Imaginary of Informed Consent: Rethinking Approaches to Data Use for AI in Healthcare", "2026-07-01", "reports",
@@ -100,8 +109,9 @@ items = [
     cis("2025-01-10-privacy-policy-framework-mental-health-apps", "reports", pdf="privacy-policy-framework.pdf"),
     cis("2024-11-29-ai-for-healthcare-data-supply-chain-auditability", "reports",
         pdf="ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india.pdf"),
-    # Panorama 2024/1, "E-health Development in Asia and Europe" (KAS, 29 June 2024), pp. 105-117.
+    # Panorama 2024/1, "E-health Development in Asia and Europe" (KAS, 29 June 2024), pp. 105-120.
     # All rights reserved by KAS, so no copy on the site. Wayback has the PDF (20241210094139).
+    # Added to her Google Scholar profile by hand (Scholar's index doesn't have it), December 2026.
     ext("Privacy, Policy and Preparedness and the Road Towards India's Digital Health Ecosystem", "2024-06-29", "reports",
         "Panorama, Konrad-Adenauer-Stiftung", "https://www.kas.de/documents/d/politikdialog-asien/panorama_2024-1-107-122",
         id="2024-06-29-privacy-policy-preparedness-digital-health", authors=["Shweta Mohandas"], source="Konrad-Adenauer-Stiftung"),
@@ -121,11 +131,15 @@ items = [
     ext("Patents are Windows or they are Walls: Open Licensing of Publicly-funded Research", "2017-10-09", "reports", "SSRN",
         "https://ssrn.com/abstract=3307768", id="2017-10-09-patents-windows-or-walls", authors=["Feroz Ali", "Shweta Mohandas"]),
     # Policy submissions
-    # C-HELP submission dated 27 July 2026, prepared by Shivangi Rai and Shweta Mohandas.
+    # C-HELP submission dated 27 July 2026, prepared by Shivangi Rai and Shweta Mohandas. No licence stated.
+    # Copy of https://bfda9b73-bb63-4945-b64d-2477e3eb985d.usrfiles.com/ugd/bfda9b_aa4ab2f5b7a24b188d4a045a1e0c44b6.pdf
+    # sha256 2acd73164d008952174a5cbeff52698ec246e77402c1b1a5f89bd0ced2390823
+    # Wayback: post 20260807112419, PDF 20261216194923 (same sha256 as the copy here).
     ext("Submission to the MoHFW, Department of Health Research on the Draft National Health Research Policy 2026",
         "2026-07-27", "submissions", "Centre for Health Equity, Law & Policy",
         "https://www.c-help.org/post/submission-to-the-mhfw-department-of-health-research-on-the-draft-national-health-research-policy-2",
-        id="2026-07-27-submission-national-health-research-policy-2026", authors=["Shivangi Rai", "Shweta Mohandas"], source="C-HELP"),
+        id="2026-07-27-submission-national-health-research-policy-2026", authors=["Shivangi Rai", "Shweta Mohandas"], source="C-HELP",
+        pdf=kept("/assets/writing/c-help/2026-07-27-submission-national-health-research-policy-2026/submission-draft-national-health-research-policy-2026.pdf")),
     cis("2023-12-22-comments-telecommunications-bill-2023", "submissions", pdf="cis-comments-to-telecommunications-bill-2023.pdf"),
     # CIS Statement in WIPO SCCR 43 (2023-03-28) is left out: the same statement is in
     # "WIPO SCCR 43: Notes from Days 1 to 3". Its old page redirects there (redirects/).
