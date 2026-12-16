@@ -21,6 +21,12 @@ archive = {w["id"]: w for w in json.load(open(os.path.join(REPO, "_data", "cis_a
 
 # Plain abstracts where the publisher's blurb reads as an announcement or says too little.
 ABSTRACTS = {
+    "2024-11-29-ai-for-healthcare-data-supply-chain-auditability": (
+        "A study of how AI systems for healthcare in India are developed and deployed, and how AI audits "
+        "are perceived and carried out. Drawing on mixed-methods research that maps the data supply chain behind "
+        "these technologies, the report examines the auditing practices of technology companies and healthcare "
+        "institutions, and suggests practices that organisations in India can adopt to improve AI auditability."
+    ),
     "2025-01-10-privacy-policy-framework-mental-health-apps": (
         "An analysis of the privacy policies of mental health apps in India, and a framework for "
         "making them legally compliant and user-centric. The report finds significant gaps in the "

@@ -66,6 +66,9 @@ WORKS = {
     "health-data-management-policies": ("2023-07-10-health-data-policies-eu-and-india", "article", "author", "yes", {}),
     "cis-comments-to-telecommunications-bill-2023": ("2023-12-22-comments-telecommunications-bill-2023", "policy-submission", "co-author", "yes",
         {"date": "2023-12-22", "title": "CIS Comments to the Draft Telecommunications Bill, 2023", "authors": "Isha Suri, Nishant Shankar, Shweta Mohandas, Vipul Kharbanda"}),
+    "ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india": ("2024-11-29-ai-for-healthcare-data-supply-chain-auditability", "report", "co-author", "yes",
+        {"authors": "Research and writing by Amrita Sengupta (PI), Shweta Mohandas (Co-PI), Abhineet Nayyar, Chetna VM, Puthiya Purayil Sneha, Yatharth; research support by Anjana R Nair and Pallavi Bedi; reviewed by Divij Joshi, Pallavi Bedi and Sunita Sheel Bandewar",
+         "licence": "CC BY-SA 4.0"}),  # stated in the report; CIS pages are otherwise CC BY 4.0
     "privacy-policy-framework-for-indian-metal-health-apps": ("2025-01-10-privacy-policy-framework-mental-health-apps", "report", "co-author", "yes",
         {"authors": "Chakshu Sang and Shweta Mohandas; reviewed by Pallavi Bedi and Isha Suri; copy editing by The Clean Copy"}),
 }
@@ -188,7 +191,7 @@ def main():
             files.append(f)
         entry = {"id": wid, "title": title, "date": date, "authors": authors, "shweta_role": role, "type": wtype,
                  "publisher": "Centre for Internet and Society, India", "original_url": e["url"],
-                 "licence": "CC BY 4.0", "zenodo": zen}
+                 "licence": ov.get("licence", "CC BY 4.0"), "zenodo": zen}
         for k in ("first_published", "also", "missing", "authors_note"):
             if k in ov:
                 entry[k] = ov[k]

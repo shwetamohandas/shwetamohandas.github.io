@@ -44,8 +44,7 @@ def metadata(w, orcid):
     desc += (f"<p>Originally published by the Centre for Internet and Society, India"
              f"{' on ' + w['date'] if w.get('date') else ''}: <a href=\"{w['original_url']}\">{w['original_url']}</a>. "
              f"Credits as published: {w['authors']}.</p>"
-             "<p>Deposited for long-term preservation. CIS publishes its work under the Creative Commons "
-             "Attribution 4.0 licence.</p>")
+             f"<p>Deposited for long-term preservation. Shared under the {w.get('licence', 'CC BY 4.0')} licence.</p>")
     md = {
         "upload_type": "publication",
         "publication_type": w["zenodo_type"],
@@ -53,7 +52,7 @@ def metadata(w, orcid):
         "creators": creators,
         "description": desc,
         "access_right": "open",
-        "license": "cc-by-4.0",
+        "license": {"CC BY 4.0": "cc-by-4.0", "CC BY-SA 4.0": "cc-by-sa-4.0"}[w.get("licence", "CC BY 4.0")],
         "publication_date": w["date"],
         "imprint_publisher": AFFILIATION,
         "related_identifiers": [{"identifier": w["original_url"], "relation": "isIdenticalTo",

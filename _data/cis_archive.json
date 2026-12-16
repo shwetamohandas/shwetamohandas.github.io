@@ -1238,6 +1238,64 @@
    "wayback": "http://web.archive.org/web/20251106233643/https://cis-india.org/telecom/files/cis-comments-to-telecommunications-bill-2023"
   },
   {
+   "id": "2024-11-29-ai-for-healthcare-data-supply-chain-auditability",
+   "title": "AI for Healthcare: Understanding Data Supply Chain and Auditability in India",
+   "date": "2024-11-29",
+   "authors": "Research and writing by Amrita Sengupta (PI), Shweta Mohandas (Co-PI), Abhineet Nayyar, Chetna VM, Puthiya Purayil Sneha, Yatharth; research support by Anjana R Nair and Pallavi Bedi; reviewed by Divij Joshi, Pallavi Bedi and Sunita Sheel Bandewar",
+   "shweta_role": "co-author",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india",
+   "licence": "CC BY-SA 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2024-11-29-ai-for-healthcare-data-supply-chain-auditability/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india-pdf",
+     "bytes": 1132003,
+     "sha256": "f1166e1fd4478d65d6ec2c9ea37c6eebaeeaf566e777c8a80b10520e56cb9732",
+     "wayback": "http://web.archive.org/web/20250307225320/https://cis-india.org/internet-governance/blog/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india-pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2024-11-29-ai-for-healthcare-data-supply-chain-auditability/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india",
+     "bytes": 221706,
+     "sha256": "d4a58ba683478c2996915065db4571c259976e4c340a25a6bac99c6bdca8262e",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20261002121804/https://cis-india.org/internet-governance/blog/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india"
+    }
+   ],
+   "summary": "This report aims to understand the prevalence and use of AI auditing practices in the healthcare sector. By mapping the data supply chain underlying AI technologies, the study aims to unpack i) how AI systems are developed and deployed to achieve healthcare outcomes and, ii) how AI audits are perceived and implemented by key stakeholders in the healthcare ecosystem.",
+   "creators": [
+    "Amrita Sengupta",
+    "Shweta Mohandas",
+    "Abhineet Nayyar",
+    "Chetna VM",
+    "Puthiya Purayil Sneha",
+    "Yatharth"
+   ],
+   "contributors": [
+    {
+     "name": "Anjana R Nair",
+     "role": "Researcher"
+    },
+    {
+     "name": "Pallavi Bedi",
+     "role": "Researcher"
+    },
+    {
+     "name": "Divij Joshi",
+     "role": "Other"
+    },
+    {
+     "name": "Sunita Sheel Bandewar",
+     "role": "Other"
+    }
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20261002121804/https://cis-india.org/internet-governance/blog/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india"
+  },
+  {
    "id": "2025-01-10-privacy-policy-framework-mental-health-apps",
    "title": "Privacy Policy Framework for Indian Mental Health Apps",
    "date": "2025-01-10",

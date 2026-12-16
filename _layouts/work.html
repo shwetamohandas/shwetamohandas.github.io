@@ -10,6 +10,7 @@ layout: default
 {%- assign record = site.data.cis_archive.works | where: "id", page.work | first -%}
 {%- include work-labels.html section=item.section -%}
 {%- assign local = item.url | slice: 0 -%}
+{%- if record.licence == "CC BY-SA 4.0" -%}{%- assign licence_url = "https://creativecommons.org/licenses/by-sa/4.0/" -%}{%- else -%}{%- assign licence_url = "https://creativecommons.org/licenses/by/4.0/" -%}{%- endif -%}
 <article class="work-page">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <ol role="list">
@@ -72,7 +73,7 @@ layout: default
     </div>
     <div>
       <dt>Licence</dt>
-      <dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></dd>
+      <dd><a href="{{ licence_url }}">{{ record.licence | default: "CC BY 4.0" }}</a></dd>
     </div>
     {%- endif %}
   </dl>

@@ -76,6 +76,8 @@ items = [
     ext("Cost or Benefit? The Impact of AI on the Work of Medical Practitioners", "2026-04-01", "reports",
         "AI from the Global Majority (Springer Nature)", "https://doi.org/10.1007/978-3-032-07830-8_19", co=["Amrita Sengupta"]),
     cis("2025-01-10-privacy-policy-framework-mental-health-apps", "reports", pdf="privacy-policy-framework.pdf"),
+    cis("2024-11-29-ai-for-healthcare-data-supply-chain-auditability", "reports",
+        pdf="ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india.pdf"),
     # Panorama 2024/1, "E-health Development in Asia and Europe" (KAS, 29 June 2024), pp. 105-117.
     # All rights reserved by KAS, so no copy on the site. Wayback has the PDF (20241210094139).
     ext("Privacy, Policy and Preparedness and the Road Towards India's Digital Health Ecosystem", "2024-06-29", "reports",

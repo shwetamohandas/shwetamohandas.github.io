@@ -83,7 +83,7 @@
     {%- endunless %}
     "publisher": {"@type": "Organization", "name": {{ item.venue | jsonify }}},
     {%- if first_char == "/" %}
-    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "license": {% if record.licence == "CC BY-SA 4.0" %}"https://creativecommons.org/licenses/by-sa/4.0/"{% else %}"https://creativecommons.org/licenses/by/4.0/"{% endif %},
     {%- endif %}
     {%- if file_url %}
     "encoding": {"@type": "MediaObject", "contentUrl": {{ file_url | jsonify }}, "encodingFormat": "application/pdf"},
