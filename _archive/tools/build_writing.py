@@ -184,11 +184,11 @@ def smart(t):
     return t
 
 
+# Shown under Selected Writing on the homepage; chosen by Shweta (December 2026).
 FEATURED = {
-    "Making Voices Heard: Privacy, Inclusivity, and Accessibility of Voice Interfaces in India",
-    "Health Data Management Policies - Differences Between the EU and India",
-    "The PDP Bill 2019 Through the Lens of Privacy by Design",
-    "CoWIN Breach: What Makes India's Health Data an Easy Target for Bad Actors?",
+    "Submission to the MoHFW, Department of Health Research on the Draft National Health Research Policy 2026",
+    "Cost or Benefit? The Impact of AI on the Work of Medical Practitioners",
+    "AI for Healthcare: Understanding Data Supply Chain and Auditability in India",
 }
 found = set()
 for it in items:

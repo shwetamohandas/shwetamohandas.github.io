@@ -20,8 +20,7 @@
     "label": "Project Announcement (2019)",
     "href": "/assets/writing/cis/2019-12-05-making-voices-heard-announcement/web-page.pdf"
    }
-  ],
-  "featured": true
+  ]
  },
  {
   "title": "Is Your Doctor an App Now? Safety, Fairness and Privacy in Digital Health Tools",
@@ -45,7 +44,8 @@
   "section": "reports",
   "with": "Amrita Sengupta",
   "venue": "AI from the Global Majority (Springer Nature)",
-  "url": "https://doi.org/10.1007/978-3-032-07830-8_19"
+  "url": "https://doi.org/10.1007/978-3-032-07830-8_19",
+  "featured": true
  },
  {
   "title": "Privacy Policy Framework for Indian Mental Health Apps",
@@ -63,7 +63,8 @@
   "with": "Amrita Sengupta, Abhineet Nayyar, Chetna VM and 2 others",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2024-11-29-ai-for-healthcare-data-supply-chain-auditability/ai-for-healthcare-understanding-data-supply-chain-and-auditability-in-india.pdf",
-  "archive": "2024-11-29-ai-for-healthcare-data-supply-chain-auditability"
+  "archive": "2024-11-29-ai-for-healthcare-data-supply-chain-auditability",
+  "featured": true
  },
  {
   "title": "Privacy, Policy and Preparedness and the Road Towards India’s Digital Health Ecosystem",
@@ -79,8 +80,7 @@
   "with": "Saumyaa Naidu, Akash Sheshadri and Pranav M. Bidare",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2020-11-12-pdp-bill-privacy-by-design/the-pdp-bill-2019-through-the-lens-of-privacy-by-design.pdf",
-  "archive": "2020-11-12-pdp-bill-privacy-by-design",
-  "featured": true
+  "archive": "2020-11-12-pdp-bill-privacy-by-design"
  },
  {
   "title": "FinTech in India: A Study of Privacy and Security Commitments",
@@ -169,7 +169,8 @@
   "section": "submissions",
   "with": "Shivangi Rai",
   "venue": "Centre for Health Equity, Law & Policy",
-  "url": "https://www.c-help.org/post/submission-to-the-mhfw-department-of-health-research-on-the-draft-national-health-research-policy-2"
+  "url": "https://www.c-help.org/post/submission-to-the-mhfw-department-of-health-research-on-the-draft-national-health-research-policy-2",
+  "featured": true
  },
  {
   "title": "CIS Comments to the Draft Telecommunications Bill, 2023",
@@ -268,8 +269,7 @@
   "section": "articles",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2023-07-10-health-data-policies-eu-and-india/web-page.pdf",
-  "archive": "2023-07-10-health-data-policies-eu-and-india",
-  "featured": true
+  "archive": "2023-07-10-health-data-policies-eu-and-india"
  },
  {
   "title": "WIPO SCCR 43: Notes from Days 1 to 3",
@@ -349,8 +349,7 @@
   "url": "https://www.thequint.com/opinion/cowin-data-breach-health-sensitive-details-policies-solution",
   "pdf": "/assets/writing/cis/2023-06-19-cowin-breach-the-quint/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2023-06-19-cowin-breach-the-quint",
-  "featured": true
+  "archive": "2023-06-19-cowin-breach-the-quint"
  },
  {
   "title": "Nothing to Kid About: Children’s Data Under the New Data Protection Bill",
