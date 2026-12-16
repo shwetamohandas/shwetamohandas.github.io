@@ -19,10 +19,20 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Shweta Mohandas
-description: Policy Officer at Centre for Internet and Society India.
+# Shown after the name in the homepage <title> and in Google results.
+tagline: Senior Research Fellow at C-HELP, ILS Pune
+# Meta description used for Google snippets and link previews on X, LinkedIn, etc.
+description: Lawyer and Senior Research Fellow at the Centre for Health Equity, Law & Policy (C-HELP), ILS Pune, researching technology, health and digital rights.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://shwetamohandas.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: ShwetaMohandas
+
+# Profiles Google links to this site (structured data "sameAs").
+social:
+  name: Shweta Mohandas
+  links:
+    - https://www.linkedin.com/in/shwetamohandas
+    - https://x.com/ShwetaMohandas
 include:
   - _static
 
