@@ -67,6 +67,11 @@ items = [
         links=[{"label": "Policy Brief", "href": f(MVH, "MozVoice_PolicyBrief_02.pdf")},
                {"label": "Design Brief", "href": f(MVH, "MozVoice_DesignBrief_02.pdf")},
                {"label": "Project Announcement (2019)", "href": f("2019-12-05-making-voices-heard-announcement", "web-page.pdf")}]),
+    # C-HELP report with Privacy International and Just Treatment, dated November 2026 (C-HELP post
+    # 2 Dec 2026). Drafted for C-HELP by Shivangi Rai and Shweta Mohandas. CC BY-NC-ND 4.0.
+    ext("Is Your Doctor an App Now? Safety, Fairness and Privacy in Digital Health Tools", "2026-11-30", "reports",
+        "C-HELP with Privacy International and Just Treatment", "https://www.c-help.org/post/is-your-doctor-an-app-now",
+        co=["Shivangi Rai"]),
     # Journal article (vol. 61, July 2026, 106309), all rights reserved by Elsevier, so no copy
     # on the site; the DOI leads to ScienceDirect.
     ext("The Imaginary of Informed Consent: Rethinking Approaches to Data Use for AI in Healthcare", "2026-07-01", "reports",
@@ -98,6 +103,11 @@ items = [
     ext("Patents are Windows or they are Walls: Open Licensing of Publicly-funded Research", "2017-10-09", "reports", "SSRN",
         "https://ssrn.com/abstract=3307768", co=["Feroz Ali"]),
     # Policy submissions
+    # C-HELP submission dated 27 July 2026, prepared by Shivangi Rai and Shweta Mohandas.
+    ext("Submission to the MoHFW, Department of Health Research on the Draft National Health Research Policy 2026",
+        "2026-07-27", "submissions", "Centre for Health Equity, Law & Policy",
+        "https://www.c-help.org/post/submission-to-the-mhfw-department-of-health-research-on-the-draft-national-health-research-policy-2",
+        co=["Shivangi Rai"]),
     cis("2023-12-22-comments-telecommunications-bill-2023", "submissions", pdf="cis-comments-to-telecommunications-bill-2023.pdf"),
     # CIS Statement in WIPO SCCR 43 (2023-03-28) is left out: the same statement is in
     # "WIPO SCCR 43: Notes from Days 1 to 3". Its old page redirects there (redirects/).
