@@ -108,7 +108,7 @@ items = [
         "https://theglassroom.org/en/capsule-1-0/exhibits/your-phone-number-is-not-only-yours/", year_only=True),
     cis("2020-12-31-workplace-surveillance-in-india", "articles", pdf="web-page.pdf"),
     ext("Separating The Wheat From The Chaff: The Use Of AI In Content Moderation", "2020-09-07", "articles",
-        "RGNUL Student Research Review", "http://rsrr.in/2020/09/07/ai-content-moderation/"),
+        "RGNUL Student Research Review", "https://www.rsrr.in/post/separating-the-wheat-from-the-chaff-the-use-of-ai-in-content-moderation"),
     cis("2019-10-09-ai-for-good-unbox-workshop", "articles", pdf="web-page.pdf"),
     cis("2018-03-11-ai-ml-and-cyber-security-in-india", "articles", pdf="web-page.pdf"),
     # Opinion pieces (title links to the outlet; PDF is the CIS repost)
@@ -116,12 +116,12 @@ items = [
         "https://www.thequint.com/opinion/cowin-data-breach-health-sensitive-details-policies-solution", co=["Pallavi Bedi"],
         pdf=f("2023-06-19-cowin-breach-the-quint", "web-page.pdf"), archive="2023-06-19-cowin-breach-the-quint"),
     ext("Nothing to Kid About: Children's Data Under the New Data Protection Bill", "2022-03-06", "opinion",
-        "Indian Journal of Law and Technology", "https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
+        "Indian Journal of Law and Technology", "https://web.archive.org/web/20250613232030/https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
         co=["Anamika Kundu"], pdf=f("2022-03-06-childrens-data-ijlt", "web-page.pdf"), archive="2022-03-06-childrens-data-ijlt"),
     ext("The Data Protection Bill 2021: A Missed Health Opportunity", "2022-02-22", "opinion", "MediaNama",
         "https://www.medianama.com/2022/02/223-data-protection-bill-health-data-unique-id/"),
     ext("Personal Data Protection Bill must examine data collection practices that emerged during pandemic", "2021-11-29", "opinion",
-        "News9", "https://www.news9live.com/technology/personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic-137031",
+        "News9", "https://web.archive.org/web/20230606125840/https://www.news9live.com/technology/personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic-137031",
         co=["Anamika Kundu"], pdf=f("2022-03-30-pdp-bill-pandemic-news9", "web-page.pdf"), archive="2022-03-30-pdp-bill-pandemic-news9"),
     ext("In India, Privacy Policies of Fintech Companies Pay Lip Service to User Rights", "2019-07-30", "opinion", "The Wire",
         "https://thewire.in/tech/india-fintech-data-privacy", pdf=f("2019-07-30-fintech-privacy-policies-the-wire", "web-page.pdf"),
@@ -134,7 +134,7 @@ items = [
         co=["Elonnai Hickok", "Vipul Kharbanda", "Pranav M. Bidare"],
         pdf=f("2018-12-27-interception-order-newslaundry", "web-page.pdf"), archive="2018-12-27-interception-order-newslaundry"),
     ext("The Compulsive Patent Hoarding Disorder", "2017-03-24", "opinion", "The Hindu",
-        "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article17617888.ece"),
+        "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article62113454.ece"),
 ]
 # AI task force: CIS page attaches a PDF; pick it
 tf = arch["2018-06-27-ai-task-force-report"]

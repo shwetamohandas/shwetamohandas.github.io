@@ -273,7 +273,7 @@
   "date": "2020-09-07",
   "section": "articles",
   "venue": "RGNUL Student Research Review",
-  "url": "http://rsrr.in/2020/09/07/ai-content-moderation/"
+  "url": "https://www.rsrr.in/post/separating-the-wheat-from-the-chaff-the-use-of-ai-in-content-moderation"
  },
  {
   "title": "AI for Good",
@@ -310,7 +310,7 @@
   "section": "opinion",
   "with": "Anamika Kundu",
   "venue": "Indian Journal of Law and Technology",
-  "url": "https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
+  "url": "https://web.archive.org/web/20250613232030/https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
   "pdf": "/assets/writing/cis/2022-03-06-childrens-data-ijlt/web-page.pdf",
   "pdf_label": "PDF Copy",
   "archive": "2022-03-06-childrens-data-ijlt"
@@ -328,7 +328,7 @@
   "section": "opinion",
   "with": "Anamika Kundu",
   "venue": "News9",
-  "url": "https://www.news9live.com/technology/personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic-137031",
+  "url": "https://web.archive.org/web/20230606125840/https://www.news9live.com/technology/personal-data-protection-bill-must-examine-data-collection-practices-that-emerged-during-pandemic-137031",
   "pdf": "/assets/writing/cis/2022-03-30-pdp-bill-pandemic-news9/web-page.pdf",
   "pdf_label": "PDF Copy",
   "archive": "2022-03-30-pdp-bill-pandemic-news9"
@@ -370,6 +370,6 @@
   "date": "2017-03-24",
   "section": "opinion",
   "venue": "The Hindu",
-  "url": "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article17617888.ece"
+  "url": "https://www.thehindu.com/opinion/op-ed/the-compulsive-patent-hoarding-disorder/article62113454.ece"
  }
 ]

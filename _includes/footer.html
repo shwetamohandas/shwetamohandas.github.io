@@ -4,7 +4,7 @@
     <ul class="footer-links">
       {%- for c in site.contact -%}
         {%- if c.url %}
-      <li><a href="{{ c.url }}">{{ c.label }}</a></li>
+      <li><a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.label }}</a></li>
         {%- endif -%}
       {%- endfor %}
     </ul>

@@ -41,7 +41,7 @@ layout: default
     {%- if local == "/" %}
     <li><a class="button" href="{{ item.url }}">Read the {{ section_noun }} (PDF)</a></li>
     {%- else %}
-    <li><a class="button" href="{{ item.url }}">Read at {{ item.venue }}</a></li>
+    <li><a class="button" href="{{ item.url }}">Read at {{ item.venue }}{% if item.url contains "web.archive.org" %} (Archived Copy){% endif %}</a></li>
     {%- endif -%}
     {%- if item.pdf %}
     <li><a class="button button-secondary" href="{{ item.pdf }}">{{ item.pdf_label | default: "PDF Copy" }}</a></li>

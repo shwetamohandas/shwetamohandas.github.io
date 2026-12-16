@@ -8,9 +8,16 @@
 
     {%- include header.html -%}
 
+    {%- comment -%}
+      Links that leave the site, and files such as PDFs under /assets/, open in a new tab.
+      Links between pages of the site stay in the same tab.
+    {%- endcomment -%}
+    {%- assign new_tab = ' target="_blank" rel="noopener"' -%}
+    {%- assign to_outside = new_tab | append: ' href="http' -%}
+    {%- assign to_file = new_tab | append: ' href="/assets/' %}
     <main id="content" class="site-main" tabindex="-1">
       <div class="container">
-        {{ content }}
+        {{ content | replace: ' href="http', to_outside | replace: ' href="/assets/', to_file }}
       </div>
     </main>
 
