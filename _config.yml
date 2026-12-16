@@ -57,10 +57,9 @@ person:
     - https://www.wikidata.org/wiki/Q113085889
     - https://cis-india.org/author/shweta-mohandas
 
-# Search console ownership checks. Paste the code Google or Bing gives you, then push.
-# webmaster_verifications:
-#   google: CODE_FROM_GOOGLE_SEARCH_CONSOLE
-#   bing: CODE_FROM_BING_WEBMASTER_TOOLS
+# Search console ownership checks. Keep these, or the site stops being verified.
+webmaster_verifications:
+  google: Vpt3_vmw8V1sflUVGBwiEq2C0mIwV15jTcHS0J6LwoE
 include:
   - _static
 
