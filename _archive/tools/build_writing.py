@@ -67,6 +67,10 @@ items = [
         links=[{"label": "Policy Brief", "href": f(MVH, "MozVoice_PolicyBrief_02.pdf")},
                {"label": "Design Brief", "href": f(MVH, "MozVoice_DesignBrief_02.pdf")},
                {"label": "Project Announcement (2019)", "href": f("2019-12-05-making-voices-heard-announcement", "web-page.pdf")}]),
+    # Book chapter, not open access, so no copy on the site; the DOI leads to SpringerLink.
+    # An earlier version is in the UN IGF DC-DAIG outcome report of the same name (8 Oct 2023).
+    ext("Cost or Benefit? The Impact of AI on the Work of Medical Practitioners", "2026-04-01", "reports",
+        "AI from the Global Majority (Springer Nature)", "https://doi.org/10.1007/978-3-032-07830-8_19", co=["Amrita Sengupta"]),
     cis("2025-01-10-privacy-policy-framework-mental-health-apps", "reports", pdf="privacy-policy-framework.pdf"),
     cis("2020-11-12-pdp-bill-privacy-by-design", "reports", pdf="the-pdp-bill-2019-through-the-lens-of-privacy-by-design.pdf"),
     cis("2019-04-30-fintech-privacy-and-security-commitments", "reports", pdf="Hewlett-A-study-of-FinTech-companies-and-their-privacy-policies.pdf"),
