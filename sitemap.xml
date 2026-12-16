@@ -1,0 +1,20 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- comment -%}
+  Every page, every piece of writing, and every PDF kept under /assets/writing/.
+  Pages with `sitemap: false` (404) are left out.
+{%- endcomment %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for p in site.html_pages %}{% unless p.sitemap == false %}
+  <url><loc>{{ p.url | replace: "/index.html", "/" | absolute_url | xml_escape }}</loc></url>
+{%- endunless %}{% endfor %}
+{%- for w in site.works %}
+  <url><loc>{{ w.url | absolute_url | xml_escape }}</loc></url>
+{%- endfor %}
+{%- for f in site.static_files %}{% if f.extname == ".pdf" %}{% assign top = f.path | split: "/assets/writing/" | size %}{% if top > 1 %}
+  <url><loc>{{ f.path | absolute_url | xml_escape }}</loc></url>
+{%- endif %}{% endif %}{% endfor %}
+</urlset>

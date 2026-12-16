@@ -2,7 +2,8 @@
   A list of works, newest first. Used by the homepage, Writing, Speaking and Media.
   items: entries from _data/writing.json, media.json or speaking.json
   Each entry: title, url, venue, and optionally date, with, role, lang, pdf, pdf_label,
-  links (label, href) and archive (an id in _data/cis_archive.json, for its DOI).
+  links (label, href) and archive (an id in _data/cis_archive.json, for its DOI and its own page in _works/).
+  Titles open the work's own page when one exists, otherwise item.url.
   heading: element for each title, "h3" by default; pass "h2" where the list sits right under the page title.
   The year is shown once per run of works from the same year.
 {%- endcomment -%}
@@ -11,13 +12,16 @@
 <ol class="works" role="list">
 {%- for item in include.items -%}
   {%- if item.date -%}{%- assign year = item.date | date: "%Y" -%}{%- else -%}{%- assign year = "" -%}{%- endif -%}
-  {%- assign record = site.data.cis_archive.works | where: "id", item.archive | first %}
+  {%- assign record = site.data.cis_archive.works | where: "id", item.archive | first -%}
+  {%- assign work_page = nil -%}
+  {%- if item.archive -%}{%- assign work_page = site.works | where: "work", item.archive | first -%}{%- endif -%}
+  {%- if work_page -%}{%- assign title_href = work_page.url | relative_url -%}{%- else -%}{%- assign title_href = item.url -%}{%- endif %}
   <li class="work">
     {%- if item.date %}
     <time class="work-year{% if year == prev_year %} is-repeat{% endif %}" datetime="{{ item.date }}">{{ year }}</time>
     {%- endif %}
     <div class="work-body">
-      <{{ tag }} class="work-title"><a href="{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}</a></{{ tag }}>
+      <{{ tag }} class="work-title"><a href="{{ title_href }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}</a></{{ tag }}>
       <p class="work-meta">
         {%- if item.role %}{{ item.role }} · {% endif -%}
         {%- if item.with %}With {{ item.with }} · {% endif -%}

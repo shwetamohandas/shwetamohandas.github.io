@@ -1,0 +1,7 @@
+{%- comment -%} Sets section_name, section_type and section_noun for a Writing section key. {%- endcomment -%}
+{%- case include.section -%}
+  {%- when "reports" -%}{%- assign section_name = "Reports and Papers" -%}{%- assign section_type = "Report" -%}{%- assign section_noun = "Report" -%}
+  {%- when "submissions" -%}{%- assign section_name = "Policy Submissions" -%}{%- assign section_type = "Policy submission" -%}{%- assign section_noun = "Submission" -%}
+  {%- when "articles" -%}{%- assign section_name = "Articles" -%}{%- assign section_type = "Article" -%}{%- assign section_noun = "Article" -%}
+  {%- when "opinion" -%}{%- assign section_name = "Opinion Pieces" -%}{%- assign section_type = "Opinion piece" -%}{%- assign section_noun = "Article" -%}
+{%- endcase -%}

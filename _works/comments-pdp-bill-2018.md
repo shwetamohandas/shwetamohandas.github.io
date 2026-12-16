@@ -1,0 +1,7 @@
+---
+title: "Comments to The Personal Data Protection Bill"
+description: "CIS has conducted extensive research into the areas privacy, data protection, data security, and was also a member of the Committee of Experts constituted…"
+date: 2018-07-28
+work: 2018-07-28-comments-pdp-bill-2018
+---
+CIS has conducted extensive research into the areas privacy, data protection, data security, and was also a member of the Committee of Experts constituted under Justice A P Shah. CIS has also been cited multiple times in the Report of the Committee of Experts led by Justice Srikrishna. CIS values the fundamental principles of justice, equality, freedom and economic development. This submission is consistent with CIS’ commitment to these values, the safeguarding of general public interest and the protection of individuals’ right to privacy and data protection. Accordingly, the comments in this submission aim to further these principles. We welcome the opportunity provided to our comments on the Bill and we hope that the final Bill will consider the interests of all the stakeholders to ensure a Bill that protects the privacy of the individual while encouraging a free and fair economy.

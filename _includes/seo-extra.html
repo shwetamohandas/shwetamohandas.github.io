@@ -1,0 +1,105 @@
+{%- comment -%}
+  Search metadata that jekyll-seo-tag doesn't write:
+  - noindex for pages marked `noindex: true`
+  - Person structured data on the homepage (details in _config.yml under `person`)
+  - on each work page (_works/): structured data, breadcrumbs, and Google Scholar
+    (Highwire Press) tags for reports and policy submissions she wrote
+{%- endcomment -%}
+{%- assign person_id = "/#person" | absolute_url -%}
+{%- if page.noindex %}
+  <meta name="robots" content="noindex">
+{%- endif -%}
+
+{%- if page.url == "/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": {{ person_id | jsonify }},
+    "name": {{ site.title | jsonify }},
+    "url": {{ "/" | absolute_url | jsonify }},
+    "image": {{ site.person.image | absolute_url | jsonify }},
+    "description": {{ site.description | jsonify }},
+    "jobTitle": {{ site.person.job_title | jsonify }},
+    "worksFor": {"@type": "Organization", "name": {{ site.person.works_for.name | jsonify }}, "url": {{ site.person.works_for.url | jsonify }}},
+    "alumniOf": [{% for a in site.person.alumni_of %}{"@type": "CollegeOrUniversity", "name": {{ a | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+    "award": {{ site.person.awards | jsonify }},
+    "knowsAbout": {{ site.person.knows_about | jsonify }},
+    "sameAs": {{ site.person.same_as | jsonify }}
+  }
+  </script>
+{%- endif -%}
+
+{%- if page.collection == "works" -%}
+  {%- assign item = site.data.writing | where: "archive", page.work | first -%}
+  {%- assign record = site.data.cis_archive.works | where: "id", page.work | first -%}
+  {%- include work-labels.html section=item.section -%}
+  {%- assign first_char = item.url | slice: 0 -%}
+  {%- if first_char == "/" -%}{%- assign file_url = item.url | absolute_url -%}{%- elsif item.pdf -%}{%- assign file_url = item.pdf | absolute_url -%}{%- else -%}{%- assign file_url = nil -%}{%- endif -%}
+  {%- if first_char == "/" -%}{%- assign source_url = record.original_url -%}{%- else -%}{%- assign source_url = item.url -%}{%- endif -%}
+  {%- case item.section -%}
+    {%- when "reports", "submissions" -%}{%- assign schema_type = "Report" -%}
+    {%- when "opinion" -%}{%- assign schema_type = "OpinionNewsArticle" -%}
+    {%- else -%}{%- assign schema_type = "Article" -%}
+  {%- endcase -%}
+  {%- assign abstract = page.content | markdownify | strip_html | strip_newlines | strip -%}
+  {%- if record.creators contains "Shweta Mohandas" -%}{%- assign is_author = true -%}{%- else -%}{%- assign is_author = false -%}{%- endif -%}
+
+  {%- if first_char == "/" and is_author %}{% if item.section == "reports" or item.section == "submissions" %}
+  <meta name="citation_title" content="{{ page.title | escape }}">
+    {%- for c in record.creators %}
+  <meta name="citation_author" content="{{ c | escape }}">
+    {%- endfor %}
+  <meta name="citation_publication_date" content="{{ item.date | date: "%Y/%m/%d" }}">
+  <meta name="citation_technical_report_institution" content="{{ item.venue | escape }}">
+  <meta name="citation_publisher" content="{{ item.venue | escape }}">
+  <meta name="citation_language" content="en">
+  <meta name="citation_abstract_html_url" content="{{ page.url | absolute_url }}">
+  <meta name="citation_pdf_url" content="{{ file_url }}">
+  {%- endif %}{% endif %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": {{ schema_type | jsonify }},
+    "@id": {{ page.url | absolute_url | append: "#work" | jsonify }},
+    "name": {{ page.title | jsonify }},
+    "headline": {{ page.title | truncate: 110 | jsonify }},
+    "description": {{ abstract | jsonify }},
+    "datePublished": {{ item.date | jsonify }},
+    "inLanguage": "en",
+    "url": {{ page.url | absolute_url | jsonify }},
+    "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+    "image": {{ "/assets/img/home.png" | absolute_url | jsonify }},
+    "author": [
+      {%- for c in record.creators -%}
+        {%- if c == "Shweta Mohandas" -%}{"@type": "Person", "@id": {{ person_id | jsonify }}, "name": "Shweta Mohandas", "url": {{ "/" | absolute_url | jsonify }}}
+        {%- elsif c contains "Centre for Internet" -%}{"@type": "Organization", "name": {{ c | jsonify }}}
+        {%- else -%}{"@type": "Person", "name": {{ c | jsonify }}}{%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+    ],
+    {%- unless is_author %}
+    "contributor": {"@type": "Person", "@id": {{ person_id | jsonify }}, "name": "Shweta Mohandas", "url": {{ "/" | absolute_url | jsonify }}},
+    {%- endunless %}
+    "publisher": {"@type": "Organization", "name": {{ item.venue | jsonify }}},
+    {%- if first_char == "/" %}
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    {%- endif %}
+    {%- if file_url %}
+    "encoding": {"@type": "MediaObject", "contentUrl": {{ file_url | jsonify }}, "encodingFormat": "application/pdf"},
+    {%- endif %}
+    "sameAs": {{ source_url | jsonify }}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Writing", "item": {{ "/writing/" | absolute_url | jsonify }}},
+      {"@type": "ListItem", "position": 2, "name": {{ section_name | jsonify }}, "item": {{ "/writing/" | absolute_url | append: "#" | append: item.section | jsonify }}},
+      {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}}
+    ]
+  }
+  </script>
+{%- endif -%}

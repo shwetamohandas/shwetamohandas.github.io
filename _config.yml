@@ -22,17 +22,45 @@ title: Shweta Mohandas
 # Shown after the name in the homepage <title> and in Google results.
 tagline: Senior Research Fellow at C-HELP, ILS Pune
 # Meta description used for Google snippets and link previews on X, LinkedIn, etc.
-description: Lawyer and Senior Research Fellow at the Centre for Health Equity, Law & Policy (C-HELP), ILS Pune, researching technology, health and digital rights.
+description: Shweta Mohandas is a lawyer and Senior Research Fellow at C-HELP, ILS Pune, researching AI, digital health, data protection and privacy in India.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://shwetamohandas.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: ShwetaMohandas
+timezone: Asia/Kolkata
 
-# Profiles Google links to this site (structured data "sameAs").
-social:
-  name: Shweta Mohandas
-  links:
+# Who Shweta is, for search engines (Person structured data on the homepage,
+# written by _includes/seo-extra.html). same_as lists her profiles elsewhere.
+person:
+  image: /assets/img/portrait.jpg
+  job_title: Senior Research Fellow
+  works_for:
+    name: Centre for Health Equity, Law & Policy (C-HELP), ILS Pune
+    url: https://www.c-help.org/
+  alumni_of:
+    - Queen Mary University of London
+    - University of Calcutta
+  awards:
+    - 100 Brilliant Women in AI Ethics (2020)
+  knows_about:
+    - Artificial intelligence
+    - AI ethics
+    - Digital health
+    - Health data
+    - Data protection
+    - Privacy
+    - Technology policy
+    - Intellectual property
+    - Voice interfaces
+  same_as:
     - https://www.linkedin.com/in/shwetamohandas
     - https://x.com/ShwetaMohandas
+    - https://www.wikidata.org/wiki/Q113085889
+    - https://cis-india.org/author/shweta-mohandas
+
+# Search console ownership checks. Paste the code Google or Bing gives you, then push.
+# webmaster_verifications:
+#   google: CODE_FROM_GOOGLE_SEARCH_CONSOLE
+#   bing: CODE_FROM_BING_WEBMASTER_TOOLS
 include:
   - _static
 
@@ -53,11 +81,25 @@ contact:
     text: "@ShwetaMohandas"
     url: https://x.com/ShwetaMohandas
 
+# One page per piece of writing, at /writing/<file name>/. Made by
+# _archive/tools/build_work_pages.py; the body of each file is its abstract.
+collections:
+  works:
+    output: true
+    permalink: /writing/:name/
+
 defaults:
   - scope:
       path: ""
     values:
       image: https://shwetamohandas.com/assets/img/home.png
+  - scope:
+      path: ""
+      type: works
+    values:
+      layout: work
+      seo:
+        type: WebPage
 
 twitter:
   username: ShwetaMohandas

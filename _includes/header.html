@@ -5,7 +5,9 @@
       {%- for path in site.header_pages -%}
         {%- assign nav_page = site.pages | where: "path", path | first -%}
         {%- if nav_page.title %}
-      <a href="{{ nav_page.url | relative_url }}"{% if page.url == nav_page.url %} aria-current="page"{% endif %}>{{ nav_page.title | escape }}</a>
+      {%- assign current = false -%}
+      {%- if page.url == nav_page.url -%}{%- assign current = "page" -%}{%- elsif page.collection == "works" and nav_page.url == "/writing/" -%}{%- assign current = "true" -%}{%- endif %}
+      <a href="{{ nav_page.url | relative_url }}"{% if current %} aria-current="{{ current }}"{% endif %}>{{ nav_page.title | escape }}</a>
         {%- endif -%}
       {%- endfor %}
     </nav>

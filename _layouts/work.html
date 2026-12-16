@@ -1,0 +1,79 @@
+---
+layout: default
+---
+{%- comment -%}
+  One page per work (files in _works/). Details come from _data/writing.json (display) and
+  _data/cis_archive.json (authors, original address); the page body is the abstract.
+  Structured data and Google Scholar tags for this page are in _includes/seo-extra.html.
+{%- endcomment -%}
+{%- assign item = site.data.writing | where: "archive", page.work | first -%}
+{%- assign record = site.data.cis_archive.works | where: "id", page.work | first -%}
+{%- include work-labels.html section=item.section -%}
+{%- assign local = item.url | slice: 0 -%}
+<article class="work-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol role="list">
+      <li><a href="{{ "/writing/" | relative_url }}">Writing</a></li>
+      <li><a href="{{ "/writing/" | relative_url }}#{{ item.section }}">{{ section_name }}</a></li>
+    </ol>
+  </nav>
+
+  <header class="page-header">
+    <h1 class="page-title work-page-title">{{ page.title | escape }}</h1>
+    <p class="work-page-byline">
+      {%- if item.role -%}
+        {{ item.role }} by Shweta Mohandas
+      {%- else -%}
+        {%- assign n = record.creators | size -%}
+        By {% for c in record.creators %}{% if forloop.last and n > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}{{ c }}{% endfor %}
+      {%- endif -%}
+    </p>
+    <p class="work-page-meta">
+      <time datetime="{{ item.date }}">{{ item.date | date: "%-d %B %Y" }}</time> · {{ item.venue }}
+    </p>
+  </header>
+
+  <div class="prose work-abstract">
+    {{ content }}
+  </div>
+
+  <ul class="work-actions" role="list">
+    {%- if local == "/" %}
+    <li><a class="button" href="{{ item.url }}">Read the {{ section_noun }} (PDF)</a></li>
+    {%- else %}
+    <li><a class="button" href="{{ item.url }}">Read at {{ item.venue }}</a></li>
+    {%- endif -%}
+    {%- if item.pdf %}
+    <li><a class="button button-secondary" href="{{ item.pdf }}">{{ item.pdf_label | default: "PDF Copy" }}</a></li>
+    {%- endif -%}
+    {%- for l in item.links %}
+    <li><a class="button button-secondary" href="{{ l.href }}">{{ l.label }}</a></li>
+    {%- endfor -%}
+    {%- if record.doi %}
+    <li><a class="button button-secondary" href="https://doi.org/{{ record.doi }}">DOI</a></li>
+    {%- endif %}
+  </ul>
+
+  <dl class="work-details">
+    <div>
+      <dt>Type</dt>
+      <dd>{{ section_type }}</dd>
+    </div>
+    <div>
+      <dt>Published</dt>
+      <dd>{{ item.date | date: "%-d %B %Y" }}, {{ item.venue }}</dd>
+    </div>
+    {%- if local == "/" %}
+    <div>
+      <dt>First Published At</dt>
+      <dd><a href="{{ record.wayback | default: record.original_url | replace: "http://web.archive.org", "https://web.archive.org" }}">{{ record.original_url | split: "/" | slice: 2 | first }}</a> (archived copy)</dd>
+    </div>
+    <div>
+      <dt>Licence</dt>
+      <dd><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></dd>
+    </div>
+    {%- endif %}
+  </dl>
+
+  <p class="work-back"><a href="{{ "/writing/" | relative_url }}"><span aria-hidden="true">←</span> All Writing</a></p>
+</article>
