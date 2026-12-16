@@ -1230,6 +1230,52 @@
    "summary": "The Centre for Internet and Society's comments on the Telecommunications Bill, 2023, submitted on 22 December 2023. The comments cover the definition of telecommunication services, the power of authorisation and related concerns.",
    "summary_written_for_archive": true,
    "wayback": "http://web.archive.org/web/20251106233643/https://cis-india.org/telecom/files/cis-comments-to-telecommunications-bill-2023"
+  },
+  {
+   "id": "2025-01-10-privacy-policy-framework-mental-health-apps",
+   "title": "Privacy Policy Framework for Indian Mental Health Apps",
+   "date": "2025-01-10",
+   "authors": "Chakshu Sang and Shweta Mohandas; reviewed by Pallavi Bedi and Isha Suri; copy editing by The Clean Copy",
+   "shweta_role": "co-author",
+   "type": "report",
+   "publisher": "Centre for Internet and Society, India",
+   "original_url": "https://cis-india.org/internet-governance/blog/privacy-policy-framework-for-indian-metal-health-apps",
+   "licence": "CC BY 4.0",
+   "zenodo": "yes",
+   "files": [
+    {
+     "file": "/assets/writing/cis/2025-01-10-privacy-policy-framework-mental-health-apps/privacy-policy-framework.pdf",
+     "source_url": "https://cis-india.org/internet-governance/files/privacy-policy-framework.pdf",
+     "bytes": 1901947,
+     "sha256": "d2f18f2ae31a4c58083b71974c9ab663dc7fd59a918a91e7eea955463bf7bacf",
+     "wayback": "http://web.archive.org/web/20250304053635/https://cis-india.org/internet-governance/files/privacy-policy-framework.pdf"
+    },
+    {
+     "file": "/assets/writing/cis/2025-01-10-privacy-policy-framework-mental-health-apps/web-page.pdf",
+     "source_url": "https://cis-india.org/internet-governance/blog/privacy-policy-framework-for-indian-metal-health-apps",
+     "bytes": 57974,
+     "sha256": "16177c274aedafaed326f6d1414ae14c67cdfa3b2ab8f022856eacc8132518bd",
+     "note": "Archival PDF of the CIS web page",
+     "wayback": "http://web.archive.org/web/20260207185333/https://cis-india.org/internet-governance/blog/privacy-policy-framework-for-indian-metal-health-apps"
+    }
+   ],
+   "summary": "This report analyses the privacy policies of mental health apps in India and provides recommendations for making the policies not only legally compliant but also user-centric. It proposes a framework for the privacy policies of mental health apps, covering what the Digital Personal Data Protection Act 2023 requires, how users' data will be used, and provisions for third-party integrations and data retention.",
+   "creators": [
+    "Chakshu Sang",
+    "Shweta Mohandas"
+   ],
+   "contributors": [
+    {
+     "name": "Pallavi Bedi",
+     "role": "Other"
+    },
+    {
+     "name": "Isha Suri",
+     "role": "Other"
+    }
+   ],
+   "zenodo_type": "report",
+   "wayback": "http://web.archive.org/web/20260207185333/https://cis-india.org/internet-governance/blog/privacy-policy-framework-for-indian-metal-health-apps"
   }
  ],
  "other_wayback": {

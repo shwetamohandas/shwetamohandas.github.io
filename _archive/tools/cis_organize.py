@@ -65,6 +65,8 @@ WORKS = {
     "health-data-management-policies": ("2023-07-10-health-data-policies-eu-and-india", "article", "author", "yes", {}),
     "cis-comments-to-telecommunications-bill-2023": ("2023-12-22-comments-telecommunications-bill-2023", "policy-submission", "co-author", "yes",
         {"date": "2023-12-22", "title": "CIS Comments to the Draft Telecommunications Bill, 2023", "authors": "Isha Suri, Nishant Shankar, Shweta Mohandas, Vipul Kharbanda"}),
+    "privacy-policy-framework-for-indian-metal-health-apps": ("2025-01-10-privacy-policy-framework-mental-health-apps", "report", "co-author", "yes",
+        {"authors": "Chakshu Sang and Shweta Mohandas; reviewed by Pallavi Bedi and Isha Suri; copy editing by The Clean Copy"}),
 }
 # Same file as the FinTech report attachment; folded into that work.
 MERGED_INTO = {"hewlett-a-study-of-fintech-companies-and-their-privacy-policies": "aayush-rathi-and-shweta-mohandas-april-30-2019-fintech-in-india-a-study-of-privacy-and-sec"}

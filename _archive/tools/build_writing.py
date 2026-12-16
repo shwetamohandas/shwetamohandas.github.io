@@ -67,6 +67,7 @@ items = [
         links=[{"label": "Policy Brief", "href": f(MVH, "MozVoice_PolicyBrief_02.pdf")},
                {"label": "Design Brief", "href": f(MVH, "MozVoice_DesignBrief_02.pdf")},
                {"label": "Project Announcement (2019)", "href": f("2019-12-05-making-voices-heard-announcement", "web-page.pdf")}]),
+    cis("2025-01-10-privacy-policy-framework-mental-health-apps", "reports", pdf="privacy-policy-framework.pdf"),
     cis("2020-11-12-pdp-bill-privacy-by-design", "reports", pdf="the-pdp-bill-2019-through-the-lens-of-privacy-by-design.pdf"),
     cis("2019-04-30-fintech-privacy-and-security-commitments", "reports", pdf="Hewlett-A-study-of-FinTech-companies-and-their-privacy-policies.pdf"),
     cis("2018-06-27-ai-task-force-report", "articles", offline_url="(set below)"),

@@ -21,6 +21,14 @@ archive = {w["id"]: w for w in json.load(open(os.path.join(REPO, "_data", "cis_a
 
 # Plain abstracts where the publisher's blurb reads as an announcement or says too little.
 ABSTRACTS = {
+    "2025-01-10-privacy-policy-framework-mental-health-apps": (
+        "An analysis of the privacy policies of mental health apps in India, and a framework for "
+        "making them legally compliant and user-centric. The report finds significant gaps in the "
+        "structure and content of these policies. Its framework covers what the Digital Personal "
+        "Data Protection Act 2023 requires, such as consent, its withdrawal and the rights of data "
+        "principals; how users\u2019 data will be used; and provisions for third-party integrations "
+        "and data retention."
+    ),
     "2022-06-27-making-voices-heard": (
         "A study of the privacy, inclusivity and accessibility of voice interfaces in India, "
         "undertaken with support from the Mozilla Corporation. The final report is accompanied "
