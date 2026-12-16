@@ -1,0 +1,18 @@
+---
+layout: page
+title: Media
+permalink: /media/
+intro: News stories that quote me, newest first.
+---
+{%- comment -%} Entries live in _data/media.json. {%- endcomment -%}
+{%- assign quotes = site.data.media | where: "section", "quotes" | sort: "date" | reverse -%}
+{%- assign podcast = site.data.media | where: "section", "podcast" %}
+<section class="works-section" aria-labelledby="quotes-heading">
+  <h2 id="quotes-heading">Quoted In</h2>
+  {% include work-list.html items=quotes %}
+</section>
+
+<section class="works-section" aria-labelledby="podcast-heading">
+  <h2 id="podcast-heading">Podcast</h2>
+  {% include work-list.html items=podcast %}
+</section>

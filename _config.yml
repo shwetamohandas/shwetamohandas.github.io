@@ -36,6 +36,23 @@ social:
 include:
   - _static
 
+# Pages linked in the site header, in this order.
+header_pages:
+  - writing.html
+  - speaking.html
+  - media.html
+
+# Contact details shown on the homepage and in the footer.
+contact:
+  - label: Email
+    text: shweta[dot]mohandas[at]gmail.com
+  - label: LinkedIn
+    text: shwetamohandas
+    url: https://www.linkedin.com/in/shwetamohandas/
+  - label: X
+    text: "@ShwetaMohandas"
+    url: https://x.com/ShwetaMohandas
+
 defaults:
   - scope:
       path: ""

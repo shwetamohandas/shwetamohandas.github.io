@@ -1,7 +1,20 @@
-# shwetamohandas.github.io
+# shwetamohandas.com
 
-## Attributes
+Shweta Mohandas's personal site, built with Jekyll and served by GitHub Pages from `master`.
 
-I am using a fork of Minima, the default theme that comes with Jekyll. I changed a lot of the styling to suit my needs.
-Learn how to set up Jekyll from this amazing post:
-[Building a static website with Jekyll and GitHub](https://programminghistorian.org/en/lessons/building-static-sites-with-jekyll-github-pages).
+## Where things live
+
+- `index.md`: the homepage bio. The tagline under her name is in its front matter.
+- `_config.yml`: site title, SEO description, header links and contact details.
+- `_data/writing.json`: everything on the Writing page. Set `"featured": true` to show an entry under Selected Writing on the homepage.
+- `_data/speaking.json` and `_data/media.json`: the Speaking and Media pages.
+- `assets/writing/cis/`: archived copies of her work first published by the Centre for Internet and Society, described in `_data/cis_archive.json`.
+- `assets/css/style.css`: all styles, plain CSS with colour and type tokens at the top.
+
+Fonts are Newsreader (headings) and Inter (text), loaded from Google Fonts.
+
+## Preview locally
+
+```bash
+bundle exec jekyll serve
+```

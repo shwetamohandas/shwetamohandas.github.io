@@ -79,7 +79,7 @@ items = [
     cis("2017-12-16-ai-and-healthcare-in-india-looking-forward", "reports", pdf="ai-and-healthcare-report.pdf"),
     ext("Joining the Dots in India's Big-Ticket Mobile Phone SEP Litigation", "2017-10-31", "reports", "SSRN",
         "https://ssrn.com/abstract=3120364", co=["Rohini Lakshané"], archive="2019-06-30-sep-litigation-joining-the-dots",
-        pdf=f("2019-06-30-sep-litigation-joining-the-dots", "web-page.pdf"), pdf_label="CIS Post (PDF)"),
+        pdf=f("2019-06-30-sep-litigation-joining-the-dots", "web-page.pdf")),
     ext("Patents are Windows or they are Walls: Open Licensing of Publicly-funded Research", "2017-10-09", "reports", "SSRN",
         "https://ssrn.com/abstract=3307768", co=["Feroz Ali"]),
     # Policy submissions
@@ -145,5 +145,34 @@ for it in items:
 covered = {it.get("archive") for it in items} | {l["href"].split("/")[4] for it in items for l in it.get("links", []) if l["href"].startswith("/assets/writing/cis/")}
 missing = [k for k in arch if k not in covered]
 print("archive works not linked:", missing)
+
+# Typographic punctuation and consistent names for display.
+import re
+
+
+def smart(t):
+    t = re.sub(r"\s+-\s+", " \u2013 ", t)  # spaced hyphen used as a dash -> en dash
+    t = re.sub(r"(\w)'(\w)", "\\1\u2019\\2", t)  # apostrophes
+    t = re.sub(r"'([^']+)'", "\u2018\\1\u2019", t)  # single quotes
+    t = re.sub(r'"([^"]+)"', "\u201c\\1\u201d", t)  # double quotes
+    return t
+
+
+FEATURED = {
+    "Making Voices Heard: Privacy, Inclusivity, and Accessibility of Voice Interfaces in India",
+    "Health Data Management Policies - Differences Between the EU and India",
+    "The PDP Bill 2019 Through the Lens of Privacy by Design",
+    "CoWIN Breach: What Makes India's Health Data an Easy Target for Bad Actors?",
+}
+found = set()
+for it in items:
+    if it["title"] in FEATURED:
+        it["featured"] = True
+        found.add(it["title"])
+    it["title"] = smart(it["title"])
+    if it.get("with"):
+        it["with"] = it["with"].replace("Pranav M Bidare", "Pranav M. Bidare")
+    it.pop("year_only", None)
+assert found == FEATURED, FEATURED - found
 json.dump(items, open(os.path.join(REPO, "_data", "writing.json"), "w"), indent=1, ensure_ascii=False)
 print(len(items), "entries;", {s: sum(1 for i in items if i["section"] == s) for s in ("reports", "submissions", "articles", "opinion")})

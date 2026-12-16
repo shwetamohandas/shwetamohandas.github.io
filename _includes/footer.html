@@ -1,18 +1,12 @@
-<footer class="site-footer h-card">
-  <data class="u-url" href="{{ "/" | relative_url }}"></data>
-
-  <div class="wrapper">
-
-    <div class="footer-col-wrapper">
-      <div class="footer-col one-half">
-      <p class="footer-heading"> Powered by <a href="https://jekyllrb.com">Jekyll</a> and <a href="https://github.com/jekyll/minima">Minima.</a> © Shweta Mohandas.</p>
-
-      </div>
-      <div class="footer-col one-half" style="text-align: right;">
-       <h4></h4>
-      </div>
-    </div>
-
+<footer class="site-footer">
+  <div class="container site-footer-inner">
+    <p>© {{ site.time | date: "%Y" }} {{ site.title | escape }}</p>
+    <ul class="footer-links">
+      {%- for c in site.contact -%}
+        {%- if c.url %}
+      <li><a href="{{ c.url }}">{{ c.label }}</a></li>
+        {%- endif -%}
+      {%- endfor %}
+    </ul>
   </div>
-
 </footer>

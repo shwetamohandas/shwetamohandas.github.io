@@ -4,11 +4,12 @@
   {%- include head.html -%}
 
   <body>
+    <a class="skip-link" href="#content">Skip to Content</a>
 
     {%- include header.html -%}
 
-    <main class="page-content" aria-label="Content">
-      <div class="wrapper">
+    <main id="content" class="site-main" tabindex="-1">
+      <div class="container">
         {{ content }}
       </div>
     </main>
@@ -16,7 +17,5 @@
     {%- include footer.html -%}
 
   </body>
-  
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
 </html>

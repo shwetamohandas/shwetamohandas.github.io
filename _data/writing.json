@@ -20,16 +20,18 @@
     "label": "Project Announcement (2019)",
     "href": "/assets/writing/cis/2019-12-05-making-voices-heard-announcement/web-page.pdf"
    }
-  ]
+  ],
+  "featured": true
  },
  {
   "title": "The PDP Bill 2019 Through the Lens of Privacy by Design",
   "date": "2020-11-12",
   "section": "reports",
-  "with": "Saumyaa Naidu, Akash Sheshadri and Pranav M Bidare",
+  "with": "Saumyaa Naidu, Akash Sheshadri and Pranav M. Bidare",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2020-11-12-pdp-bill-privacy-by-design/the-pdp-bill-2019-through-the-lens-of-privacy-by-design.pdf",
-  "archive": "2020-11-12-pdp-bill-privacy-by-design"
+  "archive": "2020-11-12-pdp-bill-privacy-by-design",
+  "featured": true
  },
  {
   "title": "FinTech in India: A Study of Privacy and Security Commitments",
@@ -41,7 +43,7 @@
   "archive": "2019-04-30-fintech-privacy-and-security-commitments"
  },
  {
-  "title": "The AI Task Force Report - The first steps towards India’s AI framework",
+  "title": "The AI Task Force Report – The first steps towards India’s AI framework",
   "date": "2018-06-27",
   "section": "reports",
   "with": "Elonnai Hickok and Swaraj Paul Barooah",
@@ -94,14 +96,14 @@
   "archive": "2017-12-16-ai-and-healthcare-in-india-looking-forward"
  },
  {
-  "title": "Joining the Dots in India's Big-Ticket Mobile Phone SEP Litigation",
+  "title": "Joining the Dots in India’s Big-Ticket Mobile Phone SEP Litigation",
   "date": "2017-10-31",
   "section": "reports",
   "with": "Rohini Lakshané",
   "venue": "SSRN",
   "url": "https://ssrn.com/abstract=3120364",
   "pdf": "/assets/writing/cis/2019-06-30-sep-litigation-joining-the-dots/web-page.pdf",
-  "pdf_label": "CIS Post (PDF)",
+  "pdf_label": "PDF Copy",
   "archive": "2019-06-30-sep-litigation-joining-the-dots"
  },
  {
@@ -213,12 +215,13 @@
   "archive": "2018-07-28-comments-pdp-bill-2018"
  },
  {
-  "title": "Health Data Management Policies - Differences Between the EU and India",
+  "title": "Health Data Management Policies – Differences Between the EU and India",
   "date": "2023-07-10",
   "section": "articles",
   "venue": "Centre for Internet and Society",
   "url": "/assets/writing/cis/2023-07-10-health-data-policies-eu-and-india/web-page.pdf",
-  "archive": "2023-07-10-health-data-policies-eu-and-india"
+  "archive": "2023-07-10-health-data-policies-eu-and-india",
+  "featured": true
  },
  {
   "title": "WIPO SCCR 43: Notes from Days 1 to 3",
@@ -254,11 +257,10 @@
   "date": "2021-01-01",
   "section": "articles",
   "venue": "The Glass Room, Tactical Tech",
-  "url": "https://theglassroom.org/en/capsule-1-0/exhibits/your-phone-number-is-not-only-yours/",
-  "year_only": true
+  "url": "https://theglassroom.org/en/capsule-1-0/exhibits/your-phone-number-is-not-only-yours/"
  },
  {
-  "title": "The Boss Will See You Now - The Growth of Workplace Surveillance in India, is Data Protection Legislation the Answer?",
+  "title": "The Boss Will See You Now – The Growth of Workplace Surveillance in India, is Data Protection Legislation the Answer?",
   "date": "2020-12-31",
   "section": "articles",
   "with": "Deepika Nandagudi Srinivasa",
@@ -291,7 +293,7 @@
   "archive": "2018-03-11-ai-ml-and-cyber-security-in-india"
  },
  {
-  "title": "CoWIN Breach: What Makes India's Health Data an Easy Target for Bad Actors?",
+  "title": "CoWIN Breach: What Makes India’s Health Data an Easy Target for Bad Actors?",
   "date": "2023-06-19",
   "section": "opinion",
   "with": "Pallavi Bedi",
@@ -299,10 +301,11 @@
   "url": "https://www.thequint.com/opinion/cowin-data-breach-health-sensitive-details-policies-solution",
   "pdf": "/assets/writing/cis/2023-06-19-cowin-breach-the-quint/web-page.pdf",
   "pdf_label": "PDF Copy",
-  "archive": "2023-06-19-cowin-breach-the-quint"
+  "archive": "2023-06-19-cowin-breach-the-quint",
+  "featured": true
  },
  {
-  "title": "Nothing to Kid About: Children's Data Under the New Data Protection Bill",
+  "title": "Nothing to Kid About: Children’s Data Under the New Data Protection Bill",
   "date": "2022-03-06",
   "section": "opinion",
   "with": "Anamika Kundu",
@@ -352,7 +355,7 @@
   "archive": "2019-01-14-dna-bill-newslaundry"
  },
  {
-  "title": "Is the new 'interception' order old wine in a new bottle?",
+  "title": "Is the new ‘interception’ order old wine in a new bottle?",
   "date": "2018-12-27",
   "section": "opinion",
   "with": "Elonnai Hickok, Vipul Kharbanda and Pranav M. Bidare",

@@ -2,35 +2,27 @@
 layout: page
 title: Writing
 permalink: /writing/
+intro: Reports, policy submissions, articles and opinion pieces, newest first.
 ---
 {%- comment -%}
   Entries live in _data/writing.json. Work first published by CIS links to the copy kept on this
   site (assets/writing/cis/); details and checksums for those copies are in _data/cis_archive.json.
 {%- endcomment -%}
-{%- assign sections = "reports:Reports and Papers|submissions:Policy Submissions|articles:Articles|opinion:Opinion Pieces" | split: "|" -%}
-{%- for s in sections -%}
+{%- assign sections = "reports:Reports and Papers|submissions:Policy Submissions|articles:Articles|opinion:Opinion Pieces" | split: "|" %}
+<nav class="section-nav" aria-label="Sections">
+  <ul role="list">
+  {%- for s in sections -%}
+    {%- assign parts = s | split: ":" -%}
+    {%- assign count = site.data.writing | where: "section", parts[0] | size %}
+    <li><a href="#{{ parts[0] }}">{{ parts[1] }} <span class="count">{{ count }}</span></a></li>
+  {%- endfor %}
+  </ul>
+</nav>
+{% for s in sections -%}
 {%- assign parts = s | split: ":" -%}
 {%- assign items = site.data.writing | where: "section", parts[0] | sort: "date" | reverse %}
-<h2>{{ parts[1] }}</h2>
-{% for item in items -%}
-{%- assign record = site.data.cis_archive.works | where: "id", item.archive | first -%}
-{%- assign ext = item.url | split: "." | last -%}
-<div class="work">
-  <h3><a href="{{ item.url }}">{{ item.title | escape }}</a></h3>
-  <p class="post-meta">
-    {%- if item.role %}{{ item.role }} · {% endif -%}
-    {%- if item.with %}With {{ item.with }} · {% endif -%}
-    {{ item.venue }} · {% if item.year_only %}{{ item.date | date: "%Y" }}{% else %}{{ item.date | date: "%B %Y" }}{% endif -%}
-    {%- if ext == "pdf" %} · PDF{% endif -%}
-  </p>
-  {%- if item.pdf or item.links or record.doi -%}
-  {%- assign sep = "" %}
-  <p class="work-links">
-    {%- if item.pdf -%}<a href="{{ item.pdf }}">{{ item.pdf_label | default: "PDF" }}</a>{%- assign sep = " · " -%}{%- endif -%}
-    {%- for l in item.links -%}{{ sep }}<a href="{{ l.href }}">{{ l.label }}</a>{%- assign sep = " · " -%}{%- endfor -%}
-    {%- if record.doi -%}{{ sep }}<a href="https://doi.org/{{ record.doi }}">DOI</a>{%- endif -%}
-  </p>
-  {%- endif %}
-</div>
+<section class="works-section" id="{{ parts[0] }}" aria-labelledby="{{ parts[0] }}-heading">
+  <h2 id="{{ parts[0] }}-heading">{{ parts[1] }}</h2>
+  {% include work-list.html items=items %}
+</section>
 {% endfor -%}
-{%- endfor %}

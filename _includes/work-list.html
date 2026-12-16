@@ -1,0 +1,43 @@
+{%- comment -%}
+  A list of works, newest first. Used by the homepage, Writing, Speaking and Media.
+  items: entries from _data/writing.json, media.json or speaking.json
+  Each entry: title, url, venue, and optionally date, with, role, lang, pdf, pdf_label,
+  links (label, href) and archive (an id in _data/cis_archive.json, for its DOI).
+  heading: element for each title, "h3" by default; pass "h2" where the list sits right under the page title.
+  The year is shown once per run of works from the same year.
+{%- endcomment -%}
+{%- assign tag = include.heading | default: "h3" -%}
+{%- assign prev_year = "" -%}
+<ol class="works" role="list">
+{%- for item in include.items -%}
+  {%- if item.date -%}{%- assign year = item.date | date: "%Y" -%}{%- else -%}{%- assign year = "" -%}{%- endif -%}
+  {%- assign record = site.data.cis_archive.works | where: "id", item.archive | first %}
+  <li class="work">
+    {%- if item.date %}
+    <time class="work-year{% if year == prev_year %} is-repeat{% endif %}" datetime="{{ item.date }}">{{ year }}</time>
+    {%- endif %}
+    <div class="work-body">
+      <{{ tag }} class="work-title"><a href="{{ item.url }}"{% if item.lang %} lang="{{ item.lang }}"{% endif %}>{{ item.title | escape }}</a></{{ tag }}>
+      <p class="work-meta">
+        {%- if item.role %}{{ item.role }} · {% endif -%}
+        {%- if item.with %}With {{ item.with }} · {% endif -%}
+        {{ item.venue }}
+      </p>
+      {%- if item.pdf or item.links or record.doi %}
+      <ul class="work-links" role="list">
+        {%- if item.pdf %}
+        <li><a href="{{ item.pdf }}">{{ item.pdf_label | default: "PDF Copy" }}</a></li>
+        {%- endif -%}
+        {%- for l in item.links %}
+        <li><a href="{{ l.href }}">{{ l.label }}</a></li>
+        {%- endfor -%}
+        {%- if record.doi %}
+        <li><a href="https://doi.org/{{ record.doi }}">DOI</a></li>
+        {%- endif %}
+      </ul>
+      {%- endif %}
+    </div>
+  </li>
+  {%- assign prev_year = year -%}
+{%- endfor %}
+</ol>

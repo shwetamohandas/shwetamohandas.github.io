@@ -1,34 +1,41 @@
 ---
 layout: default
 ---
+<div class="intro">
+  <header class="intro-head">
+    <h1 class="intro-name">{{ site.title | escape }}</h1>
+    {%- if page.tagline %}
+    <p class="intro-tagline">{{ page.tagline }}</p>
+    {%- endif %}
+  </header>
 
-<div class="home">
-  {%- if page.title -%}
-    <h1 class="page-heading">{{ page.title }}</h1>
-  {%- endif -%}
+  <img class="intro-photo" src="{{ "/assets/img/portrait.jpg" | relative_url }}" width="576" height="720" fetchpriority="high" alt="Portrait of {{ site.title | escape }}">
 
-  {{ content }}
-
-  {%- if site.posts.size > 0 -%}
-    <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
-    <ul class="post-list">
-      {%- for post in site.posts -%}
-       {% unless post.tags contains "booksummaries" %}
-        <li>
-          {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-          <span class="post-meta">{{ post.date | date: date_format }}</span>
-          <h3>
-            <a class="post-link" href="{{ post.url | relative_url }}">
-              {{ post.title | escape }}
-            </a>
-          </h3>
-          {%- if site.show_excerpts -%}
-            {{ post.excerpt }}
-          {%- endif -%}
-              </li>
-      {% endunless %}
-      {%- endfor -%}
-    </ul>
-  {%- endif -%}
-
+  <div class="intro-bio prose">
+    {{ content }}
+  </div>
 </div>
+
+{%- assign featured = site.data.writing | where: "featured", true | sort: "date" | reverse %}
+{%- if featured.size > 0 %}
+<section class="home-section" aria-labelledby="selected-heading">
+  <div class="section-head">
+    <h2 id="selected-heading">Selected Writing</h2>
+    <a class="more-link" href="{{ "/writing/" | relative_url }}">All Writing <span aria-hidden="true">→</span></a>
+  </div>
+  {% include work-list.html items=featured %}
+</section>
+{%- endif %}
+
+<section class="home-section" aria-labelledby="contact-heading">
+  <h2 id="contact-heading">Contact</h2>
+  <p>I would love to hear from you.</p>
+  <dl class="contact-list">
+    {%- for c in site.contact %}
+    <div>
+      <dt>{{ c.label }}</dt>
+      <dd>{% if c.url %}<a href="{{ c.url }}">{{ c.text | escape }}</a>{% else %}{{ c.text | escape }}{% endif %}</dd>
+    </div>
+    {%- endfor %}
+  </dl>
+</section>
