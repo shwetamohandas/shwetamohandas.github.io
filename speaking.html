@@ -2,11 +2,11 @@
 layout: page
 title: Speaking
 permalink: /speaking/
-description: Talks and panel discussions by Shweta Mohandas on data protection, facial recognition, fintech privacy and health data in India.
-intro: Talks and panel discussions, newest first.
+description: Talks, panel discussions and podcast episodes with Shweta Mohandas on data protection, facial recognition, AI, fintech privacy and health data in India.
+intro: Talks, panel discussions and podcast episodes, newest first.
 ---
 {%- comment -%} Entries live in _data/speaking.json. {%- endcomment -%}
 {%- assign items = site.data.speaking | sort: "date" | reverse %}
-<section class="works-section" aria-label="Talks">
+<section class="works-section" aria-label="Talks and podcast episodes">
   {% include work-list.html items=items heading="h2" %}
 </section>
