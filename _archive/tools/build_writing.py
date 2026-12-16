@@ -67,6 +67,10 @@ items = [
         links=[{"label": "Policy Brief", "href": f(MVH, "MozVoice_PolicyBrief_02.pdf")},
                {"label": "Design Brief", "href": f(MVH, "MozVoice_DesignBrief_02.pdf")},
                {"label": "Project Announcement (2019)", "href": f("2019-12-05-making-voices-heard-announcement", "web-page.pdf")}]),
+    # Journal article (vol. 61, July 2026, 106309), all rights reserved by Elsevier, so no copy
+    # on the site; the DOI leads to ScienceDirect.
+    ext("The Imaginary of Informed Consent: Rethinking Approaches to Data Use for AI in Healthcare", "2026-07-01", "reports",
+        "Computer Law & Security Review", "https://doi.org/10.1016/j.clsr.2026.106309", co=["Amrita Sengupta"]),
     # Book chapter, not open access, so no copy on the site; the DOI leads to SpringerLink.
     # An earlier version is in the UN IGF DC-DAIG outcome report of the same name (8 Oct 2023).
     ext("Cost or Benefit? The Impact of AI on the Work of Medical Practitioners", "2026-04-01", "reports",
