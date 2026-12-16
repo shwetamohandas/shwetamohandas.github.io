@@ -77,7 +77,7 @@ items = [
                {"label": "Manufacturing and Services", "href": f(COMP, "AIManufacturingandServices_Report_02.pdf")},
                {"label": "Banking and Finance", "href": f(COMP, "ai-in-banking-and-finance.pdf")},
                {"label": "Governance", "href": f(COMP, "ai-and-governance-case-study-pdf.pdf")}]),
-    cis("2017-12-16-ai-and-healthcare-in-india-looking-forward", "reports", pdf="ai-and-healthcare-report.pdf"),
+    cis("2017-12-16-ai-and-healthcare-in-india-looking-forward", "articles", pdf="ai-and-healthcare-report.pdf"),
     ext("Joining the Dots in India's Big-Ticket Mobile Phone SEP Litigation", "2017-10-31", "reports", "SSRN",
         "https://ssrn.com/abstract=3120364", co=["Rohini Lakshané"], archive="2019-06-30-sep-litigation-joining-the-dots",
         pdf=f("2019-06-30-sep-litigation-joining-the-dots", "web-page.pdf")),
