@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+{%- comment -%}
+  Sends an old address to its new page. Use in a file under redirects/ with
+  permalink (the old address) and redirect_to (the new one).
+{%- endcomment -%}
+{%- assign target = page.redirect_to | absolute_url -%}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moved</title>
+  <link rel="canonical" href="{{ target }}">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ target }}">
+</head>
+<body>
+  <p>This page has moved to <a href="{{ target }}">{{ target }}</a>.</p>
+</body>
+</html>

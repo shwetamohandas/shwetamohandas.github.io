@@ -84,7 +84,8 @@ items = [
         "https://ssrn.com/abstract=3307768", co=["Feroz Ali"]),
     # Policy submissions
     cis("2023-12-22-comments-telecommunications-bill-2023", "submissions", pdf="cis-comments-to-telecommunications-bill-2023.pdf"),
-    cis("2023-03-28-cis-statement-wipo-sccr-43", "submissions", pdf="web-page.pdf"),
+    # CIS Statement in WIPO SCCR 43 (2023-03-28) is left out: the same statement is in
+    # "WIPO SCCR 43: Notes from Days 1 to 3". Its old page redirects there (redirects/).
     cis("2022-02-27-comments-indea-2", "submissions", pdf="comments-on-indea-2-0.pdf"),
     cis("2022-02-14-comments-data-protection-bill-2021", "submissions", pdf="general-comments-data-protection-bill.pdf"),
     cis("2021-04-05-comments-influencer-advertising-guidelines", "submissions", pdf="influencers-guidelines-comments.pdf", date="2021-03-08"),
