@@ -73,6 +73,14 @@ ABSTRACTS = {
         "offered by private-sector patent holders, it argues that CSIR should adopt an open licensing policy for "
         "all its patents."
     ),
+    "2023-09-29-deceptive-design-voice-interfaces": (
+        "How voice interfaces could be designed to steer people against their interests, and what that means "
+        "in India. Drawing on the authors’ study of voice interfaces in India, the article looks at "
+        "patterns such as cumbersome opt-outs, options that are hard to discover, third-party apps that speak "
+        "in the assistant’s own voice, tone used to nudge choices, and recording without notice. It shows "
+        "how these widen existing gaps in language support, accessibility and privacy, and ends with "
+        "recommendations for designers and policymakers."
+    ),
     "2021-07-29-finding-needles-in-haystacks": (
         "An analysis of the provision on automated filtering in India\u2019s Information Technology (Intermediary "
         "Guidelines and Digital Media Ethics Code) Rules, 2021. Notified on 25 February 2021, the Rules extended "

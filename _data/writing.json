@@ -323,6 +323,19 @@
   "id": "2018-07-28-comments-pdp-bill-2018"
  },
  {
+  "title": "Deceptive Design in Voice Interfaces: Impact on Inclusivity, Accessibility, and Privacy",
+  "date": "2023-09-29",
+  "section": "articles",
+  "with": "Saumyaa Naidu",
+  "venue": "The Pranava Institute",
+  "url": "https://design.pranavainstitute.com/post/deceptive-design-in-voice-interfaces-impact-on-inclusivity-accessibility-and-privacy",
+  "authors": [
+   "Saumyaa Naidu",
+   "Shweta Mohandas"
+  ],
+  "id": "2023-09-29-deceptive-design-voice-interfaces"
+ },
+ {
   "title": "Health Data Management Policies – Differences Between the EU and India",
   "date": "2023-07-10",
   "section": "articles",
@@ -353,6 +366,18 @@
     "href": "/assets/writing/cis/2023-04-28-wipo-sccr-43-notes-day-3/web-page.pdf"
    }
   ]
+ },
+ {
+  "title": "Nothing to Kid About: Children’s Data Under the New Data Protection Bill",
+  "date": "2022-03-06",
+  "section": "articles",
+  "with": "Anamika Kundu",
+  "venue": "Indian Journal of Law and Technology",
+  "url": "https://forum.nls.ac.in/ijlt-blog-post/nothing-to-kid-about-childrens-data-under-the-new-data-protection-bill/",
+  "pdf": "/assets/writing/cis/2022-03-06-childrens-data-ijlt/web-page.pdf",
+  "pdf_label": "PDF Copy",
+  "archive": "2022-03-06-childrens-data-ijlt",
+  "id": "2022-03-06-childrens-data-ijlt"
  },
  {
   "title": "Finding Needles in Haystacks: Discussing the Role of Automated Filtering in the New Indian Intermediary Liability Rules",
@@ -436,18 +461,6 @@
   "pdf_label": "PDF Copy",
   "archive": "2023-06-19-cowin-breach-the-quint",
   "id": "2023-06-19-cowin-breach-the-quint"
- },
- {
-  "title": "Nothing to Kid About: Children’s Data Under the New Data Protection Bill",
-  "date": "2022-03-06",
-  "section": "opinion",
-  "with": "Anamika Kundu",
-  "venue": "Indian Journal of Law and Technology",
-  "url": "https://web.archive.org/web/20250613232030/https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
-  "pdf": "/assets/writing/cis/2022-03-06-childrens-data-ijlt/web-page.pdf",
-  "pdf_label": "PDF Copy",
-  "archive": "2022-03-06-childrens-data-ijlt",
-  "id": "2022-03-06-childrens-data-ijlt"
  },
  {
   "title": "The Data Protection Bill 2021: A Missed Health Opportunity",

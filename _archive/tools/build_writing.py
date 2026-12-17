@@ -154,12 +154,23 @@ items = [
                {"label": "Annotated Bill", "href": f("2020-02-12-comments-pdp-bill-2019", "annotated-ver-pdp-bill-2019.pdf")}]),
     cis("2018-07-28-comments-pdp-bill-2018", "submissions", pdf="comments-the-personal-data-protection-bill.pdf"),
     # Articles
+    # The Pranava Institute, Unpacking Deceptive Design Research Series, 29 Sep 2023.
+    # "©2023 by The Pranava Institute" and no open licence, so no copy on the site.
+    # Wayback has the page (20260514135358).
+    ext("Deceptive Design in Voice Interfaces: Impact on Inclusivity, Accessibility, and Privacy", "2023-09-29", "articles",
+        "The Pranava Institute", "https://design.pranavainstitute.com/post/deceptive-design-in-voice-interfaces-impact-on-inclusivity-accessibility-and-privacy",
+        id="2023-09-29-deceptive-design-voice-interfaces", authors=["Saumyaa Naidu", "Shweta Mohandas"]),
     cis("2023-07-10-health-data-policies-eu-and-india", "articles", pdf="web-page.pdf"),
     cis("2023-04-28-wipo-sccr-43-notes-day-1", "articles", title="WIPO SCCR 43: Notes from Days 1 to 3", date="2023-04-28",
         offline_url=f("2023-04-28-wipo-sccr-43-notes-day-1", "web-page.pdf"),
         links=[{"label": "Day 1", "href": f("2023-04-28-wipo-sccr-43-notes-day-1", "web-page.pdf")},
                {"label": "Day 2", "href": f("2023-04-27-wipo-sccr-43-notes-day-2", "web-page.pdf")},
                {"label": "Day 3", "href": f("2023-04-28-wipo-sccr-43-notes-day-3", "web-page.pdf")}]),
+    # IJLT blog post. IJLT moved its blog from ijlt.in (Wayback 20250613232030) to the NLS Forum;
+    # Wayback has the new page (20260617003936). The PDF is the CIS repost.
+    ext("Nothing to Kid About: Children's Data Under the New Data Protection Bill", "2022-03-06", "articles",
+        "Indian Journal of Law and Technology", "https://forum.nls.ac.in/ijlt-blog-post/nothing-to-kid-about-childrens-data-under-the-new-data-protection-bill/",
+        co=["Anamika Kundu"], pdf=f("2022-03-06-childrens-data-ijlt", "web-page.pdf"), archive="2022-03-06-childrens-data-ijlt"),
     ext("Finding Needles in Haystacks: Discussing the Role of Automated Filtering in the New Indian Intermediary Liability Rules",
         "2021-07-29", "articles", "CiTiP Blog, KU Leuven", "https://www.law.kuleuven.be/citip/blog/finding-needles-in-haystacks/",
         id="2021-07-29-finding-needles-in-haystacks", authors=["Shweta Mohandas", "Torsha Sarkar"]),
@@ -177,9 +188,6 @@ items = [
     ext("CoWIN Breach: What Makes India's Health Data an Easy Target for Bad Actors?", "2023-06-19", "opinion", "The Quint",
         "https://www.thequint.com/opinion/cowin-data-breach-health-sensitive-details-policies-solution", co=["Pallavi Bedi"],
         pdf=f("2023-06-19-cowin-breach-the-quint", "web-page.pdf"), archive="2023-06-19-cowin-breach-the-quint"),
-    ext("Nothing to Kid About: Children's Data Under the New Data Protection Bill", "2022-03-06", "opinion",
-        "Indian Journal of Law and Technology", "https://web.archive.org/web/20250613232030/https://www.ijlt.in/post/nothing-to-kid-about-children-s-data-under-the-new-data-protection-bill",
-        co=["Anamika Kundu"], pdf=f("2022-03-06-childrens-data-ijlt", "web-page.pdf"), archive="2022-03-06-childrens-data-ijlt"),
     ext("The Data Protection Bill 2021: A Missed Health Opportunity", "2022-02-22", "opinion", "MediaNama",
         "https://www.medianama.com/2022/02/223-data-protection-bill-health-data-unique-id/",
         id="2022-02-22-data-protection-bill-2021-missed-health-opportunity", authors=["Shweta Mohandas", "Pallavi Bedi"]),
